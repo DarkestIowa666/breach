@@ -1,0 +1,41 @@
+Breach: Sabotea el Servidor de tu rival.
+
+Tipos:
+Recursos: Sirven para jugar el resto de cartas. 
+Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
+Hardware: Cambia las reglas del juego. Se juega con el recurso "técnico"
+Trabajador: Otorga bonificaciones cada turno. Se juega con el recurso "dinero"
+Datos: Te otorga ventaja momentanea. Se juega con el recurso "gestión"
+Protección: Protege tus vulnerabilidades. Se juega con el recurso "Seguridad"
+Ataque: Recopila información, explota las vulnerabilidades del enemigo o ataca 
+sus cartas. Se juega con el recurso "Hacking"
+Brecha: Representa tus vulnerabilidades. Comienzas con 6 bocabajo y el rival 
+puede levantarlas si obtiene 3 accesos a información. Si explota 3 de tus brechas pierdes.
+Puede haber cartas de varios tipos
+
+Cartas de Código:
+
+Cambio de condiciones: Si un efecto fuera a hacerte descartar una carta o 
+más, en su lugar roba 1 carta. 
+(Lenta, permanente)(Coste: 2 de Desarrollo) (imgref: if-else)
+
+paso por referencia: Elige una carta de la pila y la añade a tu mano.
+(Rápida, efecto)(Coste: 4 de Desarrollo)(imgref: símbolo de paso por referencia)
+
+Bucle: Elige una carta de la pila que sea de tipo código o datos y añade una copia en la pila.
+Si la carta original es alterada, duplicada o removida por una carta que no se llame "Bucle", la duplicada
+se altera de la misma forma.
+(Rápida, efecto)(Coste: 2 de Desarrollo) (imgref: buclefor)
+
+Declarar tipo: Elige un tipo de carta. Hasta el final de tu turno, puedes jugar una carta de ese tipo 
+sin pagar ninguno de sus costes. Si lo haces, el rival obtiene 1 acceso a tu información.
+(Lenta, efecto)(Coste: 1 de Desarrollo) (imgref: String gratis = 'free')
+
+Argumento nulo: Elige una carta de la pila. Mientras esta carta esté en juego cualquier carta jugada con el
+mismo nombre es anulada al momento de resolverse.
+
+
+
+Crear la carta de juan y medio
+
+
