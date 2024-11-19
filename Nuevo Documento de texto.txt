@@ -11,7 +11,8 @@ Ataque: Recopila información, explota las vulnerabilidades del enemigo o ataca
 sus cartas. Se juega con el recurso "Hacking"
 Brecha: Representa tus vulnerabilidades. Comienzas con 6 bocabajo y el rival 
 puede levantarlas si obtiene 3 accesos a información. Si explota 3 de tus brechas pierdes.
-Puede haber cartas de varios tipos
+Puede haber cartas de varios tipos. Para explotar brechas deberá activar condiciones específicas.
+No son cartas jugables como tal.
 
 Cartas de Código:
 
@@ -33,6 +34,20 @@ sin pagar ninguno de sus costes. Si lo haces, el rival obtiene 1 acceso a tu inf
 
 Argumento nulo: Elige una carta de la pila. Mientras esta carta esté en juego cualquier carta jugada con el
 mismo nombre es anulada al momento de resolverse.
+(rápida, efecto)(Coste: 3 de desarrollo) (imgref: Pasar null por argumento)
+
+QuerySelector: Selecciona una carta de un tipo que no sea protección o ataque. Elige una:
+Invierte los efectos, Anula la carta o la destruye si es un permanente, Añade una copia a tu mano.
+(rápida, efecto)(Coste: 4 de desarrollo) (imgref: QuerySelector)
+
+Polimorfismo: Cada vez que se juegue una carta de elige 1 efecto, en su lugar elige 2
+(lenta, permanente)(Coste: 5 de desarrollo) (imgref: clases y POO)
+
+Excepción: Selecciona cualquier efecto que fuese a resolverse. El efecto se resuelve cuando esta carta deje
+el campo. Excepción tiene 10 contadores de tiempo. Al comienzo del turno de tu oponente, él quita 1 contador
+de tiemmpo por cada trabajador que tenga en juego. Si Excepción se queda sin contadores, deja el campo. 
+(instantánea, permanente)(Coste: 4 de desarrollo)
+
 
 
 
