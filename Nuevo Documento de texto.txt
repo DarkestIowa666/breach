@@ -1,5 +1,15 @@
 Breach: Sabotea el Servidor de tu rival.
 
+Reglas generales:
+Al comienzo de la partida los jugadores roban 5 cartas. Cualquier carta que no les guste puede ser reemplazada por otra.
+Recursos.
+Al comienzo de cada turno los jugadores suben en 1 su cantidad de recursos máxima por turno de 1 tipo en 1.
+El límite máximo de subida por tipo es de 5. Además, cada turno solo se pueden gastar como máximo 10 recursos
+(a partir de turno 10)
+Los jugadores tratarán de descubrir las 6 vulnerabilidades de su oponente. 
+Cada turno solo pueden aprovechar 1 vulnerabilidad. Ganarán si aprovechan 5 de las 6 vulnerabilidades.
+Las vulnerabilidades se aprovechan realizando una acción específica y cuando son aprovechadas se eliminan del campo.
+
 Tipos:
 Recursos: Sirven para jugar el resto de cartas. 
 Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
@@ -16,20 +26,20 @@ No son cartas jugables como tal.
 
 Cartas de Código:
 
-Cambio de condiciones: Si un efecto fuera a hacerte descartar una carta o 
-más, en su lugar roba 1 carta. 
+Cambio de condiciones: Si un efecto fuera a hacerte descartar una carta o
+más, en su lugar roba 1 carta.
 (Lenta, permanente)(Coste: 2 de Desarrollo) (imgref: if-else)
 
-paso por referencia: Elige una carta de la pila y la añade a tu mano.
+paso por referencia: Elige una carta de la pila y añade a tu mano una copia suya.
 (Rápida, efecto)(Coste: 4 de Desarrollo)(imgref: símbolo de paso por referencia)
 
-Bucle: Elige una carta de la pila que sea de tipo código o datos y añade una copia en la pila.
-Si la carta original es alterada, duplicada o removida por una carta que no se llame "Bucle", la duplicada
+Bucle: Elige una carta de la pila que sea de tipo código o datos y juega una copia con los mismos objetivos.
+Si la carta original es alterada, duplicada o removida por una carta que no se llame "Bucle", la copia
 se altera de la misma forma.
 (Rápida, efecto)(Coste: 2 de Desarrollo) (imgref: buclefor)
 
 Declarar tipo: Elige un tipo de carta. Hasta el final de tu turno, puedes jugar una carta de ese tipo 
-sin pagar ninguno de sus costes. Si lo haces, el rival obtiene 1 acceso a tu información.
+sin pagar ninguno de sus costes. Si lo haces, el rival obtiene 2 acceso a tu información.
 (Lenta, efecto)(Coste: 1 de Desarrollo) (imgref: String gratis = 'free')
 
 Argumento nulo: Elige una carta de la pila. Mientras esta carta esté en juego cualquier carta jugada con el
@@ -37,20 +47,104 @@ mismo nombre es anulada al momento de resolverse.
 (rápida, efecto)(Coste: 3 de desarrollo) (imgref: Pasar null por argumento)
 
 QuerySelector: Selecciona una carta de un tipo que no sea protección o ataque. Elige una:
-Invierte los efectos, Anula la carta o la destruye si es un permanente, Añade una copia a tu mano.
+Invierte los efectos, Anula la carta o la elimina si es un permanente, Añade una copia a tu mano.
 (rápida, efecto)(Coste: 4 de desarrollo) (imgref: QuerySelector)
 
-Polimorfismo: Cada vez que se juegue una carta de elige 1 efecto, en su lugar elige 2
+Polimorfismo: Cada vez que se juegue una carta de elige 1 efecto o se resuelva un efecto de dicho tipo, 
+en su lugar elige 2
 (lenta, permanente)(Coste: 5 de desarrollo) (imgref: clases y POO)
 
 Excepción: Selecciona cualquier efecto que fuese a resolverse. El efecto se resuelve cuando esta carta deje
 el campo. Excepción tiene 10 contadores de tiempo. Al comienzo del turno de tu oponente, él quita 1 contador
 de tiemmpo por cada trabajador que tenga en juego. Si Excepción se queda sin contadores, deja el campo. 
-(instantánea, permanente)(Coste: 4 de desarrollo)
+(ráfaga, permanente)(Coste: 4 de desarrollo) (imgref: trycatch)
+
+Herencia: Trampa: Activala después de que tu oponente juegue 1 carta con elige 1. Juega una copia de esa carta
+eligiendo cualquier otra opción. 
+(Lenta, permanente)(Coste: 4 de desarrollo) (imgref: herencia de la poo)
+
+Comentario: Elige 1 Hacer objetivo a carta de código, de datos, de ataque o de protección. La Anula.
+(rápida, efecto)(Coste: 3 de desarrollo) (imgref: simbolo de comentario)
+
+Controlador: Al comienzo de cada turno. Elige 1: Elige un permanenete. Lo destruye hasta el comienzo de tu próximo turno.
+Elige una carta de tu oponente: la descarta. Roba 1 carta. Paga 4 recursos, remueve 1 acceso a tu información. 
+Paga 4 recursos, realiza 1 acceso a la información de tu oponente.
+(lenta, permanente)(Coste: 4 de desarrollo, 2 de gestion) (imgref: controlador laravel)
+
+Interfaz gráfica: Elige 1. remueve 2 acceso a tu información. Realiza 2 acceso a la información de tu oponente.
+Roba 2 cartas.
+(instantánea, efecto)(Coste: 3 de desarrollo, 2 de gestion, 1 de hacking) (imgref: netbeans interfaz)
+
+Apagón: Tu oponente salta su próximo turno y obtienes 1 acceso a su información
+(ráfaga, permanente)(Coste: 5 de desarrollo, 3 de hacking) (imgref: farolas apagadas chisporroteando)
+
+Formateo rápido: Elimina todos los permanentes. Crea en la mano de tu oponente 1 carta llamada "copia de 
+seguridad" que cuesta 2 Seguridad y 2 Gestión, lenta de efecto que permite devolver todos los permanentes al juego.
+(lenta, efecto)(Coste: 2 de código, 2 de hacking)(imgref:  un formateo en windows)
+
+Alteración del S.O: Cada vez que juegues una carta, roba 1 carta y concede a tu oponente 1 acceso a tu información. 
+(lenta, efecto)(Coste: 4 de desarrollo, 3 de técnico) (imgref: algun sisstema de linux supermodificado)
+
+Lenguaje ensamblador: Trampa: Cuando fueses a perder la partida, puedes activar esta carta. El efecto o vulnerabilidad
+causantes de hacerte perder no se activan o explotan y, en su lugar, no pueden activarse hasta el próximo turno.
+(lenta, efecto)(Coste: 4 de desarrollo / 2 de desarrollo y 2 de técnico) (imgref: codigo ensamblador)
+
+Reemplazaar por IA: Despide un trabajador. Durante tu próximo turno tienes 3 recursos adicionales que pueden
+superar el máximo. Pueden usarse para pagar cualquier coste. Si tienes más de 3 trabajadores puedes colocar esta
+carta de nuevo en tu mano. 
+(lenta, efecto)(Coste: 3 de desarrollo / 3 de dinero) (imgref: prompt de código estúpido a la ia)
+
+Programador Junior: Siempre que una carta de código sea jugada, puedes decidir que se anule al momento de resolverse en
+lugar de resolver su efecto. Al comienzo de cada uno de tus turnos, si la carta no está en juego, puedes jugar una copia
+pagando sus costes y otorgando a tu oponente 1 acceso a tu información.
+(lenta, permanente-trabajador)(Coste: 3 de desarrollo / 4 de dinero) (imgref: meme del perro sabiendo en plan programmer)
+
+Pruebas unitarias: Tu oponente no puede realizar más de 1 acceso a tu información simultáneamente.
+(lenta, permanente)(Coste: 4 de desarrollo, 1 de seguridad) (imgref: las instrucciones del champú)
+
+Experto en criptografía: Tu oponente necesita 1 acceso adicional a tu información para explotar una vulnerabilidad. 
+Al entrar en juego puede destruir un permanente de tipo datos o hardware que controle tu oponente hasta que el Experto
+en criptografía deje el campo.
+
+Cartas de Hardware:
 
 
 
+Hardware de Red
+Router: Permite redirigir los ataques hacia otra carta o jugador.
+Firewall: Bloquea temporalmente un tipo específico de ataque.
+Switch: Duplica los efectos de una carta de ataque o protección.
+Cable de red: Conecta dos cartas para compartir sus efectos o crear combos.
+Servidor proxy: Permite robar una carta adicional al final de tu turno.
+Hardware de Computación
+CPU: Aumenta la cantidad máxima de recursos que puedes generar por turno.
+GPU: Permite jugar una carta adicional de ataque o código por turno.
+RAM: Aumenta tu límite de mano.
+Disco duro: Almacena una copia de una carta importante para recuperarla más tarde.
+Unidad de estado sólido (SSD): Permite jugar una carta instantáneamente sin pagar su coste de código.
+Hardware de Seguridad
+HSM: Protege tus vulnerabilidades de ser explotadas directamente.
+Token de seguridad: Permite robar una carta de protección adicional al comienzo de tu turno.
+Cámara de seguridad: Permite ver la mano de tu oponente una vez por partida.
+Sistema de alarma: Inflige daño a una carta de ataque enemiga cuando es atacada.
+Cofre fuerte: Protege una carta específica de ser destruida o robada.
+Hardware de Periféricos
+Teclado: Permite copiar los efectos de una carta jugada por tu oponente.
+Ratón: Permite mover una vulnerabilidad de tu oponente a una posición más vulnerable.
+Monitor: Permite ver las cartas de tu oponente boca arriba durante un turno.
+Impresora: Permite duplicar una carta de datos.
+Escáner: Permite copiar una carta de tu oponente a tu mano.
+Consideraciones adicionales para tus cartas de Hardware:
 
-Crear la carta de juan y medio
+Costes: Los costes de las cartas de hardware podrían ser más altos que los de otras cartas, ya que suelen proporcionar efectos más poderosos y duraderos.
+Sinergias: Las cartas de hardware podrían tener sinergias con otros tipos de cartas, como las de código o protección.
+Efectos únicos: Cada carta de hardware debería tener un efecto único y distintivo que la haga destacar.
+Balance: Es importante equilibrar las cartas de hardware para que no sean demasiado poderosas ni demasiado débiles.
+¿Te gustaría que te ayude a desarrollar más a fondo alguna de estas ideas, o prefieres explorar otras posibilidades?
 
+También podrías considerar:
 
+Hardware obsoleto: Cartas con efectos limitados pero con un coste reducido.
+Hardware experimental: Cartas con efectos aleatorios o que cambian con el tiempo.
+Hardware personalizado: Cartas creadas por los jugadores a partir de componentes básicos.
+¡Espero que estas ideas te sean útiles!
