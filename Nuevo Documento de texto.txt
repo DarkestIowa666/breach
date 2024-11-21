@@ -108,9 +108,41 @@ en criptografía deje el campo.
 
 Cartas de Hardware:
 
+Enrutador: 1 vez en cada uno de tus turnos puedes gastar 4 recursos de hardware, si lo haces, 
+elige un efecto o una carta de la pila. Cambia sus objetivos y sus efectos
+(rápida, permanente)(Coste: 2 de Hardware)
 
+Regla de Cortafuegos: Elige 1. Elige una carta de ataque o defensa. Elige un efecto proveniente de una carta con dicho tipo.
+La Anula. 
+(rápida, efecto)(Coste: 3 de Hardware)
 
-Hardware de Red
+Cable de red: Elige 1. Elige una carta de la pila. Elige un permanente. Siempre que tu oponente juegue esa carta o active un
+efecto del permanente escogido, consigue 1 acceso a su información. Si tienes un enrutador en juego, en su lugar consigue 2
+accesos a su información. 
+(lenta, permanente)(Coste: 2 de Hardware por opción escogida)
+
+Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de cartas ni de efectos. Si tienes otras 3
+cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano. 
+(rápida, permanente)(Coste: 5 de Hardware)
+
+CPU: Aumenta la cantidad máxima de recursos de hardware que puedes usar en tu turno en 1 adicional. Puedes sobrepasar los límites
+por turno de gasto de recurso.
+(lenta, permanente)(Coste: 3 de Hardware)
+
+RAM: Elige 1. Aumenta la cantidad máxima de recursos de hardware en 1 sobrepasando el límite. Aumenta el tamaño máximo de tu 
+mano a 16. Además, Roba 2 cartas. Si tienes al menos otras 3 cartas de hardware, roba 1 carta más. 
+(lenta, permanente)(Coste: 3 de Hardware)
+
+Disco duro: Al jugarla, descarta una carta de tu mano si no tienes otras 3 cartas de hardware en juego. 
+Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 2 más 2 por cada vez que hayas usado esta habilidad
+para devolver a tu mano la misma carta de entre tus cartas eliminadas.
+(lenta, permanente)(Coste: 1 de hardware)
+
+Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
+efecto. Cuando se resuelva, si tiene un efecto que permanece mientras la carta esté en juego, dicho efecto permanecerá
+durante el resto de la partida en su lugar. Juega mostrando esa carta. 
+(lenta, efecto)(Coste: 2 de hardware)
+
 Router: Permite redirigir los ataques hacia otra carta o jugador.
 Firewall: Bloquea temporalmente un tipo específico de ataque.
 Switch: Duplica los efectos de una carta de ataque o protección.
