@@ -105,6 +105,7 @@ Pruebas unitarias: Tu oponente no puede realizar más de 1 acceso a tu informaci
 Experto en criptografía: Tu oponente necesita 1 acceso adicional a tu información para explotar una vulnerabilidad. 
 Al entrar en juego puede destruir un permanente de tipo datos o hardware que controle tu oponente hasta que el Experto
 en criptografía deje el campo.
+(lenta, permanente-trabajador)(Coste: 3 de desarrollo, 2 de dinero, 1 de hacking)
 
 Cartas de Hardware:
 
@@ -125,58 +126,105 @@ Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de
 cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano. 
 (rápida, permanente)(Coste: 5 de Hardware)
 
-CPU: Aumenta la cantidad máxima de recursos de hardware que puedes usar en tu turno en 1 adicional. Puedes sobrepasar los límites
-por turno de gasto de recurso.
-(lenta, permanente)(Coste: 3 de Hardware)
+Teclado: Al entrar, Obtiene 1 acceso a la información de tu oponente. Si con ello descubres una vulnerabilidad, la explotas 
+directamente. Siempre que descubras una vulnerabilidad, la explotas directamente.
+(rápida, permanente)(Coste: 5 de Hardware/ 4 de hardware y 1 de ataque)
 
 RAM: Elige 1. Aumenta la cantidad máxima de recursos de hardware en 1 sobrepasando el límite. Aumenta el tamaño máximo de tu 
 mano a 16. Además, Roba 2 cartas. Si tienes al menos otras 3 cartas de hardware, roba 1 carta más. 
 (lenta, permanente)(Coste: 3 de Hardware)
-
-Disco duro: Al jugarla, descarta una carta de tu mano si no tienes otras 3 cartas de hardware en juego. 
-Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 2 más 2 por cada vez que hayas usado esta habilidad
-para devolver a tu mano la misma carta de entre tus cartas eliminadas.
-(lenta, permanente)(Coste: 1 de hardware)
 
 Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
 efecto. Cuando se resuelva, si tiene un efecto que permanece mientras la carta esté en juego, dicho efecto permanecerá
 durante el resto de la partida en su lugar. Juega mostrando esa carta. 
 (lenta, efecto)(Coste: 2 de hardware)
 
-Router: Permite redirigir los ataques hacia otra carta o jugador.
-Firewall: Bloquea temporalmente un tipo específico de ataque.
-Switch: Duplica los efectos de una carta de ataque o protección.
-Cable de red: Conecta dos cartas para compartir sus efectos o crear combos.
-Servidor proxy: Permite robar una carta adicional al final de tu turno.
-Hardware de Computación
-CPU: Aumenta la cantidad máxima de recursos que puedes generar por turno.
-GPU: Permite jugar una carta adicional de ataque o código por turno.
-RAM: Aumenta tu límite de mano.
-Disco duro: Almacena una copia de una carta importante para recuperarla más tarde.
-Unidad de estado sólido (SSD): Permite jugar una carta instantáneamente sin pagar su coste de código.
-Hardware de Seguridad
-HSM: Protege tus vulnerabilidades de ser explotadas directamente.
-Token de seguridad: Permite robar una carta de protección adicional al comienzo de tu turno.
-Cámara de seguridad: Permite ver la mano de tu oponente una vez por partida.
-Sistema de alarma: Inflige daño a una carta de ataque enemiga cuando es atacada.
-Cofre fuerte: Protege una carta específica de ser destruida o robada.
-Hardware de Periféricos
-Teclado: Permite copiar los efectos de una carta jugada por tu oponente.
-Ratón: Permite mover una vulnerabilidad de tu oponente a una posición más vulnerable.
-Monitor: Permite ver las cartas de tu oponente boca arriba durante un turno.
-Impresora: Permite duplicar una carta de datos.
-Escáner: Permite copiar una carta de tu oponente a tu mano.
-Consideraciones adicionales para tus cartas de Hardware:
+Switch: Mientras tengas el switch, puedes gastar 3 recursos adicionales de cualquier tipo, superando el límite por turno pero 
+no el límite por tipo. Si tienes un enrutador en juego en su lugar son 5 adicionales. 
+(lenta, permanente)(Coste: 3 de hardware)
 
-Costes: Los costes de las cartas de hardware podrían ser más altos que los de otras cartas, ya que suelen proporcionar efectos más poderosos y duraderos.
-Sinergias: Las cartas de hardware podrían tener sinergias con otros tipos de cartas, como las de código o protección.
-Efectos únicos: Cada carta de hardware debería tener un efecto único y distintivo que la haga destacar.
-Balance: Es importante equilibrar las cartas de hardware para que no sean demasiado poderosas ni demasiado débiles.
-¿Te gustaría que te ayude a desarrollar más a fondo alguna de estas ideas, o prefieres explorar otras posibilidades?
+Escáner: Se transforma en una copia de otra de tus carta. Si controles 3 o más cartas de hardware se transforma en 
+otra carta en su lugar.
+(rápida, polivalente)(Coste: 4 de hardware)
 
-También podrías considerar:
+Profesor Quique: Elige 1. Anexa una etiqueta HTML a un permanente. Al comienzo de cada turno, el oponente a dicho
+permanente obtiene 1 acceso a la información de su oponente. Anexa una pasta térmica a 1 permanente. Al comienzo de
+cada turno, su controlador elimina 1 acceso a su información. Debe pagar 2 recursos cualesquiera o sacrificar al Profesor
+Quique
+(Lenta, permanente-trabajador)(Coste: 5 de hardware, 2 de dinero)
 
-Hardware obsoleto: Cartas con efectos limitados pero con un coste reducido.
-Hardware experimental: Cartas con efectos aleatorios o que cambian con el tiempo.
-Hardware personalizado: Cartas creadas por los jugadores a partir de componentes básicos.
-¡Espero que estas ideas te sean útiles!
+GPU: Puedes destruir otro permanente que controles de tipo hardware. Obtienes 1 acceso a la información de tu oponente. 
+(lenta, permanente)(Coste: 3 de hardware, 2 de hacking)
+
+Ratón: Elige 1. Destruye un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente.
+(rápida, efecto)(Coste: 1 de hardware, 2 de hacking)
+
+Token de seguridad: Al jugarlo roba 3 cartas. Si una carta es de protección, puedes jugarla sin pagar sus recursos. 
+(rápida, efecto)(Coste: 3 de hardware, 3 de seguridad)
+
+HSM (módulo de seguridad): Impide que una vulnerabilidad sea explotada directamente. Además, siempre que una vulnerabilidad sea explotada 
+el rival no obtiene la bonificación correspondiente a su explotación. 
+(lenta, permanente)(Coste: 4 de hardware, 3 de seguridad)
+
+Disco duro: Al jugarla, descarta una carta de tu mano si no tienes otras 3 cartas de hardware en juego. 
+Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 2 más 2 por cada vez que hayas usado esta habilidad
+para devolver a tu mano la misma carta de entre tus cartas eliminadas.
+(lenta, permanente)(Coste: 1 de hardware, 1 de datos)
+
+CPU: Aumenta la cantidad máxima de recursos de hardware que puedes usar en tu turno en 1 adicional. Puedes sobrepasar los límites
+por turno de gasto de recurso.
+(lenta, permanente)(Coste: 3 de Hardware, 1 de datos)
+
+Bash: Destruye TODAS las cartas de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
+(rápida, efecto)(Coste: 3 de hardware, 3 de código, 3 de Datos)
+
+Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
+(rápida, efecto)(Coste: 2 de hardware, 2 de código)
+
+Técnico medio: Al comienzo de tu turno, puedes elegir robar 1 carta para conceder a tu oponente 1 acceso a tu información. 
+(lenta, permanente-trabajador)(Coste: 1 de hardware, 2 de dinero)
+
+Vendedor promedio: Al entrar, crea en el campo de tu oponente 1 trasto que le permite robar 1 carta al comienzo de cada
+uno de sus turnos. Al final de sus turnos, si dicho oponente tiene más de 3 cartas, elige 1:
+Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
+(lenta, permanente-trabajador)(Coste: 1 de hardware, 4 de dinero)
+
+Cartas de Datos:
+¡Claro! El mundo de los datos es vasto y en constante evolución. Aquí te presento algunos conceptos clave que te ayudarán a entender mejor este universo:
+
+Conceptos Básicos
+Dato: La unidad fundamental de información, puede ser numérico, textual, visual, etc.
+Información: Conjunto de datos organizados y procesados que aportan significado.
+Conocimiento: La comprensión e interpretación de la información, que permite tomar decisiones.
+Base de datos: Colección estructurada de datos, organizada para facilitar su acceso y gestión.
+Metadatos: Datos que describen otros datos, proporcionando información sobre su contenido, estructura y contexto.
+Conceptos de Análisis de Datos
+Análisis descriptivo: Resumen de los datos para comprender sus características principales (media, mediana, moda, desviación estándar).
+Análisis exploratorio: Búsqueda de patrones, tendencias y relaciones ocultas en los datos.
+Análisis predictivo: Utilización de modelos estadísticos y de machine learning para predecir eventos futuros.
+Análisis prescriptivo: Recomendación de acciones basadas en los resultados del análisis predictivo.
+Conceptos de Ciencia de Datos
+Big Data: Grandes volúmenes de datos que se generan a alta velocidad y variedad, y que requieren tecnologías especializadas para su procesamiento.
+Machine Learning: Capacitación de sistemas informáticos para aprender de los datos y realizar tareas sin ser programados explícitamente.
+Deep Learning: Subconjunto del machine learning que utiliza redes neuronales artificiales para modelar datos complejos.
+Inteligencia Artificial: Simulación de procesos de inteligencia humana por parte de máquinas, como el aprendizaje, el razonamiento y la resolución de problemas.
+Conceptos Técnicos
+Data mining: Proceso de descubrimiento de patrones en grandes conjuntos de datos.
+Data warehousing: Almacenamiento de datos de una organización para su análisis y toma de decisiones.
+ETL (Extract, Transform, Load): Proceso de extracción, transformación y carga de datos en un data warehouse.
+Cloud computing: Entrega de servicios informáticos a través de Internet, como almacenamiento y procesamiento de datos.
+Conceptos Relacionados
+Visualización de datos: Representación gráfica de datos para facilitar su comprensión.
+Data governance: Conjunto de políticas y procesos para garantizar la calidad y seguridad de los datos.
+Ética de los datos: Consideración de los aspectos éticos en la recopilación, uso y divulgación de datos.
+Conceptos Específicos de Dominios
+Business Intelligence (BI): Uso de tecnologías analíticas para convertir datos en información accionable para tomar decisiones de negocio.
+Data Science: Aplicación de métodos científicos, procesos, algoritmos y sistemas para extraer conocimiento y conclusiones a partir de datos estructurados y no estructurados.
+¿Te gustaría profundizar en alguno de estos conceptos? Puedo explicarte con más detalle o proporcionarte ejemplos prácticos.
+
+Además, puedo ayudarte con:
+
+Términos específicos: Si tienes alguna palabra o frase relacionada con los datos que no entiendes, pregúntame.
+Ejemplos prácticos: Te puedo dar ejemplos de cómo se aplican estos conceptos en diferentes industrias.
+Herramientas y tecnologías: Te puedo recomendar herramientas y tecnologías utilizadas en el análisis de datos.
+¿Qué te gustaría aprender hoy?
