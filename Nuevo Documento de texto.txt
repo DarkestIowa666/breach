@@ -12,7 +12,7 @@ Las vulnerabilidades se aprovechan realizando una acción específica y cuando s
 
 Tipos:
 Recursos: Sirven para jugar el resto de cartas. 
-Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
+Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
 Hardware: Cambia las reglas del juego. Se juega con el recurso "técnico"
 Trabajador: Otorga bonificaciones cada turno. Se juega con el recurso "dinero"
 Datos: Te otorga ventaja momentanea. Se juega con el recurso "gestión"
@@ -111,93 +111,96 @@ Cartas de Hardware:
 
 Enrutador: 1 vez en cada uno de tus turnos puedes gastar 4 recursos de hardware, si lo haces, 
 elige un efecto o una carta de la pila. Cambia sus objetivos y sus efectos
-(rápida, permanente)(Coste: 2 de Hardware)
+(rápida, permanente)(Coste: 2 de Técnico)
 
 Regla de Cortafuegos: Elige 1. Elige una carta de ataque o defensa. Elige un efecto proveniente de una carta con dicho tipo.
 La Anula. 
-(rápida, efecto)(Coste: 3 de Hardware)
+(rápida, efecto)(Coste: 3 de Técnico)
 
 Cable de red: Elige 1. Elige una carta de la pila. Elige un permanente. Siempre que tu oponente juegue esa carta o active un
 efecto del permanente escogido, consigue 1 acceso a su información. Si tienes un enrutador en juego, en su lugar consigue 2
 accesos a su información. 
-(lenta, permanente)(Coste: 2 de Hardware por opción escogida)
+(lenta, permanente)(Coste: 2 de Técnico por opción escogida)
 
 Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de cartas ni de efectos. Si tienes otras 3
 cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano. 
-(rápida, permanente)(Coste: 5 de Hardware)
+(rápida, permanente)(Coste: 5 de Técnico)
 
 Teclado: Al entrar, Obtiene 1 acceso a la información de tu oponente. Si con ello descubres una vulnerabilidad, la explotas 
 directamente. Siempre que descubras una vulnerabilidad, la explotas directamente.
-(rápida, permanente)(Coste: 5 de Hardware/ 4 de hardware y 1 de ataque)
+(rápida, permanente)(Coste: 5 de Técnico/ 4 de Técnico y 1 de ataque)
 
-RAM: Elige 1. Aumenta la cantidad máxima de recursos de hardware en 1 sobrepasando el límite. Aumenta el tamaño máximo de tu 
+RAM: Elige 1. Aumenta la cantidad máxima de recursos de Técnico en 1 sobrepasando el límite. Aumenta el tamaño máximo de tu 
 mano a 16. Además, Roba 2 cartas. Si tienes al menos otras 3 cartas de hardware, roba 1 carta más. 
-(lenta, permanente)(Coste: 3 de Hardware)
+(lenta, permanente)(Coste: 3 de Técnico)
 
 Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
 efecto. Cuando se resuelva, si tiene un efecto que permanece mientras la carta esté en juego, dicho efecto permanecerá
 durante el resto de la partida en su lugar. Juega mostrando esa carta. 
-(lenta, efecto)(Coste: 2 de hardware)
+(lenta, efecto)(Coste: 2 de Técnico)
 
 Switch: Mientras tengas el switch, puedes gastar 3 recursos adicionales de cualquier tipo, superando el límite por turno pero 
 no el límite por tipo. Si tienes un enrutador en juego en su lugar son 5 adicionales. 
-(lenta, permanente)(Coste: 3 de hardware)
+(lenta, permanente)(Coste: 3 de Técnico)
 
 Escáner: Se transforma en una copia de otra de tus carta. Si controles 3 o más cartas de hardware se transforma en 
 otra carta en su lugar.
-(rápida, polivalente)(Coste: 4 de hardware)
+(rápida, polivalente)(Coste: 4 de Técnico)
 
 Profesor Quique: Elige 1. Anexa una etiqueta HTML a un permanente. Al comienzo de cada turno, el oponente a dicho
 permanente obtiene 1 acceso a la información de su oponente. Anexa una pasta térmica a 1 permanente. Al comienzo de
 cada turno, su controlador elimina 1 acceso a su información. Debe pagar 2 recursos cualesquiera o sacrificar al Profesor
 Quique
-(Lenta, permanente-trabajador)(Coste: 5 de hardware, 2 de dinero)
+(Lenta, permanente-trabajador)(Coste: 5 de Técnico, 2 de dinero)
 
 GPU: Puedes destruir otro permanente que controles de tipo hardware. Obtienes 1 acceso a la información de tu oponente. 
-(lenta, permanente)(Coste: 3 de hardware, 2 de hacking)
+(lenta, permanente)(Coste: 3 de Técnico, 2 de hacking)
 
 Ratón: Elige 1. Destruye un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente.
-(rápida, efecto)(Coste: 1 de hardware, 2 de hacking)
+(rápida, efecto)(Coste: 1 de Técnico, 2 de hacking)
 
 Token de seguridad: Al jugarlo roba 3 cartas. Si una carta es de protección, puedes jugarla sin pagar sus recursos. 
-(rápida, efecto)(Coste: 3 de hardware, 3 de seguridad)
+(rápida, efecto)(Coste: 3 de Técnico, 3 de seguridad)
 
 HSM (módulo de seguridad): Impide que una vulnerabilidad sea explotada directamente. Además, siempre que una vulnerabilidad sea explotada 
 el rival no obtiene la bonificación correspondiente a su explotación. 
-(lenta, permanente)(Coste: 4 de hardware, 3 de seguridad)
+(lenta, permanente)(Coste: 4 de Técnico, 3 de seguridad)
 
 Disco duro: Al jugarla, descarta una carta de tu mano si no tienes otras 3 cartas de hardware en juego. 
 Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 2 más 2 por cada vez que hayas usado esta habilidad
 para devolver a tu mano la misma carta de entre tus cartas eliminadas.
-(lenta, permanente)(Coste: 1 de hardware, 1 de datos)
+(lenta, permanente)(Coste: 1 de Técnico, 1 de gestión)
 
-CPU: Aumenta la cantidad máxima de recursos de hardware que puedes usar en tu turno en 1 adicional. Puedes sobrepasar los límites
+CPU: Aumenta la cantidad máxima de recursos de Técnico que puedes usar en tu turno en 1 adicional. Puedes sobrepasar los límites
 por turno de gasto de recurso.
-(lenta, permanente)(Coste: 3 de Hardware, 1 de datos)
+(lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
 
 Bash: Destruye TODAS las cartas de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
-(rápida, efecto)(Coste: 3 de hardware, 3 de código, 3 de Datos)
+(rápida, efecto)(Coste: 3 de Técnico, 3 de código, 3 de gestión)
 
 Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
-(rápida, efecto)(Coste: 2 de hardware, 2 de código)
+(rápida, efecto)(Coste: 2 de Técnico, 2 de código)
 
 Técnico medio: Al comienzo de tu turno, puedes elegir robar 1 carta para conceder a tu oponente 1 acceso a tu información. 
-(lenta, permanente-trabajador)(Coste: 1 de hardware, 2 de dinero)
+(lenta, permanente-trabajador)(Coste: 1 de Técnico, 2 de dinero)
 
 Vendedor promedio: Al entrar, crea en el campo de tu oponente 1 trasto que le permite robar 1 carta al comienzo de cada
 uno de sus turnos. Al final de sus turnos, si dicho oponente tiene más de 3 cartas, elige 1:
 Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
-(lenta, permanente-trabajador)(Coste: 1 de hardware, 4 de dinero)
+(lenta, permanente-trabajador)(Coste: 1 de Técnico, 4 de dinero)
+
+Cartas de trabajador: 
 
 Cartas de Datos:
 ¡Claro! El mundo de los datos es vasto y en constante evolución. Aquí te presento algunos conceptos clave que te ayudarán a entender mejor este universo:
 
 Conceptos Básicos
-Dato: La unidad fundamental de información, puede ser numérico, textual, visual, etc.
-Información: Conjunto de datos organizados y procesados que aportan significado.
-Conocimiento: La comprensión e interpretación de la información, que permite tomar decisiones.
+
 Base de datos: Colección estructurada de datos, organizada para facilitar su acceso y gestión.
-Metadatos: Datos que describen otros datos, proporcionando información sobre su contenido, estructura y contexto.
+
+Metadatos: Trampa: Activala cuando el oponente juegue una carta. Intercambia una carta por otra. Si es una carta de efecto,
+redefine sus objetivos. 
+(lenta, permanente)(Coste: 4 de gestión)
 Conceptos de Análisis de Datos
 Análisis descriptivo: Resumen de los datos para comprender sus características principales (media, mediana, moda, desviación estándar).
 Análisis exploratorio: Búsqueda de patrones, tendencias y relaciones ocultas en los datos.
