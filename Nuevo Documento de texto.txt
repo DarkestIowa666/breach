@@ -1,18 +1,28 @@
 Breach: Sabotea el Servidor de tu rival.
 
 Reglas generales:
-Al comienzo de la partida los jugadores roban 5 cartas. Cualquier carta que no les guste puede ser reemplazada por otra.
-Recursos.
-Al comienzo de cada turno los jugadores suben en 1 su cantidad de recursos máxima por turno de 1 tipo en 1.
-El límite máximo de subida por tipo es de 5. Además, cada turno solo se pueden gastar como máximo 10 recursos
-(a partir de turno 10)
-Los jugadores tratarán de descubrir las 6 vulnerabilidades de su oponente. 
-Cada turno solo pueden aprovechar 1 vulnerabilidad. Ganarán si aprovechan 5 de las 6 vulnerabilidades.
-Las vulnerabilidades se aprovechan realizando una acción específica y cuando son aprovechadas se eliminan del campo.
+Al comienzo de la partida los jugadores roban 3 cartas. Cualquier carta que no les guste puede ser reemplazada por otra.
+
+Al comienzo de cada turno los jugadores suben en 1 su cantidad de recursos máxima por turno de 1 tipo en 1. Excepto los
+dos primeros turnos que la suben en 2.
+
+El límite máximo de subida por tipo es de 7. Además, cada turno solo se pueden gastar como máximo 15 recursos
+(a partir de turno 13)
+Los jugadores tratarán de descubrir las 4 de las 6 vulnerabilidades de su oponente. 
+Cada turno solo pueden aprovechar 1 vulnerabilidad o descubrir 1 vulnerabilidad
+y para ello necesitan 3 accesos a su información (removiendolos en el proceso). 
+Ganarán al explotar la última vulnerabilidad. Para explotar una vulnerabilidad esta deberá estar descubierta y cumplir una 
+determinada condición al final de tu turno. Al explotarla, te recompensará según lo difícil que haya sido explotarla.
+Cuando son explotadas, se eliminan del campo.
+
+El tamaño máximo de mano son 7 cartas.
+Al comienzo de cada turno, los jugadores roban 1 carta
+Siempre que un jugador se quede sin cartas en su baraja, colocará las cartas eliminadas en la colección, barajandolas
+de nuevo. Si un jugador no puede hacer esto también pierde.
 
 Tipos:
 Recursos: Sirven para jugar el resto de cartas. 
-Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
+Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
 Hardware: Cambia las reglas del juego. Se juega con el recurso "técnico"
 Trabajador: Otorga bonificaciones cada turno. Se juega con el recurso "dinero"
 Datos: Te otorga ventaja momentanea. Se juega con el recurso "gestión"
@@ -156,7 +166,8 @@ Quique
 GPU: Puedes destruir otro permanente que controles de tipo hardware. Obtienes 1 acceso a la información de tu oponente. 
 (lenta, permanente)(Coste: 3 de Técnico, 2 de hacking)
 
-Ratón: Elige 1. Destruye un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente.
+Ratón: Elige 1. Elimina un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente y 
+esta carta.
 (rápida, efecto)(Coste: 1 de Técnico, 2 de hacking)
 
 Token de seguridad: Al jugarlo roba 3 cartas. Si una carta es de protección, puedes jugarla sin pagar sus recursos. 
@@ -175,7 +186,7 @@ CPU: Aumenta la cantidad máxima de recursos de Técnico que puedes usar en tu t
 por turno de gasto de recurso.
 (lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
 
-Bash: Destruye TODAS las cartas de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
+Bash: Elimina TODAS las cartas de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
 (rápida, efecto)(Coste: 3 de Técnico, 3 de código, 3 de gestión)
 
 Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
@@ -191,43 +202,124 @@ Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
 
 Cartas de trabajador: 
 
-Cartas de Datos:
-¡Claro! El mundo de los datos es vasto y en constante evolución. Aquí te presento algunos conceptos clave que te ayudarán a entender mejor este universo:
+Empresario jefe:
 
-Conceptos Básicos
+Pase Admin:
 
-Base de datos: Colección estructurada de datos, organizada para facilitar su acceso y gestión.
+Trabajador todoterreno:
 
-Metadatos: Trampa: Activala cuando el oponente juegue una carta. Intercambia una carta por otra. Si es una carta de efecto,
-redefine sus objetivos. 
+Javi 10 o 0: 
+
+Tester: 
+
+Diseñador Web: 
+
+Nueva Startup:
+
+Outsourcing: 
+
+Mantenimiento: 
+
+infiltrado:
+
+Mecánico:
+()(Coste: dinero y hardware)
+Robotista: 
+()(Coste: dinero y hardware)
+Analista de seguridad:
+()(Coste: dinero y defensa)
+Especialista en respuestas a incidentes: 
+()(Coste: dinero y defensa)
+Hacker de sombrero verde:
+(lenta, permanente)(Coste: 1 de dinero, 1 de hacking)
+Bug:
+(lenta, permanente)(Coste: 4 de dinero, 2 de hacking)
+Programador Senior:
+(lenta, permanente)(Coste: dinero y código)
+niño superdotado:
+(lenta, permanente)(Coste: dinero y código)
+Arquitecto de datos:
+(lent)(Coste: dinero y datos)
+Estadista:
+()(Coste: dinero y datos)
+
+Cartas de datos:
+
+Metadatos: Trampa: Activala cuando el oponente juegue una carta. Intercambia una de tus cartas 
+en pila o en juego por otra de tu mano. (Si una carta va a la pila de esta manera, indica como la juegas)
 (lenta, permanente)(Coste: 4 de gestión)
-Conceptos de Análisis de Datos
-Análisis descriptivo: Resumen de los datos para comprender sus características principales (media, mediana, moda, desviación estándar).
-Análisis exploratorio: Búsqueda de patrones, tendencias y relaciones ocultas en los datos.
-Análisis predictivo: Utilización de modelos estadísticos y de machine learning para predecir eventos futuros.
-Análisis prescriptivo: Recomendación de acciones basadas en los resultados del análisis predictivo.
-Conceptos de Ciencia de Datos
-Big Data: Grandes volúmenes de datos que se generan a alta velocidad y variedad, y que requieren tecnologías especializadas para su procesamiento.
-Machine Learning: Capacitación de sistemas informáticos para aprender de los datos y realizar tareas sin ser programados explícitamente.
-Deep Learning: Subconjunto del machine learning que utiliza redes neuronales artificiales para modelar datos complejos.
-Inteligencia Artificial: Simulación de procesos de inteligencia humana por parte de máquinas, como el aprendizaje, el razonamiento y la resolución de problemas.
-Conceptos Técnicos
-Data mining: Proceso de descubrimiento de patrones en grandes conjuntos de datos.
-Data warehousing: Almacenamiento de datos de una organización para su análisis y toma de decisiones.
-ETL (Extract, Transform, Load): Proceso de extracción, transformación y carga de datos en un data warehouse.
-Cloud computing: Entrega de servicios informáticos a través de Internet, como almacenamiento y procesamiento de datos.
-Conceptos Relacionados
-Visualización de datos: Representación gráfica de datos para facilitar su comprensión.
-Data governance: Conjunto de políticas y procesos para garantizar la calidad y seguridad de los datos.
-Ética de los datos: Consideración de los aspectos éticos en la recopilación, uso y divulgación de datos.
-Conceptos Específicos de Dominios
-Business Intelligence (BI): Uso de tecnologías analíticas para convertir datos en información accionable para tomar decisiones de negocio.
-Data Science: Aplicación de métodos científicos, procesos, algoritmos y sistemas para extraer conocimiento y conclusiones a partir de datos estructurados y no estructurados.
-¿Te gustaría profundizar en alguno de estos conceptos? Puedo explicarte con más detalle o proporcionarte ejemplos prácticos.
 
-Además, puedo ayudarte con:
+Desviación estandar: Si te han sobrado hasta 2 recursos este turno, almacenalos para tu siguiente turno como recursos adicionales
+para dicho turno (no puedes romper el límite por tipo).
+(lenta, permanente)(Coste: 3 de gestión)
 
-Términos específicos: Si tienes alguna palabra o frase relacionada con los datos que no entiendes, pregúntame.
-Ejemplos prácticos: Te puedo dar ejemplos de cómo se aplican estos conceptos en diferentes industrias.
-Herramientas y tecnologías: Te puedo recomendar herramientas y tecnologías utilizadas en el análisis de datos.
-¿Qué te gustaría aprender hoy?
+Delete FROM: Obtiene 1 acceso a la mano de tu oponente y le hace descartar una carta
+(rápida, efecto)(Coste: 2 de gestión)
+
+Machine Learning: Elige 1 carta de tu oponente que esté en la pila. Añade una copia a tu baraja y destruye el Machine learning
+(instantánea, efecto)(Coste: 3 de gestión)
+
+Análisis completo: Trampa: Activala si al final del turno de tu oponente, este ha jugado 3 o más cartas o ninguna carta. 
+Descubre una de sus vulnerabilidades directamente.
+(lenta, permanente)(Coste: 4 de gestión)
+
+Big Data: Cuando big data entre al campo, roba 1 carta y obtiene 1 acceso a la información de tu oponente
+(lenta, permanente)(Coste: 4 de gestión)
+
+Deep learning: Explota una vulnerabilidad descubierta de tu oponente. Si has jugado Machine learning esta partida, en su lugar 
+explota cualquier vulnerabilidad. En cualquier caso destruye esta carta.
+(rápida, efecto)(Coste: 5 de gestión y 1 de hacking)
+
+Warehousing: Roba 1 carta de la mano de tu oponente que se añade a tu colección tras ser eliminada
+(lenta, permanente)(Coste: 2 de gestión)
+
+Data mining: Tu oponente juega mostrandote sus cartas trampa. Además, si controlas 3 o más cartas de tipo
+datos, tu oponente también juega mostrandote una carta de su mano. (Eligida por ti al azar)
+(rápida, efecto)(Coste: 1 de gestión)
+
+Cloud Computing: Elige 1 al comienzo de cada uno de tus turnos. Devuelve 1 permanente que controlas, Roba 1 carta
+de la mano de tu oponente, pon una carta destruida en tu lista de cartas eliminadas. 
+(lenta, permanente)(Coste: 5 de gestión, 1 de Hardware, 2 de código, 1 de cualquier tipo)
+
+Fuga de datos: Obtiene 1 acceso a la información de tu oponente por cada 2 cartas que tenga en su mano redondeando
+hacia abajo y hasta un máximo de 3.
+(lenta, efecto)(Coste: 2 de gestión, 4 de hacking)
+
+Encriptación: Obtiene 1 acceso a la información de tu oponente. Si una vulnerabilidad ya ha sido explotada, tu oponente
+pierde su próximo turno. 
+(instantánea, efecto)(Coste: 4 de gestión, 4 de hacking, 1 de código)
+
+Auditoría: Trampa: Activa esta carta cuando tu oponente juegue una carta de efecto rápida o instantánea o esta vaya a 
+resolverse. La anula. 
+(lenta, permanente)(Coste: 4 de gestión / 2 de gestión y 2 de defensa)
+
+Contraseña fuerte: Elige 1. Devuelve un permanente que controles a tu mano o anula una carta trampa que se ha activado este turno
+Puedes pagar solo 2 de gestión para devolver un permanente que controles a tu mano, pero concede a tu oponente 1 acceso a tu 
+información si controla 3 o más permanentes.
+(rápida, efecto)(Coste: 2 de gestión y 2 de defensa)
+
+Modular: Destruye 1 permanente de tipo código o datos
+(lenta, efecto)(Coste: 3 de gestión, 2 de código)
+
+Objeto: Al momento de resolverse, se transforma en una carta de tipo código o datos que controles.
+(lenta, polivalente)(Coste: 3 de gestión, 3 de código)
+
+Tarjeta gráfica: Aumenta la capacidad de tus componentes en 2 por cada fila. 
+(lenta, permanente)(Coste: 2 de gestión, 2 de hardware)
+
+franCisco, experto en redes: Mientras controles a franCisco nadie puede hacer objetivo al resto de permanentes
+del tablero. franCisco tiene 3 contadores de arquitectura. En cada turno, puedes gastar 1 en cualquier momento para elige 1:
+Robar 1 carta, realizar 1 acceso a la información de tu oponente, otorgar a otra carta inmunidad, tu oponente realiza 
+2 accesos a tu información. Cuando franCisco deje el campo es destruido. 
+(lenta, permanente-trabajdor)(Coste: 2 de gestión, 2 de hardware, 2 de dinero)
+
+Ingeniero de datos: Puedes elegir 1 adicional de tus cartas con elige 1. Al comienzo de cada tuno de tus turnos, 
+puedes regresar un permanente que controles a tu mano.
+(rápida, permanente-trbajador)(Coste: 2 de gestión, 4 de dinero)
+
+Disminuir la productividad: Despide a un trabajador y obtiene 1 acceso a la información de tu oponente
+(rápida, efecto)(Coste: 3 de gestión, 2 de dinero)
+
+Cartas de ataque:
+
+Cartas de defensa:
