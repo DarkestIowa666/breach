@@ -34,6 +34,30 @@ puede levantarlas si obtiene 3 accesos a información. Si explota 3 de tus brech
 Puede haber cartas de varios tipos. Para explotar brechas deberá activar condiciones específicas.
 No son cartas jugables como tal.
 
+En el tablero hay 8 casillas, 4 en la fila trasera y 4 en la fila delantera. (aunque se pueden ampliar con cartas)
+Una carta que sea de tipo trabajador o de tipo trampa, independientemente de sus otros tipos, solo puede colocarse 
+en la fila trasera. 
+Las vulnerabilidades se ubicarán a un lado del tablero principal. También existe una zona donde irá la colección, las
+cartas eliminadas y las destruidas (baraja, descartes y exilio respectivamente)
+Respecto a los trabajadores, un jugador no puede controlar 2 trabajadores con el mismo nombre. Si un trabajador fuera
+a entrar al campo y ya existe uno con nombre idéntico bajo el control del mismo jugador, entonces dicho jugador elige si
+el nuevo permanente reemplaza la carta ya existente en el campo o se anula.
+
+Las cartas pueden ser de varios tipos:
+Permanente/Efecto: Si pasa al campo o se elimina tras resolverse.
+Trampa: Se ubica bocabajo, generalmente también será permanente.
+Trabajador: Representa a una persona y debe colocarse en la fila trasera. Normalmente permanente.
+Lenta, rápida o instantánea. Representa la velocidad con que pueden usarse:
+Lenta: Se juega solo durante tu turno o al final del turno del oponente cuando este ha declarado que no hará 
+nada más y siempre que no haya nada en la pila o por resolverse.
+Rápida: Se puede jugar durante tu turno o al final del turno del oponente cuando este ha declarado que no hará 
+nada más. Además se puede jugar después de que el oponente haya jugado 1 o más cartas a la pila y declare no seguir 
+jugando nada más.
+Instantánea: Se puede jugar de la misma manera que las cartas rápida, solo que su resolución es inmediata y no admite respuestas
+del oponente. Además, después de jugar una carta instantánea puedes seguir haciendo más cosas antes de cederle prioridad.
+
+La colección cuenta con 23 cartas. Puedes tener 2 cartas iguales como máximo en tu colección.
+
 Cartas de Código:
 
 Cambio de condiciones: Si un efecto fuera a hacerte descartar una carta o
@@ -85,7 +109,7 @@ Interfaz gráfica: Elige 1. remueve 2 acceso a tu información. Realiza 2 acceso
 Roba 2 cartas.
 (instantánea, efecto)(Coste: 3 de desarrollo, 2 de gestion, 1 de hacking) (imgref: netbeans interfaz)
 
-Apagón: Tu oponente salta su próximo turno y obtienes 1 acceso a su información
+Apagón: Tu oponente no puede jugar más de 1 carta en su próximo turno y obtienes 1 acceso a su información
 (ráfaga, permanente)(Coste: 5 de desarrollo, 3 de hacking) (imgref: farolas apagadas chisporroteando)
 
 Formateo rápido: Elimina todos los permanentes. Crea en la mano de tu oponente 1 carta llamada "copia de 
@@ -178,7 +202,7 @@ el rival no obtiene la bonificación correspondiente a su explotación.
 (lenta, permanente)(Coste: 4 de Técnico, 3 de seguridad)
 
 Disco duro: Al jugarla, descarta una carta de tu mano si no tienes otras 3 cartas de hardware en juego. 
-Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 2 más 2 por cada vez que hayas usado esta habilidad
+Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 3
 para devolver a tu mano la misma carta de entre tus cartas eliminadas.
 (lenta, permanente)(Coste: 1 de Técnico, 1 de gestión)
 
@@ -187,7 +211,7 @@ por turno de gasto de recurso.
 (lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
 
 Bash: Elimina TODAS las cartas de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
-(rápida, efecto)(Coste: 3 de Técnico, 3 de código, 3 de gestión)
+(rápida, efecto)(Coste: 4 de Técnico, 3 de código, 3 de gestión)
 
 Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
 (rápida, efecto)(Coste: 2 de Técnico, 2 de código)
@@ -202,47 +226,108 @@ Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
 
 Cartas de trabajador: 
 
-Empresario jefe:
+Empresario jefe: Cuando el empresario jefe entre al campo, despide un trabajador de tu oponente.
+Al comienzo de tu turno, activa un efecto de entrada al campo de una de tus otras cartas.
+(lenta, permanente-trabajador)(Coste: 5 de dinero, 1 de gestión)
 
-Pase Admin:
+Pase Admin: Obtienes 1 acceso a la información de tu oponente. Durante el resto del turno, no se puede
+acceder a tu información y las cartas que te hagan objetivo directamente a ti no tienen efecto.
+(rápida, efecto)(Coste: 2 de dinero, 1 de código, 1 de datos)
 
-Trabajador todoterreno:
+Trabajador todoterreno: Al comienzo de tu fase de robo, roba una carta adicional. 
+(lenta, permanente-trabajador)(Coste: 2 de dinero)
 
-Javi 10 o 0: 
+Javi 10 o 0: Trampa: Examina la última carta que hayas jugado a parte de esta. Activa OBLIGATORIAMENTE esta trampa.
+cuando el oponente lance una carta si tú al menos has jugado 1 carta. Si la última carta jugada por ti y la de tu oponente
+tienen un coste par o impar (el mismo para ambas) anulas la carta.
+Mientras Javi siga en juego, Javi examina todas las cartas que lance tu oponente y anulará cualquiera que tenga un coste 
+convertido igual a la carta que activó esta trampa.
+(lenta, permanente-trabajador)(Coste: 5 de dinero, 2 de código)
 
-Tester: 
+Tester: Consigue 1 acceso a la información de tu oponente. Siempre que tu oponente juegue una carta, tu oponente
+elige 1: Te muestra indefinidamente 1 carta de su mano que no te esté mostrando. Realizas 1 acceso a su información
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
 
 Diseñador Web: 
 
-Nueva Startup:
+Nueva Startup: La nueva Startup solo puede ser colocada en la fila trasera. Siempre que obtengas 1 acceso a
+la información de tu oponente, pon 1 contador sobre la nueva Startup, hasta un máximo de 3.
+Al comienzo de tu turno, obtienes 1 recurso adicional por contador de un tipo específico solo para ese turno. 
+Puede superar los límites por tipo y por turno.
+(lenta, permanente-trabajador)(Coste: 5 de dinero, 1 de gestión)
 
-Outsourcing: 
+Outsourcing: Busca un trabajador en tu colección y ponlo directamente en el campo. 
+Al final de tu próximo turno, el trabajador es despedido.
+(lenta, efecto)(Coste: 4 de dinero)
 
-Mantenimiento: 
+Trabajador de mantenimiento de código: Cuando entre al campo, baraja tu mano en tu mazo y roba 3 cartas.
+Si un permanente que controlas fuese a ser destruido, puedes sacrificar el trabajador de mantenimiento de código y
+ese permanente es indestructible hasta el final del turno.
+(lenta, permanente)(Coste: 2 de dinero, 3 de código)
 
-infiltrado:
+infiltrado: Anexa esta carta a un permanente de trabajador de tu oponente. Mientras esta carta siga en juego, 
+Cada turno coloca 1 contador de información. Después si tiene 2 o más retira todos los contadores y obtienes
+1 acceso a la información de tu oponente
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
 
-Mecánico:
-()(Coste: dinero y hardware)
-Robotista: 
-()(Coste: dinero y hardware)
-Analista de seguridad:
-()(Coste: dinero y defensa)
-Especialista en respuestas a incidentes: 
-()(Coste: dinero y defensa)
-Hacker de sombrero verde:
-(lenta, permanente)(Coste: 1 de dinero, 1 de hacking)
-Bug:
-(lenta, permanente)(Coste: 4 de dinero, 2 de hacking)
-Programador Senior:
-(lenta, permanente)(Coste: dinero y código)
-niño superdotado:
-(lenta, permanente)(Coste: dinero y código)
-Arquitecto de datos:
-(lent)(Coste: dinero y datos)
-Estadista:
-()(Coste: dinero y datos)
+//Modificar esstas: 
 
+Mecánico: Al comienzo de tu turno, puedes reparar una carta de hardware destruida, devolviéndola al campo. Si lo haces, esa carta no puede activar sus efectos este turno.
+Una vez por turno, puedes pagar 1 de hardware para dar a una de tus cartas de hardware "indestructible" hasta tu próximo turno.
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 2 de hardware)
+
+Robotista: Cuando el Robotista entra en juego, crea un "Robot" (ficha de permanente) con la habilidad: "Al comienzo de tu turno, obtén 1 acceso a la información de tu oponente".
+Una vez por turno, puedes pagar 2 de hardware para crear otro "Robot".
+(lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de hardware)
+
+Analista de seguridad: Cuando el Analista de seguridad entra en juego, mira las 3 primeras cartas de tu mazo. Puedes revelar una carta de defensa entre ellas y añadirla a tu mano.
+Las cartas de defensa que juegas cuestan 1 menos de jugar (hasta un mínimo de 1).
+
+Especialista en respuestas a incidentes
+(rápida, permanente-trabajador)
+Coste: 4 de dinero, 3 de defensa
+Cuando una de tus vulnerabilidades está a punto de ser explotada, puedes sacrificar al Especialista en respuestas a incidentes para prevenirlo y obtener 2 accesos a la información de tu oponente.
+Mientras esté en juego, reduce en 1 el número de accesos necesarios para explotar tus vulnerabilidades (mínimo 1).
+
+Hacker de sombrero verde
+(lenta, permanente-trabajador)
+Coste: 1 de dinero, 1 de hacking
+Al final de tu turno, si has obtenido al menos 1 acceso a la información de tu oponente este turno, puedes pagar 1 de hacking para descubrir una vulnerabilidad de tu oponente.
+Si controlas 3 o más cartas de hacking, el Hacker de sombrero verde gana: "Una vez por turno, puedes pagar 2 de hacking para explotar una vulnerabilidad descubierta".
+
+Bug
+(lenta, permanente-trabajador)
+Coste: 4 de dinero, 2 de hacking
+Cuando Bug entra en juego, anexa hasta dos cartas de tu mano a él boca abajo.
+Al comienzo de tu turno, puedes revelar una de las cartas anexadas y jugarla sin pagar su coste. Si lo haces, tu oponente obtiene 1 acceso a tu información.
+Si Bug deja el campo, las cartas anexadas son destruidas.
+
+Programador Senior
+(lenta, permanente-trabajador)
+Coste: 3 de dinero, 3 de código
+Cuando el Programador Senior entra en juego, puedes buscar en tu mazo una carta de código y añadirla a tu mano. Luego, baraja tu mazo.
+Una vez por turno, puedes descartar una carta de código para copiar el efecto de otra carta de código en tu cementerio sin pagar su coste.
+
+Niño superdotado
+(lenta, permanente-trabajador)
+Coste: 2 de dinero, 2 de código
+El Niño superdotado entra en juego con 3 contadores de "Genialidad".
+Una vez por turno, puedes remover un contador de "Genialidad" para copiar el efecto de cualquier carta de código en juego.
+Cuando se quede sin contadores, transforma el Niño superdotado en un "Programador Senior".
+
+Arquitecto de datos
+(lenta, permanente-trabajador)
+Coste: 3 de dinero, 3 de datos
+Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. Puedes reorganizarlas en cualquier orden.
+Al comienzo de tu turno, puedes mirar la primera carta de tu mazo. Si es una carta de datos, puedes revelarla y añadirla a tu mano.
+
+Estadista
+(lenta, permanente-trabajador)
+Coste: 2 de dinero, 2 de datos
+Cuando el Estadista entra en juego, cuenta el número de cartas en tu mano y en la de tu oponente. Si tienes menos cartas, roba hasta igualar.
+Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 1 de datos para robar una carta.
+
+//hasta aquí por modificar
 Cartas de datos:
 
 Metadatos: Trampa: Activala cuando el oponente juegue una carta. Intercambia una de tus cartas 
@@ -286,7 +371,7 @@ hacia abajo y hasta un máximo de 3.
 (lenta, efecto)(Coste: 2 de gestión, 4 de hacking)
 
 Encriptación: Obtiene 1 acceso a la información de tu oponente. Si una vulnerabilidad ya ha sido explotada, tu oponente
-pierde su próximo turno. 
+no puede jugar más de 1 carta en su próximo turno. 
 (instantánea, efecto)(Coste: 4 de gestión, 4 de hacking, 1 de código)
 
 Auditoría: Trampa: Activa esta carta cuando tu oponente juegue una carta de efecto rápida o instantánea o esta vaya a 
