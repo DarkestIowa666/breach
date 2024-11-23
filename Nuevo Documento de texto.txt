@@ -20,6 +20,10 @@ Al comienzo de cada turno, los jugadores roban 1 carta
 Siempre que un jugador se quede sin cartas en su baraja, colocará las cartas eliminadas en la colección, barajandolas
 de nuevo. Si un jugador no puede hacer esto también pierde.
 
+Fases del turno:
+Efectos del comienzo de turno
+Realizar acciones
+Efectos del final del turno
 Tipos:
 Recursos: Sirven para jugar el resto de cartas. 
 Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
@@ -48,8 +52,7 @@ Permanente/Efecto: Si pasa al campo o se elimina tras resolverse.
 Trampa: Se ubica bocabajo, generalmente también será permanente.
 Trabajador: Representa a una persona y debe colocarse en la fila trasera. Normalmente permanente.
 Lenta, rápida o instantánea. Representa la velocidad con que pueden usarse:
-Lenta: Se juega solo durante tu turno o al final del turno del oponente cuando este ha declarado que no hará 
-nada más y siempre que no haya nada en la pila o por resolverse.
+Lenta: Se juega solo durante tu turno y siempre que no haya nada en la pila o por resolverse y no se haya jugado otra carta.
 Rápida: Se puede jugar durante tu turno o al final del turno del oponente cuando este ha declarado que no hará 
 nada más. Además se puede jugar después de que el oponente haya jugado 1 o más cartas a la pila y declare no seguir 
 jugando nada más.
@@ -57,6 +60,13 @@ Instantánea: Se puede jugar de la misma manera que las cartas rápida, solo que
 del oponente. Además, después de jugar una carta instantánea puedes seguir haciendo más cosas antes de cederle prioridad.
 
 La colección cuenta con 23 cartas. Puedes tener 2 cartas iguales como máximo en tu colección.
+
+Regla de la Excepción de tiempo por vulnerabilidad. 
+Durante la fase de descubrir / explotar vulnerabilidades, si no has descubierto una vulnerabilidad ni explotado ninguna
+y tenías al menos una vulnerabilidad descubierta al comienzo de tu turno, puedes poner 1 contador de tiempo sobre ti. 
+Siempre que se descubren o explotan vulnerabilidades se remueven estos contadores. 
+Si tienes 3 contadores de tiempo y fueses a poner 1 más, en su lugar remuevelos todos y explota 1 vulnerabilidad 
+descubierta. Una vulnerabilidad explotada de esta forma no concede efectos positivos a quien la explota.
 
 Cartas de Código:
 
@@ -270,64 +280,56 @@ Cada turno coloca 1 contador de información. Después si tiene 2 o más retira 
 1 acceso a la información de tu oponente
 (lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
 
-//Modificar esstas: 
-
-Mecánico: Al comienzo de tu turno, puedes reparar una carta de hardware destruida, devolviéndola al campo. Si lo haces, esa carta no puede activar sus efectos este turno.
-Una vez por turno, puedes pagar 1 de hardware para dar a una de tus cartas de hardware "indestructible" hasta tu próximo turno.
+Mecánico: 1 vez en cada uno de tus turnos, puedes pagar 5 de dinero, si lo haces, pon una carta de hardware eliminada en el campo
+bajo el control de su propietario
 (lenta, permanente-trabajador)(Coste: 3 de dinero, 2 de hardware)
 
-Robotista: Cuando el Robotista entra en juego, crea un "Robot" (ficha de permanente) con la habilidad: "Al comienzo de tu turno, obtén 1 acceso a la información de tu oponente".
-Una vez por turno, puedes pagar 2 de hardware para crear otro "Robot".
+Robotista: Cuando el Robotista entra en juego, crea un "Robot" (ficha de permanente) con la habilidad: "Al comienzo de tu turno, 
+obtén 1 acceso a la información de tu oponente". Depués paga 2 de dinero o el Robot es sacrificado. 
+Al comienzo de tu turno, si no controlas un robot puedes pagar 4 de dinero para crear un robot.
 (lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de hardware)
 
-Analista de seguridad: Cuando el Analista de seguridad entra en juego, mira las 3 primeras cartas de tu mazo. Puedes revelar una carta de defensa entre ellas y añadirla a tu mano.
-Las cartas de defensa que juegas cuestan 1 menos de jugar (hasta un mínimo de 1).
+Analista de seguridad: Cuando el Analista de seguridad entra en juego, mira las 3 primeras cartas de tu mazo. 
+Puedes revelar una carta de defensa o datos entre ellas y añadirla a tu mano.
+Tus cartas de trabajador, defensa y datos cuestan 1 recurso menos del tipo que quieras, pero no menos de 1 por tipo.
 
-Especialista en respuestas a incidentes
-(rápida, permanente-trabajador)
-Coste: 4 de dinero, 3 de defensa
-Cuando una de tus vulnerabilidades está a punto de ser explotada, puedes sacrificar al Especialista en respuestas a incidentes para prevenirlo y obtener 2 accesos a la información de tu oponente.
-Mientras esté en juego, reduce en 1 el número de accesos necesarios para explotar tus vulnerabilidades (mínimo 1).
+Especialista en respuestas a incidentes: Cuando una vulnerabilidad sea explotada, elige 1: 
+Elige una vulnerabilidad descubierta y cubrela. Roba 2 cartas y obtienes 3 recursos este turno que puedes gastar para cualquier carta.
+(rápida, permanente-trabajador)(Coste: 2 de dinero, 4 de defensa)
 
-Hacker de sombrero verde
-(lenta, permanente-trabajador)
-Coste: 1 de dinero, 1 de hacking
-Al final de tu turno, si has obtenido al menos 1 acceso a la información de tu oponente este turno, puedes pagar 1 de hacking para descubrir una vulnerabilidad de tu oponente.
-Si controlas 3 o más cartas de hacking, el Hacker de sombrero verde gana: "Una vez por turno, puedes pagar 2 de hacking para explotar una vulnerabilidad descubierta".
+Hacker de sombrero verde: Al final de tu turno, si has obtenido al menos 2 acceso a la información de tu oponente este turno, puedes 
+pagar 3 de hacking para robar 1 carta. Si la carta robada es de ataque obtienes 1 acceso a la información.
+(lenta, permanente-trabajador)(Coste: 1 de dinero, 2 de hacking)
 
-Bug
-(lenta, permanente-trabajador)
-Coste: 4 de dinero, 2 de hacking
-Cuando Bug entra en juego, anexa hasta dos cartas de tu mano a él boca abajo.
-Al comienzo de tu turno, puedes revelar una de las cartas anexadas y jugarla sin pagar su coste. Si lo haces, tu oponente obtiene 1 acceso a tu información.
-Si Bug deja el campo, las cartas anexadas son destruidas.
+Bug: Coloca el bug en una casilla de tu oponente. Él puede pagar 2 de dinero, 2 de código o 2 de
+datos para deshacerse de él.
+(rápida, permanente)(Coste: 0 de dinero, 0 de hacking)
 
-Programador Senior
-(lenta, permanente-trabajador)
-Coste: 3 de dinero, 3 de código
-Cuando el Programador Senior entra en juego, puedes buscar en tu mazo una carta de código y añadirla a tu mano. Luego, baraja tu mazo.
-Una vez por turno, puedes descartar una carta de código para copiar el efecto de otra carta de código en tu cementerio sin pagar su coste.
+Programador Senior: Cuando el Programador Senior aparece en el campo, puedes buscar en tu mazo una carta de código 
+y añadirla a tu mano. Luego, baraja tu mazo. Una vez en tus turnos, puedes descartar una carta de código para jugar 
+otra carta de código de tus cartas eliminadas.
+(lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de código)
 
 Niño superdotado
 (lenta, permanente-trabajador)
 Coste: 2 de dinero, 2 de código
-El Niño superdotado entra en juego con 3 contadores de "Genialidad".
-Una vez por turno, puedes remover un contador de "Genialidad" para copiar el efecto de cualquier carta de código en juego.
-Cuando se quede sin contadores, transforma el Niño superdotado en un "Programador Senior".
+Una vez en tus turnos, puedes descartar una carta de código anexandola al niño superdotado. 
+Puedes jugar las cartas anexadas a él pagando 2 de código menos (pero no menos de 1)
+Si el Niño superdotado tiene 3 cartas descartadas, puedes descartar una carta más para transformarlo en Programador
+Senior
 
-Arquitecto de datos
-(lenta, permanente-trabajador)
-Coste: 3 de dinero, 3 de datos
-Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. Puedes reorganizarlas en cualquier orden.
-Al comienzo de tu turno, puedes mirar la primera carta de tu mazo. Si es una carta de datos, puedes revelarla y añadirla a tu mano.
+Arquitecto de datos: Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. 
+Puedes reorganizarlas en cualquier orden. Al comienzo de tu turno, puedes mirar la primera carta de tu mazo y ponerla 
+en tus cartas eliminadas.
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de datos)
 
 Estadista
 (lenta, permanente-trabajador)
 Coste: 2 de dinero, 2 de datos
-Cuando el Estadista entra en juego, cuenta el número de cartas en tu mano y en la de tu oponente. Si tienes menos cartas, roba hasta igualar.
-Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 1 de datos para robar una carta.
+Cuando el Estadista entra en juego, roba hasta igualar el número de cartas de tu oponente.
+Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 2 de datos para robar una carta.
 
-//hasta aquí por modificar
+
 Cartas de datos:
 
 Metadatos: Trampa: Activala cuando el oponente juegue una carta. Intercambia una de tus cartas 
