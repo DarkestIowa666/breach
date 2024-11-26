@@ -409,4 +409,67 @@ Disminuir la productividad: Despide a un trabajador y obtiene 1 acceso a la info
 
 Cartas de ataque:
 
+Unicornio de troya: Al jugar esta carta, eliminala y crea una ficha Unicornio de troya. Baraja el mazo de tu oponente e 
+introducelo ahí. Esta ficha es una carta que al ser robada, debe ser mostrada y puesta en las cartas eliminadas. Cuando esto
+suceda, obtienes 1 acceso a la información de tu oponente y él roba otra carta
+(lenta, efecto)(Coste: 1 de hacking)
+
+Gusano: Por cada carta en la colección de tu oponente de que no haya empezado inicialmente en él, crea una copia y añadela a su mazo.
+Después baraja su mazo y sus cartas eliminadas en él.
+(lenta, efecto)(Coste: 5 de hacking)
+
+Ransomware: Puedes pagar su coste de sobrecarga tantas veces como quieras. Por cada vez sobrecargado, elige una carta más y 
+realiza 1 acceso a su información.
+Tú oponente muestra su mano y eliges una carta de ahí. Destruye esa carta mientras Ransomware esté en juego.
+Al comienzo de cada turno, tu oponente puede gastar recursos para poner esa misma cantidad de contadores de rescate sobre 
+Ransomware. En cualquier momento que Ransomware tenga una cantidad de contadores de rescate igual al coste convertido total de las 
+cartas destruidas, Ransomware es destruido. Mientras tu oponente no tenga cartas de defensa en juego, Ransomware no puede ser 
+objetivo de sus cartas.
+(lenta, permanente)(Coste: 3 de hacking, sobrecarga: 3)
+
+Ingeniería social: Al comienzo de tu turno, tu oponente te muestra la carta con el mayor coste convertido que tenga entre sus
+cartas y juega mostrandotela indefinidamente. Si tu oponente no te había revelado esa carta antes, realizas 1 acceso a su
+información.
+(lenta, permanente)(Coste: 4 de hacking)
+
+Phishing: Obtienes 1 acceso a la información de tu oponente. Si controlas una carta llamada ingeniería social, en su lugar
+obtienes 2 accesos a la información de tu oponente.
+(lenta, efecto)(Coste: 3 de hacking)
+
+Virus: Al jugar esta carta, eliminala y crea una ficha Virus. Baraja el mazo de tu oponente e 
+introducelo ahí. Esta ficha es una carta que al ser robada, debe ser mostrada y puesta en las cartas eliminadas. Cuando esto
+suceda, La próxima carta de tu oponente cuesta 1 recurso de cualquier tipo extra y él roba otra carta
+Este efecto puede acumularse hasta un máximo de 5 veces.
+(lenta, efecto)(Coste: 1 de hacking)
+
+Ciberdelincuente: Cada vez que tu oponente robe 1 carta que deba mostrar, roba 1 carta y obtienes 3 recursos de cualquier tipo que
+se agotan al final de este turno. Tu tamaño máximo de mano es de 15 cartas.
+En cualquier momento, puedes pagar 12 recursos de cualquier tipo para realizar 1 acceso a la información de tu oponente. 
+(lenta, permanente-trabajador)(Coste: 5 de hacking)
+
+Denegación de servicio: La próxima carta o efecto que juegue o se active de tu oponente en este turno, se anula. 
+Si juegas esta carta como una carta rápida, tu oponente obtiene 2 accesos a tu información.
+(lenta-rápida, efecto)(Coste: 4 de hacking)
+
+Día 0: Hasta el final de este turno, tu oponente no puede remover accesos a su información ni cubrir vulnerabilidades 
+descubiertas. Tampoco puede evitar de ninguna manera que sus vulnerabilidades sean explotadas. Él obtiene 1 acceso
+a tu información.
+(rápida, instantánea)(Coste: 2 de hacking)
+
+
+Inyección SQL(hacking/datos)
+Robo de identidad(hacking/datos)
+
+Exploit (hacking/desarrollo)
+Ingeniería inversa (hacking/desarrollo)
+
+Rootkit: (hacking/defensa)(no te pueden hacer objetivo)
+El tiburón de los datos (hacking/defensa)
+
+Firmware: (hacking/hardware)
+Protocolo UART: (hacking/hardware)
+
+Insider: (hacking/trabajador)
+Extorsión: (hacking/trabajador)
+
 Cartas de defensa:
