@@ -454,22 +454,118 @@ Si juegas esta carta como una carta rápida, tu oponente obtiene 2 accesos a tu 
 Día 0: Hasta el final de este turno, tu oponente no puede remover accesos a su información ni cubrir vulnerabilidades 
 descubiertas. Tampoco puede evitar de ninguna manera que sus vulnerabilidades sean explotadas. Él obtiene 1 acceso
 a tu información.
-(rápida, instantánea)(Coste: 2 de hacking)
+(instantánea, efecto)(Coste: 2 de hacking)
 
+Inyección SQL: Descubre una vulnerabilidad del oponente. Durante tu próximo turno, no puedes jugar ninguna carta
+ni explotar una vulnerabilidad de tu oponente. Al comienzo de la fase de robo de tu próximo turno, si controlas
+3 o más cartas de hardware, roba la carta del mazo de tu oponente. Juegas mostrando esa carta de tu mano y puedes 
+lanzarla pagando su coste con cualquier tipo de recurso. Después va a tu montón de cartas eliminadas
+(lenta, efecto)(Coste: 5 de hacking y 5 de datos)
 
-Inyección SQL(hacking/datos)
-Robo de identidad(hacking/datos)
+Robo de identidad: Durante el próximo turno de su oponente, tú juegas en su lugar. No puedes jugar tus propias cartas hasta
+el final de ese turno. Mientras tengas recursos que puedas gastar, debes gastarlos. Esta carta es destruida después de ser
+jugada. Solo puedes llevar 1 en tu colección inicial.
+(lenta, efecto)(Coste: 5 de hacking, 5 de datos, 3 de desarrollo, 2 de seguridad, 2 de defensa)
 
-Exploit (hacking/desarrollo)
-Ingeniería inversa (hacking/desarrollo)
+Exploit (hacking/desarrollo): Obtiene 1 acceso a la información de tu oponente. Si has jugado "Día 0" o "Inyección SQL" 
+este turno, obtiene 1 acceso a la información de tu oponente adicional.
+(lenta, efecto)(Coste: 3 de hacking, 3 de desarrollo)
 
-Rootkit: (hacking/defensa)(no te pueden hacer objetivo)
-El tiburón de los datos (hacking/defensa)
+Ingeniería inversa: Anula 1 carta. Elige 1. Transforma la carta anulada en una ficha Unicornio de troya o ficha Virus. Barájala
+Inmediatamente en el mazo de tu oponente. Obtiene 1 acceso a la información de tu oponente. Pon esa carta en la parte superior de
+tu colección.
+(rápida, efecto)(Coste: 4 de hacking, 4 de desarrollo)
 
-Firmware: (hacking/hardware)
-Protocolo UART: (hacking/hardware)
+Rootkit: Juega esta carta sobre un espacio del oponente. Mientras la controle, las cartas que tienen efecto sobre ti directamente
+no tienen efecto. Al comienzo del turno de tu oponente, él puede gastar todos sus recursos para destruir esta carta.
+(lenta, permanente)(Coste: 3 de hacking, 3 de defensa)
 
-Insider: (hacking/trabajador)
-Extorsión: (hacking/trabajador)
+El tiburón de los datos: Mira la primera carta del mazo del enemigo. Cuando la robe, él juega mostrandola. Cuando la juegue,
+si es una carta permanente, copias su efecto de "al entrar al campo" y lo juegas. Si es una carta de efecto, mira la primera
+carta del mazo de tu oponente y cuando la robe, juega mostrandola. 
+(instantánea, efecto)(Coste: 2 de hacking y 2 defensa)
+
+Firmware: Anexa esta carta a un permanente de tipo hardware. Te haces con su control (muevelo a una de tus casillas)
+La carta permanece bajo tu control mientras tenga anexada "firmware".
+(lenta, permanente)(Coste: 4 de hacking, 4 de hardware)(hacking/hardware)
+
+Protocolo UART: Mueve 1 carta del enemigo a otra ubicación. Cualquier carta que haga objetivo a esa carta es anulada.
+(rápida, efecto)(Coste: 4 de hacking, 1 de hardware)
+
+Insider: Al comienzo de cada dos turnos de tu oponente, desde el próximo, él elige 1. 
+Sacrifica un permanente, descarta 1 carta, concede a tu oponente 1 acceso a su información. 
+(lenta, permanente-trabajador) (Coste: 5 de hacking, 5 de trabajador)(hacking/trabajador)
+
+Extorsión: Anexa esta carta a una carta de tipo trabajador. Mientras esta carta está anexada a ese
+trabajador, él pierde todas sus habilidades y efectos. (hacking/trabajador)
+(lenta, permanente-trabajador)(Coste: 4 de hacking, 4 de trabajador)
 
 Cartas de defensa:
+Traducción al español:
+Sugerencias de Cartas de Defensa
+
+Considerando la naturaleza del juego y las cartas existentes, aquí hay algunas sugerencias para cartas de defensa que podrían añadirse:
+
+Firewall: Esta carta podría bloquear una carta de ataque durante un turno.
+Encriptación: Esta carta podría proteger las cartas de datos de un jugador de ser accedidas durante algunos turnos.
+Antivirus: Esta carta podría eliminar una carta de virus o malware del juego.
+VPN (Red Privada Virtual): Esta carta podría ocultar las acciones de un jugador durante un turno.
+Autenticación de Dos Factores: Esta carta podría proteger los recursos de un jugador de ser robados.
+Sistema de Detección de Intrusiones: Esta carta podría revelar una carta de ataque de un oponente.
+Copia de Seguridad: Esta carta podría permitir a un jugador recuperar una carta de su pila de descarte.
+Parche: Esta carta podría proteger una vulnerabilidad de ser explotada durante algunos turnos.
+Capacitación en Seguridad Informática: Esta carta podría proporcionar un impulso defensivo a las cartas de trabajador.
+Equipo de Respuesta a Incidentes: Esta carta podría neutralizar el efecto de un ataque exitoso de un oponente.
+Aquí te presento 30 ideas adicionales para tarjetas de defensa:
+Prácticas de Codificación Segura: Esta tarjeta podría proteger las tarjetas de código de ser explotadas.
+Prevención de Pérdida de Datos (DLP): Esta tarjeta podría prevenir que las tarjetas de datos sean robadas o destruidas.
+Medidas de Seguridad Física: Esta tarjeta podría proteger las tarjetas de hardware de ser manipuladas.
+Cumplimiento de Políticas de Seguridad: Esta tarjeta podría aumentar la defensa de las tarjetas de trabajadores.
+Inteligencia de Amenazas: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
+Centro de Operaciones de Seguridad (SOC): Esta tarjeta podría neutralizar el efecto de un ataque exitoso del oponente.
+Gestión de Identidad y Acceso (IAM): Esta tarjeta podría proteger los recursos de un jugador de ser accedidos sin autorización.
+Configuración Segura: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
+Gestión de Incidentes: Esta tarjeta podría permitir a un jugador recuperar una tarjeta de su pila de descarte después de un ataque.
+Arquitectura de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a todas las tarjetas durante unos turnos.
+Evaluación de Riesgos: Esta tarjeta podría revelar posibles vulnerabilidades en las tarjetas de un jugador.
+Pruebas de Penetración: Esta tarjeta podría proteger las tarjetas de un jugador de ser explotadas durante unos turnos.
+Plan de Recuperación de Desastres: Esta tarjeta podría permitir a un jugador recuperar algunas tarjetas después de un ataque exitoso.
+Gestión de Información y Eventos de Seguridad (SIEM): Esta tarjeta podría revelar una tarjeta de ataque del oponente.
+Formación en Concienciación del Usuario: Esta tarjeta podría proteger las tarjetas de trabajadores de un jugador de ataques de ingeniería social.
+Diseño de Red Segura: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ataques basados en la red.
+Clasificación de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas sin autorización.
+Ciclo de Vida de Desarrollo Seguro (SDLC): Esta tarjeta podría proteger las tarjetas de código de un jugador de ser explotadas.
+Seguro Cibernético: Esta tarjeta podría permitir a un jugador recuperar algunos recursos después de un ataque exitoso.
+Certificación de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a las tarjetas de trabajadores.
+Gestión de Dispositivos Móviles (MDM): Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
+Enmascaramiento de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas durante unos turnos.
+Seguridad de Aplicaciones: Esta tarjeta podría proteger las tarjetas de código de un jugador de ser explotadas.
+Análisis de Seguridad: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
+Protección de Puntos Finales: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
+Seguridad en la Nube: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas sin autorización.
+Gobernanza de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a todas las tarjetas durante unos turnos.
+Caza de Amenazas: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
+Forense Digital: Esta tarjeta podría neutralizar el efecto de un ataque exitoso del oponente.
+Arquitectura de Confianza Cero: Esta tarjeta podría proteger los recursos de un jugador de ser accedidos sin autorización.
+Tarjetas Mixtas para Cada Categoría
+Ahora, aquí están las tarjetas mixtas para cada categoría:
+Código
+Revisión de Código: Esta tarjeta podría revelar vulnerabilidades en las tarjetas de código de un jugador y proporcionar una oportunidad para corregirlas.
+Análisis Estático: Esta tarjeta podría proteger las tarjetas de código de un jugador de ser explotadas durante unos turnos.
+Análisis Dinámico: Esta tarjeta podría revelar una tarjeta de ataque del oponente dirigida a tarjetas de código.
+Datos
+Cifrado de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas durante unos turnos.
+Verificaciones de Integridad de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser manipuladas.
+Copia de Seguridad de Datos: Esta tarjeta podría permitir a un jugador recuperar una tarjeta de datos de su pila de descarte.
+Hardware
+Módulo de Seguridad de Hardware (HSM): Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
+Actualización de Firmware: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas durante unos turnos.
+Controles de Seguridad Física: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser manipuladas.
+Trabajador
+Formación en Seguridad: Esta tarjeta podría proteger las tarjetas de trabajadores de un jugador de ataques de ingeniería social.
+Control de Acceso: Esta tarjeta podría proteger las tarjetas de trabajadores de un jugador de ser accedidas sin autorización.
+Despeje de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a las tarjetas de trabajadores.
+Ciberdelincuencia
+Inteligencia de Amenazas Cibernéticas: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
+Respuesta a Incidentes Cibernéticos: Esta tarjeta podría neutralizar el efecto de un ataque exitoso del oponente.
+Evaluación de Riesgos Cibernéticos: Esta tarjeta podría revelar posibles vulnerabilidades en las tarjetas de un jugador que podrían ser explotadas por tarjetas de ciberdelincuencia.
