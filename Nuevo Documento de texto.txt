@@ -501,71 +501,142 @@ trabajador, él pierde todas sus habilidades y efectos. (hacking/trabajador)
 (lenta, permanente-trabajador)(Coste: 4 de hacking, 4 de trabajador)
 
 Cartas de defensa:
-Traducción al español:
-Sugerencias de Cartas de Defensa
 
-Considerando la naturaleza del juego y las cartas existentes, aquí hay algunas sugerencias para cartas de defensa que podrían añadirse:
-
-Firewall: Esta carta podría bloquear una carta de ataque durante un turno.
-Encriptación: Esta carta podría proteger las cartas de datos de un jugador de ser accedidas durante algunos turnos.
-Antivirus: Esta carta podría eliminar una carta de virus o malware del juego.
-VPN (Red Privada Virtual): Esta carta podría ocultar las acciones de un jugador durante un turno.
-Autenticación de Dos Factores: Esta carta podría proteger los recursos de un jugador de ser robados.
-Sistema de Detección de Intrusiones: Esta carta podría revelar una carta de ataque de un oponente.
-Copia de Seguridad: Esta carta podría permitir a un jugador recuperar una carta de su pila de descarte.
-Parche: Esta carta podría proteger una vulnerabilidad de ser explotada durante algunos turnos.
-Capacitación en Seguridad Informática: Esta carta podría proporcionar un impulso defensivo a las cartas de trabajador.
 Equipo de Respuesta a Incidentes: Esta carta podría neutralizar el efecto de un ataque exitoso de un oponente.
-Aquí te presento 30 ideas adicionales para tarjetas de defensa:
-Prácticas de Codificación Segura: Esta tarjeta podría proteger las tarjetas de código de ser explotadas.
-Prevención de Pérdida de Datos (DLP): Esta tarjeta podría prevenir que las tarjetas de datos sean robadas o destruidas.
-Medidas de Seguridad Física: Esta tarjeta podría proteger las tarjetas de hardware de ser manipuladas.
-Cumplimiento de Políticas de Seguridad: Esta tarjeta podría aumentar la defensa de las tarjetas de trabajadores.
-Inteligencia de Amenazas: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
-Centro de Operaciones de Seguridad (SOC): Esta tarjeta podría neutralizar el efecto de un ataque exitoso del oponente.
-Gestión de Identidad y Acceso (IAM): Esta tarjeta podría proteger los recursos de un jugador de ser accedidos sin autorización.
-Configuración Segura: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
-Gestión de Incidentes: Esta tarjeta podría permitir a un jugador recuperar una tarjeta de su pila de descarte después de un ataque.
-Arquitectura de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a todas las tarjetas durante unos turnos.
-Evaluación de Riesgos: Esta tarjeta podría revelar posibles vulnerabilidades en las tarjetas de un jugador.
-Pruebas de Penetración: Esta tarjeta podría proteger las tarjetas de un jugador de ser explotadas durante unos turnos.
-Plan de Recuperación de Desastres: Esta tarjeta podría permitir a un jugador recuperar algunas tarjetas después de un ataque exitoso.
-Gestión de Información y Eventos de Seguridad (SIEM): Esta tarjeta podría revelar una tarjeta de ataque del oponente.
-Formación en Concienciación del Usuario: Esta tarjeta podría proteger las tarjetas de trabajadores de un jugador de ataques de ingeniería social.
-Diseño de Red Segura: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ataques basados en la red.
-Clasificación de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas sin autorización.
-Ciclo de Vida de Desarrollo Seguro (SDLC): Esta tarjeta podría proteger las tarjetas de código de un jugador de ser explotadas.
-Seguro Cibernético: Esta tarjeta podría permitir a un jugador recuperar algunos recursos después de un ataque exitoso.
-Certificación de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a las tarjetas de trabajadores.
-Gestión de Dispositivos Móviles (MDM): Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
-Enmascaramiento de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas durante unos turnos.
-Seguridad de Aplicaciones: Esta tarjeta podría proteger las tarjetas de código de un jugador de ser explotadas.
-Análisis de Seguridad: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
-Protección de Puntos Finales: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
-Seguridad en la Nube: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas sin autorización.
-Gobernanza de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a todas las tarjetas durante unos turnos.
-Caza de Amenazas: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
-Forense Digital: Esta tarjeta podría neutralizar el efecto de un ataque exitoso del oponente.
-Arquitectura de Confianza Cero: Esta tarjeta podría proteger los recursos de un jugador de ser accedidos sin autorización.
-Tarjetas Mixtas para Cada Categoría
-Ahora, aquí están las tarjetas mixtas para cada categoría:
-Código
-Revisión de Código: Esta tarjeta podría revelar vulnerabilidades en las tarjetas de código de un jugador y proporcionar una oportunidad para corregirlas.
-Análisis Estático: Esta tarjeta podría proteger las tarjetas de código de un jugador de ser explotadas durante unos turnos.
-Análisis Dinámico: Esta tarjeta podría revelar una tarjeta de ataque del oponente dirigida a tarjetas de código.
-Datos
-Cifrado de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser accedidas durante unos turnos.
-Verificaciones de Integridad de Datos: Esta tarjeta podría proteger las tarjetas de datos de un jugador de ser manipuladas.
-Copia de Seguridad de Datos: Esta tarjeta podría permitir a un jugador recuperar una tarjeta de datos de su pila de descarte.
-Hardware
-Módulo de Seguridad de Hardware (HSM): Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas.
-Actualización de Firmware: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser explotadas durante unos turnos.
-Controles de Seguridad Física: Esta tarjeta podría proteger las tarjetas de hardware de un jugador de ser manipuladas.
-Trabajador
-Formación en Seguridad: Esta tarjeta podría proteger las tarjetas de trabajadores de un jugador de ataques de ingeniería social.
-Control de Acceso: Esta tarjeta podría proteger las tarjetas de trabajadores de un jugador de ser accedidas sin autorización.
-Despeje de Seguridad: Esta tarjeta podría proporcionar un impulso de defensa a las tarjetas de trabajadores.
-Ciberdelincuencia
-Inteligencia de Amenazas Cibernéticas: Esta tarjeta podría revelar una tarjeta de ataque del oponente.
-Respuesta a Incidentes Cibernéticos: Esta tarjeta podría neutralizar el efecto de un ataque exitoso del oponente.
-Evaluación de Riesgos Cibernéticos: Esta tarjeta podría revelar posibles vulnerabilidades en las tarjetas de un jugador que podrían ser explotadas por tarjetas de ciberdelincuencia.
+
+Antivirus: Mira tu mazo y elige 1 carta. Si la carta es una ficha que no empezó en tu baraja inicialmente la destruye, 
+en caso contrario la elimina. 
+(lenta, efecto)(Coste: 2 de defensa)
+
+VPN (Red Privada Virtual): Puedes jugar tus cartas rápidas de efecto en cualquier momento como trampas pagando 4 de cualquier
+tipo de recurso. Puedes activarlas en cualquier momento pagando su coste y siempre 
+que la carta tenga objetivos válidos. Siempre que actives 1 carta trampa jugada bajo el
+efecto de esta carta, si tienes más de 1 acceso a tu información, retira 1.
+(lenta, permanente)(Coste: 5 de defensa, 1 de hardware)
+
+Autenticación de Dos Factores: Tus cartas no pueden ser reveladas, controladas ni descartadas por efectos enemigos a menos
+que tu oponente pague 2 recursos de cualquier tipo cada vez que él produzca esos efectos.
+(lenta, permanente)(Coste: 5 de defensa)
+
+Sistema de Detección de Intrusiones: Destruye Todas las cartas trampa del enemigo. Él roba 1 carta por cada carta destruida.
+(lenta, efecto)(Coste: 5 de defensa)
+
+Parche: Cuando una vulnerabilidad fuera a ser explotada, en su lugar no es explotada. 
+(rápida, efecto)(Coste: 2 de defensa)
+
+Centro de Operaciones de Seguridad (SOC): Juega esta carta solo en la fila trasera. Una vez en cada turno, la primera vez que
+una carta de tipo ataque cuyo coste total sea 5 o menos sea jugada, la anulas. 
+(lenta, permanente)(Coste: 4 de defensa)
+
+Pentesting: Esta tarjeta podría proteger las tarjetas de un jugador de ser explotadas durante unos turnos.
+Plan de Recuperación de Desastres: Elige una vulnerabilidad explotada y ponla de nuevo en el campo bajo tu control bocabajo. 
+Tu oponente obtiene 1 acceso a tu información. El plan de recuperación de Desastres es destruido
+(lenta, efecto)(Coste: 5 de defensa, 1 de desarrollo, 1 de hardware, 1 de datos, 1 de trabajador)
+
+Datos clasificados: Tu oponente necesita 4 accesos a tu información para descubrir 1 vulnerabilidad. Solo puedes jugar
+esta carta en la fila trasera.
+(lenta, permanente)(Coste: 4 de defensa, 1 de datos)
+
+Formación en ciberseguridad: Tus permanentes de tipo trabajador no pueden ser hechos objetivos hasta el final del turno.
+(rápida, efecto)(Coste: 4 de defensa)
+
+Huella digital (hash): Al jugar la huella digital, juega otra carta con ella. Si la otra carta es un efecto, este no puede
+ser anulado. Si la otra carta es un permanente, huella digital entra anexado a ese permanente y el permanente no puede ser
+eliminado, destruido o controlado mientras tenga anexado la huella digital. 
+
+Prácticas de Codificación Segura: Anula 1 carta que haga objetivo a una carta de código. Si la carta ha sido anulada, 
+roba 1 carta
+(rápida, efefcto)(Coste: 3 de defensa, 2 de desarrollo)
+Fuzzing: baraja en el mazo de tu oponente una ficha de melocotón que tiene: "Al robarlo, muestralo y ponlo automáticamente en la 
+zona de cartas eliminadas. Tu oponente puede retirar 1 acceso a su información a menos que pagues 1 recurso de cualquier tipo. 
+Este efecto puede acumularse hasta 5 veces".
+(lenta, permanente)(Coste: 1 de defensa, 1 de desarrollo)
+
+Prevención de Pérdida de Datos (DLP): Hasta el final de tu turno tus cartas no pueden ser destruidas, anuladas o descartadas. 
+Destruye la prevención de pérdida de Datos.
+(instantánea, efecto)(Coste: 3 de defensa, 2 de datos)
+
+Gestión de Identidad y Acceso (IAM): Cuando tu oponente fuera a realizar 1 o varios accesos a tu información, en su lugar
+no realiza ninguno. Durante el resto del turno, él no puede realizar accesos a tu información. 
+(rápida, efecto)(Coste: 3 de defensa, 2 de datos)
+
+
+Medidas de Seguridad Física: Elige 1 permanente que no sea de tipo trabajador. Hasta el final del turno, no puede ser hecho
+objetivo.
+(rápida, efecto)(Coste: 2 de defensa, 2 de hardware)
+
+Copia de Seguridad de Datos: Al jugar esta carta, destruye 2 cartas de tu mano y esta carta y Crea una ficha en tu mazo que se 
+llame "recuperar la copia" que cuesta 1 de defensa y 1 de hardware. Al jugar recuperar la copia, pon las cartas destruidas
+con copia de seguridad de datos en tu mano. Solo puedes llevar 1 copia de seguridad de datos en tu colección inicial. 
+(lenta, efecto)(Coste: 5 de defensa, 2 de hardware, 1 de datos) 
+
+
+Cumplimiento de Políticas de Seguridad: Siempre que tu oponente juegue una carta, se anula a menos que él pague 1 recurso 
+adicional de cualquier tipo. 
+(lenta, permanente)(Coste: 3 de defensa, 3 de dinero)
+
+Experto en ciberseguridad: Siempre que el experto en ciberseguridad entre al campo, retira 1 acceso a tu información. Si se 
+ha retirado 1 acceso a tu información de esta manera, obtienes 1 acceso a la información de tu oponente. 
+Siempre que tu oponente descubra o explote una de tus vulnerabilidades, roba 1 carta.
+(lenta, permanente-trabajador)(Coste: 2 de defensa, 4 de dinero)
+
+
+Evaluación de Riesgos: Elige 1. Mira la mano de tu oponente. Eliges 1 carta y la descarta. Elige 1 permanente de tu oponente y
+devuelveselo a su mano.
+(lenta, efecto)(Coste: 2 de defensa, 2 de ataque)
+
+Seguro Cibernético: Siempre que obtengas 1 acceso a la información de tu oponente o más o retires 1 acceso a tu información o más
+obtienes 1 recurso de cualquier tipo que hayas gastado.
+(lenta, permanente)(Coste: 2 de defensa, 2 de ataque)
+
+
+Brechas: 
+
+Haz algo en tus turnos para explotar la de tu oponente al final de tu turno. Te darán una recompensa
+
+Contraseña débil: Juega al menos 1 carta que no sea de hardware o ataque. y no juegues
+ninguna carta que sea de hardware o ataque Recompensa: Obten 1 acceso a la información de tu oponente
+
+Cookies: Juega exactamente 2 cartas. Recompensa: Roba 1 carta
+
+Vulnerable a XSS: Juega 1 carta de código, ataque, trabajador o datos. Recompensa: Roba 1 carta y recupera 4 recursos
+a tu elección. 
+
+Configuración incorrecta: 
+Exposición de datos sensibles: Tu oponente ha jugado 2 cartas o más en su último turno. Recompensa: obtén 1 acceso a la
+información de tu oponente.
+
+Falta de monitoreo: Juega exactamente 3 cartas. Recompensa: Destruye un permanente de tu oponente que cueste 3 o menos. 
+
+Validación insuficiente: Juega exactamente 2 cartas. Recompensa: Tu oponente descarta 1 carta.
+
+Hardware obsoleto: Juega exactamente 1 permanente y cualquier cantidad de cartas de efecto. Recompensa: Sacrifica el 
+permanente jugado y roba 2 cartas. Muestralas y pon 1 permanente de entre ellas en el campo. 
+
+Firmware desactualizado: Has jugado 1 carta de hardware o código o lo hizo tu oponente durante su último turno. Recompensa:
+Roba 1 carta y obtienes 1 acceso a la información de tu oponente
+
+HTTP: Juega al menos 1 carta. Recompensa: Recupera 1 recurso de cualquier tipo
+
+Permisos excesivos: Juega exactamente 2 cartas de efecto. Recompensa: Obtén 1 acceso a la información de tu oponente
+Falta de segmentación: Juega exactamente 1 permanente y 1 carta de efecto. Recompensa: Retira 1 acceso a tu información
+
+Medidas de seguridad desactivadas: Juega 1 carta que hace objetivo a una carta de tu oponente durante tu turno o el turno
+anterior de tu oponente. Recompensa: Pon esa carta en tu mano de entre las cartas eliminadas.
+
+Desbordamiento del búfer: No juegues ninguna carta. Recompensa: Robas 1 cartas y tu oponente descarta 1 carta al azar.
+La carta descartada va a la zona de cartas eliminadas bocabajo.
+
+Falta de cifrado: Cuando descubran esta vulnerabilidad, debes decir un número entre el 4 y el 10. La condición para que tu oponente
+explote esta vulnerabilidad es que gaste una cantidad de recursos igual a la cantidad que has elegido en un turno.
+Recompensa: Roba 2 cartas y obtén 1 acceso a la información de tu oponente.
+
+Falta de formación en ciberseguridad: 
+Vulnerabilidad desconocida:
+Puerta trasera:
+API Vulnerable:
+Empleados piratas:(torrent)
+Error lógico Out of bounds: 
+Empleados de AI: 
+Componentes de terceros hackeados:
+Suministro de cadena inseguro: 
