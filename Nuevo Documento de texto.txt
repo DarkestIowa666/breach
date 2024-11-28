@@ -192,7 +192,8 @@ otra carta en su lugar.
 (rápida, polivalente)(Coste: 4 de Técnico)
 
 Profesor Quique: Elige 1. Anexa una etiqueta HTML a un permanente. Al comienzo de cada turno, el oponente a dicho
-permanente obtiene 1 acceso a la información de su oponente. Anexa una pasta térmica a 1 permanente. Al comienzo de
+permanente obtiene 1 acceso a la información de su oponente. 
+Anexa una pasta térmica a 1 permanente. Al comienzo de
 cada turno, su controlador elimina 1 acceso a su información. Debe pagar 2 recursos cualesquiera o sacrificar al Profesor
 Quique
 (Lenta, permanente-trabajador)(Coste: 5 de Técnico, 2 de dinero)
@@ -528,7 +529,7 @@ Centro de Operaciones de Seguridad (SOC): Juega esta carta solo en la fila trase
 una carta de tipo ataque cuyo coste total sea 5 o menos sea jugada, la anulas. 
 (lenta, permanente)(Coste: 4 de defensa)
 
-Pentesting: Esta tarjeta podría proteger las tarjetas de un jugador de ser explotadas durante unos turnos.
+Pentesting: 
 Plan de Recuperación de Desastres: Elige una vulnerabilidad explotada y ponla de nuevo en el campo bajo tu control bocabajo. 
 Tu oponente obtiene 1 acceso a tu información. El plan de recuperación de Desastres es destruido
 (lenta, efecto)(Coste: 5 de defensa, 1 de desarrollo, 1 de hardware, 1 de datos, 1 de trabajador)
@@ -547,6 +548,7 @@ eliminado, destruido o controlado mientras tenga anexado la huella digital.
 Prácticas de Codificación Segura: Anula 1 carta que haga objetivo a una carta de código. Si la carta ha sido anulada, 
 roba 1 carta
 (rápida, efefcto)(Coste: 3 de defensa, 2 de desarrollo)
+
 Fuzzing: baraja en el mazo de tu oponente una ficha de melocotón que tiene: "Al robarlo, muestralo y ponlo automáticamente en la 
 zona de cartas eliminadas. Tu oponente puede retirar 1 acceso a su información a menos que pagues 1 recurso de cualquier tipo. 
 Este efecto puede acumularse hasta 5 veces".
@@ -631,12 +633,32 @@ Falta de cifrado: Cuando descubran esta vulnerabilidad, debes decir un número e
 explote esta vulnerabilidad es que gaste una cantidad de recursos igual a la cantidad que has elegido en un turno.
 Recompensa: Roba 2 cartas y obtén 1 acceso a la información de tu oponente.
 
-Falta de formación en ciberseguridad: 
-Vulnerabilidad desconocida:
-Puerta trasera:
-API Vulnerable:
-Empleados piratas:(torrent)
-Error lógico Out of bounds: 
-Empleados de AI: 
-Componentes de terceros hackeados:
-Suministro de cadena inseguro: 
+Falta de formación en ciberseguridad: Al comienzo de tu turno, puedes mostrar tu mano. Al final de tu turno, si
+tu oponente ha visto tu mano y no había ninguna carta de ataque o de defensa, explotas la vulnerabilidad.
+Recompensa: Tu oponente descarta 1 carta de su elección
+
+Vulnerabilidad desconocida: Al descubrir esta vulnerabilidad, la coloca bocabajo y la barajas con el resto de tus
+vulnerabilidades bocabajo si es la primera vez que se descubre. En caso contrario, se explota directamente.
+Recompensa: Roba 2 cartas y retiras todos los accesos a tu información
+
+Puerta trasera: Juega exactamente 3 cartas que no tengan tipos en común. (Código, hardware, etc...)
+Recompensa: Obtienes de manera permanente: Al comienzo de tu turno realiza 1 acceso a la información de tu oponente si él
+tiene menos cartas que tú, de lo contrario, Roba 1 carta. Explotar otra vulnerabilidad desactiva este efecto.
+
+API Vulnerable: juega 1 carta de coste 8 o más. 
+Recompensa: Obtienes de manera permanente: Al comienzo del turno de cada jugador, su primera carta
+con efectos de elige 1 en su lugar hacen todos los efectos
+
+Empleados piratas:(torrent): Hay más de 2 trabajadores en juego. Recompensa: Baraja una ficha "virus" y una ficha
+"unicornio de troya" en el mazo de tu oponente.
+Error lógico Out of bounds: Uno de los jugadores ha robado más de 1 carta en su turno. Recompensa: Roba 2 cartas
+
+Empleados de AI: Juega 1 carta de datos, código hardware o ataque. Recompensa: Elige 1 permanente de tu oponente y lo
+destruye. Al final de tu próximo turno, ese permanente vuelve al juego.
+
+Componentes de terceros hackeados: Haz hecho que tu oponente descarte, pierda el control de un permanente o una de
+sus cartas sea anulada. Recompensa: Hasta el final de tu próximo turno. Ningún acceso a la información puede realizarse.
+Tampoco pueden descubrirse o explotarse vulnerabilidades.
+
+Suministro de cadena inseguro: Has jugado 1 carta cuyo efecto hace objetivo a una carta en juego o su efecto se dirige
+a un jugador. Recompensa: Tu oponente se salta su próxima fase de robo y todos sus efectos de "al comienzo de mi turno".
