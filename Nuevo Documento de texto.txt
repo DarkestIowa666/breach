@@ -22,11 +22,15 @@ Siempre que un jugador se quede sin cartas en su baraja, colocará las cartas el
 de nuevo. Si un jugador no puede hacer esto también pierde.
 
 Fases del turno:
+
 Fase de Reconocimiento: Que se divide siguiendo el orden en:
+Descartar cartas si superas el límite máximo de mano.
 Fase de Efectos del comienzo de turno
 Fase de robo
+
 Fase de escaneo:  
 Se juegan los servicios y componentes (cartas). El jugador que está en su turno tiene prioridad
+
 Obtención de acceso: Que se divide siguiendo el orden en:
 Fase de Efectos del final del turno
 Fase de hackeo (En esta fase puedes hacer 1 de las siguientes acciones:
@@ -40,7 +44,7 @@ Nota: Un jugador que ha descubierto las 6 vulnerabilidades de su oponente no pue
 ese efecto no se lleva a cabo.
 
 Tipos:
-Recursos: Sirven para jugar el resto de cartas. 
+Recursos: Sirven para jugar el resto de cartas, como tal los recursos no son cartas. Su cuenta se lleva con fichitas. 
 Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
 Hardware: Cambia las reglas del juego a tu favor. Acumulalos para multiplicar sus efectos. Se juega con el recurso "técnico"
 Trabajador: Otorga bonificaciones cada turno que pueden ser decisivas a largo plazo. Se juega con el recurso "dinero"
