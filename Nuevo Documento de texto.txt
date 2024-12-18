@@ -6,6 +6,13 @@ Al comienzo de la partida los jugadores roban 3 cartas. Cualquier carta que no l
 Al comienzo de cada turno los jugadores suben en 1 su cantidad de recursos máxima por turno de 1 tipo en 1. Excepto los
 dos primeros turnos que la suben en 2.
 
+Los recursos se deben elegir y distribuir en el momento que se crea una baraja:
+Para cada tipo, se pueden elegir hasta una cantidad de 7, siendo el máximo 15 en total. 
+De esa manera, para x baraja el máximo que podría conseguir de manera normal un jugador podría ser:
+6 de código, 7 de Gestión, 2 de dinero. 
+Este sería el máximo que pueden conseguir subiendo su cantidad de recursos al comienzo de cada turno, durante la fase
+de reposición. (pueden conseguir más recursos obteniendolos)
+
 El límite máximo de subida por tipo es de 7. Además, cada turno solo se pueden gastar como máximo 15 recursos
 (a partir de turno 13)
 Los jugadores tratarán de descubrir 4 de las 7 vulnerabilidades de su oponente. 
@@ -25,6 +32,7 @@ Fases del turno:
 
 Fase de Reconocimiento: Que se divide siguiendo el orden en:
 Descartar cartas si superas el límite máximo de mano.
+Fase de reposición: Restauras los recursos y sumas 1 (o 2 más)
 Fase de Efectos del comienzo de turno
 Fase de robo
 
@@ -80,20 +88,22 @@ del oponente. Además, después de jugar una carta instantánea puedes seguir ha
 Importante: Después de jugar 1 carta en tu turno, debes esperar a que tu oponente realice alguna acción si él quiere. (solo
 con cartas rápidas e instantáneos)
 La colección cuenta con 23 cartas. Puedes tener 2 cartas iguales como máximo en tu colección.
+Además, se deben elegir 15 recursos y 7 vulnerabilidades. Esto hace un total de 45 cartas personalizables y elegibles antes
+de comenzar la partida.
 
 Regla de la Excepción de tiempo por vulnerabilidad. 
-Durante la fase de hacking, si no has descubierto una vulnerabilidad ni explotado ninguna
-y tenías al menos una vulnerabilidad descubierta al comienzo de tu turno, puedes poner 1 contador de tiempo sobre ti. 
-Siempre que se descubren o explotan vulnerabilidades o se acceda o se acceda a la información del oponente se remueven estos contadores. 
-Si tienes 3 contadores de tiempo y fueses a poner 1 más, en su lugar remuevelos todos y explota 1 vulnerabilidad 
-descubierta. Una vulnerabilidad explotada de esta forma no concede efectos positivos a quien la explota.
+Durante la fase de hacking, si no has descubierto una vulnerabilidad ni explotado ninguna ni añadido accesos a la información de
+tu oponente y tenías al menos una vulnerabilidad descubierta al comienzo de tu turno, puedes poner 1 contador de tiempo sobre ti. 
+Siempre que se descubren o explotan vulnerabilidades o se acceda o se acceda a la información del oponente se remueven 
+estos contadores. Si tienes 3 contadores de tiempo y fueses a poner 1 más, en su lugar remuevelos todos y explota 1 vulnerabilidad 
+descubierta. Una vulnerabilidad explotada de esta forma no concede recompensa a quien la explota.
 
 Regla de la Excepción por sobrecarga de acceso: 
 No puedes acceder a la información de tu oponente si sus 7 vulnerabilidades han sido descubiertas o explotadas.
 
 Regla de los objetivos válidos: Para que una carta pueda jugarse o un efecto pueda resolverse el objetivo debe ser válido.
 Una carta que anula otra carta solo puede jugarse si la carta a anular no es inmune a eso en ese momento. Una carta que
-retira acceso a tu información no puede jugarse a menos que tu oponente tenga acceso a tu información en ese momento. 
+retira acceso a tu información no puede jugarse a menos que el jugador tenga accesos a su información en ese momento. 
 Una carta con varias partes puede jugarse si al menos una tiene objetivos válidos. Una carta con elige 1 puede jugarse 
 eligiendo solo las partes que sean válidas. Si otra carta te permite elegir varias opciones puedes seguir jugandola eligiendo
 solo las opciones válidas y siempre que al menos 1 sea válida. Algo que ya haya sido jugado o disparado y esté como efecto
@@ -102,19 +112,23 @@ de algo, para que el objetivo se considere válido deberás tener al menos 1 y s
 
 Palabras clave de la lista de cartas:
 
+Recuperar un recurso: Lo repone siempre que se haya gastado
+
+Obtener un recurso: Lo obtiene, pudiendo superar el límite máximo
+
 anular: Una carta que aún no se ha resuelto puede ser anulada. Al momento de su resolución, en lugar de resolverse va
 a las cartas eliminadas.
 
-Invertir efectos: Los efectos se reemplazan por su opuesto que son: Conseguir acceso a la información-
+/*Invertir efectos: Los efectos se reemplazan por su opuesto que son: Conseguir acceso a la información-
 retirar acceso a la información. Robar cartas-Descartas cartas. Descubrir una vulnerabilidad-Cubrir una vulnerabilidad
 Tomar El control - Otorgar el control. Destruir o eliminar - Hacerlo inmune a uno o ambos efectos hasta el final del turno (si algo
 lo hace inmune a cualquiera de ellos, entonces lo elimina). Meter 1 carta en una baraja - Meterla en la otra. 
-Anular 1 carta - La vuelve inmune a ser anulada por esa vez. Aumentar el tamaño máximo de mano a 15 - reducirlo a 3. 
-Aumentar o Reducir algo en X o necesitar algo más o menos - Al revés en la misma cantidad. 
+Anular 1 carta - La vuelve inmune a ser anulada 1 vez hasta el final del turno. Aumentar el tamaño máximo de mano a 15 - reducirlo a 3. 
+Aumentar o Reducir algo en X - Al revés en la misma cantidad. 
 Recuperar o conseguir recursos - perderlos. Otorgar - quitar
 Evitar perder - perder directamente. Las condiciones de las cartas NO se invierten
 (si algo forma parte del coste adicional de la carta, no se invierte. Las cartas que dicen que algo puede o no hacerse, 
-permanecen iguales)
+permanecen iguales)*/
 
 Elige 1: Es una carta o efecto con varias opciones de las cuales debes elegir uno. (no es lo mismo que una carta
 que te hace elegir un objetivo)
@@ -152,14 +166,14 @@ mismo nombre es anulada al momento de resolverse.
 (rápida, efecto)(Coste: 3 de desarrollo) (imgref: Pasar null por argumento)
 
 QuerySelector: Selecciona una carta del oponente en la pila de un tipo que no sea protección o ataque y elige 1. 
-Invierte sus efectos. Añade una copia a tu mano.
+/*Invierte sus efectos*/ La Anula. Añade una copia a tu mano.
 (rápida, efecto)(Coste: 5 de desarrollo y 2 de cualquier tipo) (imgref: QuerySelector)
 
-Polimorfismo: Cada vez que se juegue una carta de elige 1 efecto o se resuelva un efecto de dicho tipo, 
-en su lugar elige 2. (Las cartas y efectos con elige 1 son cartas con varias opciones)
+Polimorfismo: Cada vez que se juegue una carta de elige 1 efecto
+en su lugar elige 2. 
 (lenta, permanente)(Coste: 5 de desarrollo) (imgref: clases y POO)
 
-Excepción: Selecciona cualquier efecto que fuese a resolverse. El efecto se resuelve cuando esta carta deje
+Excepción: Selecciona cualquier efecto que esté por resolverse en este momento. El efecto se resuelve cuando esta carta deje
 el campo. Excepción tiene 10 contadores de tiempo. Al comienzo del turno de tu oponente, él quita 1 contador
 de tiemmpo por cada trabajador que tenga en juego. Si Excepción se queda sin contadores, deja el campo. 
 (instantáneo, permanente)(Coste: 4 de desarrollo) (imgref: trycatch)
@@ -174,7 +188,7 @@ Comentario: Elige 1: Hacer objetivo a carta de código, de datos, de ataque o de
 Controlador: Al comienzo de cada turno. Elige 1: Elige un permanenete. Lo destruye hasta el comienzo de tu próximo turno.
 Elige una carta de tu oponente: la descarta. Roba 1 carta. Paga 4 recursos, remueve 1 acceso a tu información. 
 Paga 4 recursos, realiza 1 acceso a la información de tu oponente.
-(lenta, permanente)(Coste: 2 de desarrollo, 2 de gestion) (imgref: controlador laravel)
+(lenta, permanente)(Coste: 3 de desarrollo, 3 de gestion) (imgref: controlador laravel)
 
 Interfaz gráfica: Elige 1. remueve 2 acceso a tu información. Realiza 2 acceso a la información de tu oponente.
 Roba 2 cartas.
@@ -183,33 +197,28 @@ Roba 2 cartas.
 Apagón: Tu oponente no puede jugar más de 1 carta en su próximo turno y obtienes 1 acceso a su información
 (ráfaga, permanente)(Coste: 5 de desarrollo, 3 de hacking) (imgref: farolas apagadas chisporroteando)
 
-Formateo rápido: Elimina todos los permanentes. Crea en la mano de tu oponente 1 carta llamada "copia de 
+Formateo rápido: Destruye todos los permanentes. Crea en la mano de tu oponente 1 carta llamada "copia de 
 seguridad" que cuesta 2 Seguridad y 2 Gestión, lenta de efecto que permite devolver todos los permanentes al juego.
-Los jugadores deciden donde reubicarlos.
+Los jugadores deciden donde reubicarlos. Si esta carta abandona la mano del jugador, los permanentes destruidos van 
+a los descartes de su propietario
 (lenta, efecto)(Coste: 2 de código, 2 de hacking)(imgref:  un formateo en windows)
 
 Alteración del S.O en Virtual Machine: Cada vez que juegues una carta, roba 1 carta y concede a tu oponente 1 acceso a tu 
 información. Al comienzo de tu turno, puedes destruir esta carta
-(lenta, efecto)(Coste: 4 de desarrollo, 3 de técnico) (imgref: algun sisstema de linux supermodificado)
+(lenta, efecto)(Coste: 3 de desarrollo, 2 de técnico) (imgref: algun sisstema de linux supermodificado)
 
 Lenguaje ensamblador: Trampa: Cuando fueses a perder la partida, puedes activar esta carta. El efecto o vulnerabilidad
 causantes de hacerte perder no se activan o explotan y, en su lugar, no pueden activarse hasta el próximo turno.
 (lenta, efecto)(Coste: 4 de desarrollo / 2 de desarrollo y 2 de técnico) (imgref: codigo ensamblador)
 
-Reemplazaar por IA: Despide un trabajador. Durante tu próximo turno tienes 3 recursos adicionales que pueden
-superar el máximo. Pueden usarse para pagar cualquier coste. Si tienes más de 3 trabajadores puedes colocar esta
-carta de nuevo en tu mano. 
+Reemplazar por IA: Despide un trabajador. Si es aliado, durante tu próximo turno tienes 3 recursos adicionales de cualquier tipo y
+si tienes más de 3 trabajadores puedes colocar esta carta de nuevo en tu mano. 
 (lenta, efecto)(Coste: 3 de desarrollo / 3 de dinero) (imgref: prompt de código estúpido a la ia)
 
-Programador Junior: Siempre que una carta de código sea jugada, puedes decidir que se anule al momento de resolverse en
+Programador Junior: Una vez por turno cuando una carta de código sea jugada, puedes decidir que se anule al momento de resolverse en
 lugar de resolver su efecto. Al comienzo de cada uno de tus turnos, si la carta no está en juego, puedes jugar una copia
 pagando sus costes y otorgando a tu oponente 1 acceso a tu información.
 (lenta, permanente-trabajador)(Coste: 3 de desarrollo / 4 de dinero) (imgref: meme del perro sabiendo en plan programmer)
-
-(Nota: Ejemplo de sinergias con la palabra clave invertir. Suponemos que tratamos de usar Query Selector sobre programador Junior.
-Al invertir el efecto el texto cambia a: "Siempre que una carta de código sea jugada, puedes decidir volverla inmune a ser 
-anulada al momento de resolverse. Al comienzo de cada uno de tus turnos, si la carta no está en juego, puedes jugar una copia
-pagando sus costes y retirando 1 acceso a tu información)
 
 Pruebas unitarias: Tu oponente no puede realizar más de 1 acceso a tu información simultáneamente.
 (lenta, permanente)(Coste: 4 de desarrollo, 1 de seguridad) (imgref: las instrucciones del champú)
@@ -221,18 +230,18 @@ en criptografía deje el campo.
 
 Cartas de Hardware:
 
-Enrutador: 1 vez en cada uno de tus turnos puedes gastar 4 recursos de hardware, si lo haces, 
+Enrutador: 1 vez en cada uno de tus turnos puedes gastar 4 recursos de Técnico, si lo haces, 
 elige un efecto o una carta de la pila. Cambia sus objetivos.
 (rápida, permanente)(Coste: 3 de Técnico)
 
-Regla de Cortafuegos: Elige 1. Elige una carta de ataque o defensa. Elige un efecto proveniente de una carta con dicho tipo.
+Regla de Cortafuegos: Elige 1. Elige una carta de ataque o defensa. Elige un efecto proveniente de una carta con dichos tipos.
 Lo Anula. 
 (rápida, efecto)(Coste: 3 de Técnico)
 
 Cable de red: Elige 1. Elige una carta de la pila. Elige un permanente. Siempre que tu oponente juegue esa carta o active un
 efecto del permanente escogido, consigue 1 acceso a su información. Si tienes un enrutador en juego, en su lugar consigue 2
 accesos a su información. 
-(rápida, permanente)(Coste: 2 de Técnico por opción escogida)
+(rápida, permanente)(Coste: 4 de Técnico por opción escogida)
 
 Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de cartas ni de efectos. Si tienes otras 3
 cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano. 
@@ -243,37 +252,42 @@ directamente. Siempre que descubras una vulnerabilidad, la explotas directamente
 (rápida, permanente)(Coste: 5 de Técnico/ 4 de Técnico y 1 de ataque)
 
 RAM: Elige 1. Aumenta la cantidad máxima de recursos de Técnico en 1 sobrepasando el límite. Aumenta el tamaño máximo de tu 
-mano a 16. Además, Roba 2 cartas. Si tienes al menos otras 3 cartas de hardware, roba 1 carta más. 
+mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, roba 2 cartas. 
 (lenta, permanente)(Coste: 3 de Técnico)
 
 Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
-efecto. Cuando se resuelva, si tiene un efecto que permanece mientras la carta esté en juego, dicho efecto permanecerá
-durante el resto de la partida en su lugar. Juega mostrando esa carta. 
+efecto. Cuando se resuelva, los efectos que tenga el permanente al entrar se resuelven incluso si la carta fuese anulada. 
+Además, Los efectos que la carta tiene que ocurren mientras la carta esté en juego, permanecerán
+durante el resto de la partida en su lugar. Juega mostrando esa carta. Esta carta es destruida al ser jugada. 
 (lenta, efecto)(Coste: 2 de Técnico)
 
-Switch: Mientras tengas el switch, puedes gastar 3 recursos adicionales de cualquier tipo, superando el límite por turno pero 
-no el límite por tipo. Si tienes un enrutador en juego en su lugar son 5 adicionales. 
+Switch: Al comienzo de cada turno, obtienes 1 recursos de cualquier tipo. 
+Si tienes un enrutador en juego en su lugar son 3 adicionales. 
 (lenta, permanente)(Coste: 3 de Técnico)
 
 Escáner: Se transforma en una copia de otra de tus carta. Si controles 3 o más cartas de hardware se transforma en 
-otra carta en su lugar.
+otra carta en su lugar. Las cartas Escáner y aquella en la que se trasnforma son jugadas revelandose. hasta que abandonen la mano.
 (rápida, polivalente)(Coste: 4 de Técnico)
 
-Profesor Quique: Elige 1. Anexa una etiqueta HTML a un permanente. Al comienzo de cada turno, el oponente a dicho
-permanente obtiene 1 acceso a la información de su oponente. 
-Anexa una pasta térmica a 1 permanente. Al comienzo de
-cada turno, su controlador elimina 1 acceso a su información. Debe pagar 2 recursos cualesquiera o sacrificar al Profesor
-Quique
+Profesor Quique: Al comienzo de cada uno de tus turnos, agrega una etiqueta HTML semántica de tu elección a tu mano. 
+Las etiquetas HTML son destruidas tras ser jugadas o al finalizar tu turno. Las HTML son instantáneos de efecto y cuestan 2
+de cualquier tipo
 (Lenta, permanente-trabajador)(Coste: 5 de Técnico, 2 de dinero)
+Etiquetas HTML: 
+<article>: recupera 3 recursos de cualquier tipo este turno
+<aside>: Pon 1 permanente en tu mano
+<main>: La próxima carta que juegues no puede ser anulada. Tu oponente obtiene 1 acceso a tu información
+<header>: Un permanente activa sus efectos de al entrar al campo
+<footer>: Acaba tu turno y roba 2 cartas. Solo puedes jugarlo si no has jugado otra carta.
 
-GPU: Puedes destruir otro permanente que controles de tipo hardware. Obtienes 1 acceso a la información de tu oponente. 
-(lenta, permanente)(Coste: 3 de Técnico, 2 de hacking)
+GPU: Puedes destruir otro permanente que controles de tipo hardware para obtener 1 acceso a la información de tu oponente. 
+(lenta, permanente)(Coste: 2 de Técnico, 1 de hacking)
 
 Ratón: Elige 1. Elimina un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente y 
 esta carta.
 (rápida, efecto)(Coste: 1 de Técnico, 2 de hacking)
 
-Token de seguridad: Al jugarlo roba 3 cartas. Si una carta es de protección, puedes jugarla sin pagar sus recursos. 
+Token de seguridad: Roba 3 cartas. Si una carta es de protección, puedes mostrarla y jugarla sin pagar sus recursos. 
 (rápida, efecto)(Coste: 3 de Técnico, 3 de seguridad)
 
 HSM (módulo de seguridad): Impide que una vulnerabilidad sea explotada directamente. Además, siempre que una vulnerabilidad sea explotada 
@@ -285,21 +299,20 @@ Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 3
 para devolver a tu mano la misma carta de entre tus cartas eliminadas.
 (lenta, permanente)(Coste: 1 de Técnico, 1 de gestión)
 
-CPU: Aumenta la cantidad máxima de recursos de Técnico que puedes usar en tu turno en 1 adicional. Puedes sobrepasar los límites
-por turno de gasto de recurso.
+CPU: Al comienzo de tu turno obtienes 1 recurso de técnico
 (lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
 
 Bash: Elimina TODAS las cartas de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
 (rápida, efecto)(Coste: 4 de Técnico, 3 de código, 3 de gestión)
 
 Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
-(rápida, efecto)(Coste: 2 de Técnico, 2 de código)
+(rápida, efecto)(Coste: 3 de Técnico, 2 de código)
 
 Técnico medio: Al comienzo de tu turno, puedes elegir robar 1 carta para conceder a tu oponente 1 acceso a tu información. 
 (lenta, permanente-trabajador)(Coste: 1 de Técnico, 2 de dinero)
 
 Vendedor promedio: Al entrar, crea en el campo de tu oponente 1 trasto que le hace robar 1 carta al comienzo de cada
-uno de sus turnos. Al final de sus turnos, si dicho oponente tiene más de 5 cartas, elige 1:
+uno de sus turnos. Al final de sus turnos, si dicho oponente tiene más de 6 cartas, elige 1:
 Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
 (lenta, permanente-trabajador)(Coste: 1 de Técnico, 4 de dinero)
 
