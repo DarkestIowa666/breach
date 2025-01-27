@@ -253,7 +253,6 @@ Al entrar en juego puedes destruir un permanente de tipo datos o hardware que co
 en criptografía deje el campo.
 (lenta, permanente-trabajador)(Coste: 4 de desarrollo, 2 de dinero, 1 de hacking)
 
-Rebalancear desde aquí:
 Cartas de Hardware:
 
 Enrutador: 1 vez en cada uno de tus turnos puedes gastar 5 recursos de Técnico, si lo haces, 
@@ -266,7 +265,7 @@ efecto suyo que esté por resolverse.
 
 Cable de red: Elige 1. Elige una carta de la pila. Elige un permanente. Siempre que tu oponente juegue esa carta o active un
 efecto del permanente escogido, consigue 1 acceso a su información. Si tienes un enrutador en juego, en su lugar consigue 2
-accesos a su información. 
+accesos a su información. Como coste adicional para jugar esta carta, descarta otra carta
 (rápida, permanente)(Coste: 4 de Técnico por opción escogida)
 
 Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de cartas ni de efectos. Si tienes otras 3
@@ -279,7 +278,7 @@ manera este turno.
 (rápida, permanente)(Coste: 5 de Técnico/ 4 de Técnico y 1 de ataque)
 
 RAM: Elige 1. Al comienzo del turno, obtienes 1 recurso de Técnico, pudiendo sobrepasar límites. Aumenta el tamaño máximo de tu 
-mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, roba 2 cartas. 
+mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, cuando entre al campo, roba 2 cartas. 
 (lenta, permanente)(Coste: 3 de Técnico)
 
 Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
@@ -289,11 +288,12 @@ durante el resto de la partida en su lugar. Juega mostrando esa carta de tu mano
 (lenta, efecto)(Coste: 2 de Técnico)
 
 Switch: Al comienzo de cada turno, obtienes 1 recursos de cualquier tipo, pudiendo sobrepasar límites.
-Si tienes un enrutador en juego en su lugar son 3 adicionales. 
+Si tienes un enrutador en juego en su lugar son 2 adicionales. 
 (lenta, permanente)(Coste: 3 de Técnico)
 
-Escáner: Se transforma en una copia de otra de tus cartas. Si controles 3 o más cartas de hardware se transforma en 
-otra carta en su lugar. Si aquella en la que se trasnforma está en tu mano, juegas mostrandola.
+Escáner: Se transforma en una copia de otra de tus cartas en mano o pila. 
+Si controles 3 o más cartas de hardware se transforma en otra carta en mano o pila en su lugar. 
+Si aquella en la que se trasnforma está en alguna mano, esa persona juega mostrandola.
 (rápida, polivalente)(Coste: 4 de Técnico)
 
 Profesor Quique: Al comienzo de cada uno de tus turnos, agrega una etiqueta HTML semántica de tu elección a tu mano. 
@@ -307,8 +307,8 @@ Etiquetas HTML:
 <header>: Un permanente activa sus efectos de al entrar al campo
 <footer>: Acaba tu turno y roba 2 cartas. Solo puedes jugarlo si no has jugado otra carta.
 
-GPU: Puedes destruir otro permanente que controles de tipo hardware para obtener 1 acceso a la información de tu oponente. 
-(lenta, permanente)(Coste: 2 de Técnico, 1 de hacking)
+GPU: Puedes destruir otro permanente que controles de tipo hardware para obtener 2 acceso a la información de tu oponente. 
+(lenta, permanente)(Coste: 4 de Técnico, 2 de hacking)
 
 Ratón: Elige 1. Elimina un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente y 
 esta carta.
@@ -344,6 +344,7 @@ Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
 (lenta, permanente-trabajador)(Coste: 1 de Técnico, 4 de dinero)
 
 Cartas de trabajador: 
+(Seguir revisando desde aquí)
 
 Empresario jefe: Cuando el empresario jefe entre al campo, despide un trabajador de tu oponente.
 Al comienzo de tu turno, activa un efecto de entrada al campo de una de tus otras cartas.
