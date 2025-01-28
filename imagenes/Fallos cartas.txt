@@ -1,6 +1,6 @@
 Fallos a corregir en las cartas:
 
-Formateo rápido tiene como índice 014, deberás modificarlo. En la carta khay una errata y tiene
+Formateo rápido tiene como índice 014, deberás modificarlo. En la carta hay una errata y tiene
 como índice 013
 
 Apagón:
