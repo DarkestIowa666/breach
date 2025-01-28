@@ -1,0 +1,14 @@
+Fallos a corregir en las cartas:
+
+Formateo rápido tiene como índice 014, deberás modificarlo. En la carta khay una errata y tiene
+como índice 013
+
+Apagón:
+En la carta apagón, en la parte inferior la carta aparece como de tipo código y datos 
+(el símbolo de engranaje y el símbolo de información)
+Deberás sustituir el símbolo de información por el símbolo de la daga, ya que es una carta de tipo ataque
+
+Argumento nulo:
+En la carta falta establecer el tipo "Rápido, permanente" en la parte central inferior.
+
+GRACIAS CHECHU. PON UNA ANOTACIÓN CUANDO LAS HAYAS CORREGIDO :)

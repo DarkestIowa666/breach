@@ -215,10 +215,10 @@ Roba 2 cartas.
 (instantánea, efecto)(Coste: 3 de desarrollo, 2 de gestion, 1 de hacking) (imgref: netbeans interfaz)
 
 Apagón: Tu oponente no puede jugar más de 1 carta en su próximo turno y obtienes 1 acceso a su información
-(ráfaga, permanente)(Coste: 5 de desarrollo, 3 de hacking) (imgref: farolas apagadas chisporroteando)
+(instantánea, efecto)(Coste: 5 de desarrollo, 3 de hacking) (imgref: farolas apagadas chisporroteando)
 
 Formateo rápido: Destruye todos los permanentes. Crea en la mano de tu oponente 1 carta llamada "copia de 
-seguridad" que cuesta 2 Seguridad y 2 Gestión, lenta de efecto que permite devolver todos los permanentes destruidos con
+seguridad" que cuesta 4 de cualquier tipo, lenta de efecto que permite devolver todos los permanentes destruidos con
 formateo rápido al juego.
 Los jugadores deciden donde reubicarlos. Si esta carta abandona la mano del jugador, los permanentes destruidos van 
 a los descartes de sus propietarios
