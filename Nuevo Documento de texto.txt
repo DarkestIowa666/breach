@@ -263,19 +263,20 @@ Regla de Cortafuegos: Elige 1. Elige una carta de ataque o defensa. La Anula, si
 efecto suyo que esté por resolverse.
 (rápida, efecto)(Coste: 3 de Técnico)
 
-Cable de red: Elige 1. Elige una carta de la pila. Elige un permanente. Siempre que tu oponente juegue esa carta o active un
+Cable de red: Elige una carta en pila o el campo. Siempre que tu oponente juegue esa carta o active un
 efecto del permanente escogido, consigue 1 acceso a su información. Si tienes un enrutador en juego, en su lugar consigue 2
 accesos a su información. Como coste adicional para jugar esta carta, descarta otra carta
-(rápida, permanente)(Coste: 4 de Técnico por opción escogida)
+(rápida, permanente)(Coste: 4 de Técnico, sobrecarga: 4 de cualquier tipo)
 
 Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de cartas ni de efectos. Si tienes otras 3
-cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano. 
+cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano y concede
+1 acceso a tu información. 
 (rápida, permanente)(Coste: 5 de Técnico)
 
 Teclado: Al entrar, Obtiene 1 acceso a la información de tu oponente. Si con ello descubres una vulnerabilidad, la explotas 
 directamente. Siempre que descubras una vulnerabilidad, la explotas directamente si no has explotado una directamente de esta 
 manera este turno.
-(rápida, permanente)(Coste: 5 de Técnico/ 4 de Técnico y 1 de ataque)
+(rápida, permanente)(Coste: 5 de Técnico)
 
 RAM: Elige 1. Al comienzo del turno, obtienes 1 recurso de Técnico, pudiendo sobrepasar límites. Aumenta el tamaño máximo de tu 
 mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, cuando entre al campo, roba 2 cartas. 
