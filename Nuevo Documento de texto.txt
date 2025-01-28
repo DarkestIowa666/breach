@@ -224,7 +224,7 @@ Los jugadores deciden donde reubicarlos. Si esta carta abandona la mano del juga
 a los descartes de sus propietarios
 (lenta, efecto)(Coste: 2 de desarrollo, 2 de hacking)(imgref:  un formateo en windows)
 
-Alteración del S.O en Virtual Machine: Cada vez que juegues una carta, roba 1 carta y concede a tu oponente 1 acceso a tu 
+Virtual Machine: Cada vez que juegues una carta, roba 1 carta y concede a tu oponente 1 acceso a tu 
 información. Si tenías 3 accesos a tu información o más al momento de resolver este efecto o no se pueden poner accesos sobre ti,
 en su lugar no robas y tu oponente descubre una vulnerabilidad descubierta o explota una vulnerabilidad.
 Al comienzo de tu turno, puedes destruir esta carta
