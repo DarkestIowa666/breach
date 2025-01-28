@@ -237,13 +237,13 @@ el comienzo de dentro de dos turnos (contando el tuyo y el del oponente).
 
 Reemplazar por IA: Despide un trabajador. Si es aliado, durante tu próximo turno tienes 2 recursos adicionales de cualquier tipo y
 si tienes más de 2 trabajadores puedes colocar esta carta de nuevo en tu mano. 
-(lenta, efecto)(Coste: 3 de desarrollo / 2 de dinero) (imgref: prompt de código estúpido a la ia)
+(lenta, efecto)(Coste: 3 de desarrollo, 2 de dinero) (imgref: prompt de código estúpido a la ia)
 
 Programador Junior: Una vez por turno cuando una carta de código sea jugada, puedes decidir ponerla bajo el programador Junior
 en lugar de en las cartas eliminadas, reemplazando cualquiera que hubiese. 
 Al comienzo de cada uno de tus turnos, puedes jugar una copia
 pagando sus costes y otorgando a tu oponente 1 acceso a tu información.
-(lenta, permanente-trabajador)(Coste: 3 de desarrollo / 4 de dinero) (imgref: meme del perro sabiendo en plan programmer)
+(lenta, permanente-trabajador)(Coste: 3 de desarrollo, 4 de dinero) (imgref: meme del perro sabiendo en plan programmer)
 
 Pruebas unitarias: Tu oponente no puede realizar más de 1 acceso a tu información simultáneamente.
 (lenta, permanente)(Coste: 4 de desarrollo, 1 de seguridad) (imgref: las instrucciones del champú)
