@@ -222,7 +222,7 @@ seguridad" que cuesta 2 Seguridad y 2 Gestión, lenta de efecto que permite devo
 formateo rápido al juego.
 Los jugadores deciden donde reubicarlos. Si esta carta abandona la mano del jugador, los permanentes destruidos van 
 a los descartes de sus propietarios
-(lenta, efecto)(Coste: 2 de código, 2 de hacking)(imgref:  un formateo en windows)
+(lenta, efecto)(Coste: 2 de desarrollo, 2 de hacking)(imgref:  un formateo en windows)
 
 Alteración del S.O en Virtual Machine: Cada vez que juegues una carta, roba 1 carta y concede a tu oponente 1 acceso a tu 
 información. Si tenías 3 accesos a tu información o más al momento de resolver este efecto o no se pueden poner accesos sobre ti,
@@ -330,10 +330,10 @@ CPU: Al comienzo de tu turno obtienes 1 recurso de técnico, puede superar los l
 (lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
 
 Lenguaje Bash: Elimina TODOS los permanentes de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
-(rápida, efecto)(Coste: 4 de Técnico, 3 de código, 3 de gestión)
+(rápida, efecto)(Coste: 4 de Técnico, 3 de desarrollo, 3 de gestión)
 
 Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
-(rápida, efecto)(Coste: 3 de Técnico, 2 de código)
+(rápida, efecto)(Coste: 3 de Técnico, 2 de desarrollo)
 
 Técnico medio: Al comienzo de tu turno, puedes elegir robar 1 carta para conceder a tu oponente 1 acceso a tu información. 
 (lenta, permanente-trabajador)(Coste: 1 de Técnico, 2 de dinero)
