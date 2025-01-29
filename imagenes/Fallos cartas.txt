@@ -11,4 +11,17 @@ Deberás sustituir el símbolo de información por el símbolo de la daga, ya qu
 Argumento nulo:
 En la carta falta establecer el tipo "Rápido, permanente" en la parte central inferior.
 
+Tema de los bordes:
+
+Poner el borde según el tipo principal de carta (lo indica el símbolo izquierdo inferior, el derecho es el secundario):
+Protección: Cian (emoji de escudo)
+Ataque: Rojo anaranjado (emoji de daga)
+Código: Azul oscuro tirando a morado o morado directamente (emoji de engranaje)
+Datos: Marrón (emoji de información)
+Trabajado: Amarillo (emoji de dinero)
+Hardware: Gris metalizado (emoji de martillo)
+Recursos: del tipo al que representa. (carta full art con un arte de los emojis anteriores)
+Vulnerabilidad: Borde negro
+
+
 GRACIAS CHECHU. PON UNA ANOTACIÓN CUANDO LAS HAYAS CORREGIDO :)

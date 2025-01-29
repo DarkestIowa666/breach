@@ -278,6 +278,7 @@ directamente. Siempre que descubras una vulnerabilidad, la explotas directamente
 manera este turno.
 (rápida, permanente)(Coste: 5 de Técnico)
 
+Carta 27:
 RAM: Elige 1. Al comienzo del turno, obtienes 1 recurso de Técnico, pudiendo sobrepasar límites. Aumenta el tamaño máximo de tu 
 mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, cuando entre al campo, roba 2 cartas. 
 (lenta, permanente)(Coste: 3 de Técnico)
