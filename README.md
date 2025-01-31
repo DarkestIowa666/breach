@@ -18,6 +18,7 @@ CiberDeck te convierte en un **hacker, pentester o defensor**, enfrentándote a 
 ⚠️ **IMPORTANTE:** Esta es solo una versión temprana. Muchas cosas pueden cambiar en el futuro gracias a tus valiosas sugerencias.
 
 ## 📅 ¿Qué viene próximamente?
+🚧 **¡Los Hakercornios!** 🦄💀 Malvados unicornios con poderes cibernéticos que pondrán a prueba tu seguridad digital con ataques devastadores.
 🚧 Más cartas con habilidades avanzadas ⚡
 🚧 Expansión de roles y facciones 🏢🕶️
 🚧 Reglas avanzadas y modos de juego mejorados 📜
