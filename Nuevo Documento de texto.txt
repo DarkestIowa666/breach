@@ -278,25 +278,24 @@ directamente. Siempre que descubras una vulnerabilidad, la explotas directamente
 manera este turno.
 (rápida, permanente)(Coste: 5 de Técnico)
 
-Carta 27:
-RAM: Elige 1. Al comienzo del turno, obtienes 1 recurso de Técnico, pudiendo sobrepasar límites. Aumenta el tamaño máximo de tu 
+RAM: Elige 1. Al comienzo del turno, obtienes 1 recurso de Técnico. Aumenta el tamaño máximo de tu 
 mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, cuando entre al campo, roba 2 cartas. 
 (lenta, permanente)(Coste: 3 de Técnico)
 
 Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
 efecto. Cuando se resuelva, los efectos que tenga el permanente al entrar se resuelven incluso si la carta fuese anulada. 
 Además, Los efectos que la carta tiene que ocurren mientras la carta esté en juego, permanecerán
-durante el resto de la partida en su lugar. Juega mostrando esa carta de tu mano. Esta carta es destruida al ser jugada. 
+durante el resto de la partida en su lugar. Juega mostrando esa carta de tu mano. Ambas cartas son destruidas al ser jugadas. 
 (lenta, efecto)(Coste: 2 de Técnico)
 
-Switch: Al comienzo de cada turno, obtienes 1 recursos de cualquier tipo, pudiendo sobrepasar límites.
+Switch: Al comienzo de cada turno, obtienes 1 recursos de cualquier tipo.
 Si tienes un enrutador en juego en su lugar son 2 adicionales. 
 (lenta, permanente)(Coste: 3 de Técnico)
 
 Escáner: Se transforma en una copia de otra de tus cartas en mano o pila. 
 Si controles 3 o más cartas de hardware se transforma en otra carta en mano o pila en su lugar. 
 Si aquella en la que se trasnforma está en alguna mano, esa persona juega mostrandola.
-(rápida, polivalente)(Coste: 4 de Técnico)
+(rápida, polivalente)(Coste: 5 de Técnico)
 
 Profesor Quique: Al comienzo de cada uno de tus turnos, agrega una etiqueta HTML semántica de tu elección a tu mano. 
 Las etiquetas HTML semánticas son destruidas tras ser jugadas o al finalizar tu turno. Son instantáneos de efecto y cuestan 2
@@ -304,13 +303,13 @@ de cualquier tipo
 (Lenta, permanente-trabajador)(Coste: 5 de Técnico, 2 de dinero)
 Etiquetas HTML: 
 <article>: recupera 3 recursos de cualquier tipo este turno
-<aside>: Pon 1 permanente en tu mano
+<aside>: Pon 1 de tus permanentes en tu mano
 <main>: La próxima carta que juegues no puede ser anulada. Tu oponente obtiene 1 acceso a tu información
 <header>: Un permanente activa sus efectos de al entrar al campo
 <footer>: Acaba tu turno y roba 2 cartas. Solo puedes jugarlo si no has jugado otra carta.
 
-GPU: Puedes destruir otro permanente que controles de tipo hardware para obtener 2 acceso a la información de tu oponente. 
-(lenta, permanente)(Coste: 4 de Técnico, 2 de hacking)
+GPU: Destruye otro permanente que controles de tipo hardware para obtener 2 acceso a la información de tu oponente. 
+(lenta, efecto)(Coste: 3 de Técnico, 2 de hacking)
 
 Ratón: Elige 1. Elimina un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente y 
 esta carta.
@@ -319,6 +318,7 @@ esta carta.
 Token de seguridad: Roba 3 cartas. Si una carta es de protección, puedes mostrarla y jugarla sin pagar sus recursos. 
 (rápida, efecto)(Coste: 3 de Técnico, 3 de seguridad)
 
+Carta 40:
 HSM (módulo de seguridad): Impide que una vulnerabilidad sea explotada directamente. Además, siempre que una vulnerabilidad sea explotada 
 el rival no obtiene la recompensa correspondiente a su explotación. 
 (lenta, permanente)(Coste: 4 de Técnico, 3 de seguridad)
