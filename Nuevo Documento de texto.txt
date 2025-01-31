@@ -20,8 +20,15 @@ Después se baraja la colección.
 Se roban 3 cartas. Los jugadores pueden poner cualquier cantidad de cartas en el fondo de su mazo de la forma que deseen y
 coger tantas cartas como quieran de nuevo por cada carta colocada en el fondo.
 
-Empieza el juego.
+Decidir quien sale:
+Se mira el coste convertido de la primera carta del mazo de cada oponente y se pone en la
+parte inferior. Sale primero quien tiene el menor de los costes convertidos.
+En caso de empate esto se repite hasta otras 2 veces. Si sigue habiendo empate, el jugador
+con la menor edad es quien inicia. En caso de que vuelve a haber empate o no existe 
+información de la edad, se hace un cara o cruz, pares o nones, o cualquier otro método
+de azar.
 
+Empieza el juego.
 Creación de baraja:
 Los recursos se deben elegir y distribuir en el momento que se crea una baraja:
 Para cada tipo, se pueden elegir hasta una cantidad de 7, siendo el máximo 15 en total. 
@@ -130,6 +137,12 @@ solo las opciones válidas y siempre que al menos 1 sea válida. Algo que ya hay
 esperando para resolverse solo puede resolverse si el objetivo sigue siendo válido, de lo contrario se anula. 
 Si algo te hace perder X cantidad de algo, para que el objetivo se considere válido deberás tener al menos 1 y siempre deberás 
 elegir entre objetivos válidos.
+
+Interacciones:
+Si fueses a robar 1 carta con la mano llena, en ese caso esa carta va a las cartas eliminadas.
+Si esa carta fuese una carta de las que se revelan al oponente y pasas a robar otra, este
+efecto se aplica igualmente. 
+
 
 Palabras clave de la lista de cartas:
 
@@ -318,7 +331,7 @@ esta carta.
 Token de seguridad: Roba 3 cartas. Si una carta es de protección, puedes mostrarla y jugarla sin pagar sus recursos. 
 (rápida, efecto)(Coste: 3 de Técnico, 3 de seguridad)
 
-Carta 40:
+
 HSM (módulo de seguridad): Impide que una vulnerabilidad sea explotada directamente. Además, siempre que una vulnerabilidad sea explotada 
 el rival no obtiene la recompensa correspondiente a su explotación. 
 (lenta, permanente)(Coste: 4 de Técnico, 3 de seguridad)
@@ -328,11 +341,11 @@ Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 3
 para devolver a tu mano la misma carta de entre tus cartas eliminadas.
 (lenta, permanente)(Coste: 1 de Técnico, 1 de gestión)
 
-CPU: Al comienzo de tu turno obtienes 1 recurso de técnico, puede superar los limites
+CPU: Al comienzo de tu turno obtienes 1 recurso de técnico.
 (lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
 
-Lenguaje Bash: Elimina TODOS los permanentes de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
-(rápida, efecto)(Coste: 4 de Técnico, 3 de desarrollo, 3 de gestión)
+Lenguaje Bash: Elimina todos los permanentes de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
+(lenta, efecto)(Coste: 4 de Técnico, 3 de desarrollo, 3 de gestión)
 
 Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
 (rápida, efecto)(Coste: 3 de Técnico, 2 de desarrollo)
@@ -342,11 +355,11 @@ Técnico medio: Al comienzo de tu turno, puedes elegir robar 1 carta para conced
 
 Vendedor promedio: Al entrar, crea en el campo de tu oponente 1 trasto que le hace robar 1 carta al comienzo de cada
 uno de sus turnos. Al final de sus turnos, si dicho oponente tiene más de 6 cartas, elige 1:
-Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad.
+Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad descubierta.
 (lenta, permanente-trabajador)(Coste: 1 de Técnico, 4 de dinero)
 
 Cartas de trabajador: 
-
+Carta 48:
 Empresario jefe: Cuando el empresario jefe entre al campo, despide un trabajador de tu oponente.
 Al comienzo de tu turno, activa un efecto de entrada al campo de una de tus otras cartas.
 (lenta, permanente-trabajador)(Coste: 5 de dinero, 1 de gestión)
