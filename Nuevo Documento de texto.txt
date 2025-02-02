@@ -22,11 +22,16 @@ coger tantas cartas como quieran de nuevo por cada carta colocada en el fondo.
 
 Decidir quien sale:
 Se mira el coste convertido de la primera carta del mazo de cada oponente y se pone en la
-parte inferior. Sale primero quien tiene el menor de los costes convertidos.
+parte inferior. Decide quien sale quien tiene el menor de los costes convertidos.
 En caso de empate esto se repite hasta otras 2 veces. Si sigue habiendo empate, el jugador
-con la menor edad es quien inicia. En caso de que vuelve a haber empate o no existe 
+con la menor edad es quien decide. En caso de que vuelve a haber empate o no existe 
 información de la edad, se hace un cara o cruz, pares o nones, o cualquier otro método
-de azar.
+de azar. Si se juega al mejor de 3, las siguientes partidas las deciden quienes perdieron
+en la partida anterior.
+El jugador que va segundo siempre añade al comienzo de su primer turno una carta llamada
+finiquito. Esta carta es una carta de coste 0 de dinero, instantánea efecto, de tipo trabajador
+cuya habilidad es: "Obtienes 1 recurso de cualquier tipo hasta el final del turno. Esta
+carta se destruye al ser jugada".
 
 Empieza el juego.
 Creación de baraja:
@@ -59,7 +64,8 @@ Fase de Reconocimiento: Que se divide siguiendo el orden en:
 Descartar cartas si superas el límite máximo de mano.
 Fase de reposición: Restauras los recursos y sumas 1 (o 2 más en los dos primeros turnos) a tu máximo con el límite
 establecido durante la creación de la baraja.
-Fase de Efectos del comienzo de turno
+Fase de Efectos del comienzo de turno (primero los tuyos en el orden que decidas, después
+tu oponente hace lo propio en el orden que él decida)
 Fase de robo
 
 Fase de escaneo:  
@@ -74,6 +80,8 @@ Si una vulnerabilidad al menos ya estaba descubierta y no puedes explotarla. Pue
 Siempre que obtengas accesos a la información del oponente, descubras una nueva vulnerabilidad o explotes una vulnerabilidad elimina
 todos los contadores de tiempo. Si fuese a añadir el 4º contador de tiempo, en su lugar los remueve todos y explota 1 vulnerabilidad
 sin obtener su recompensa
+Estos contadores se remueven si se realiza 1 acceso a la información, se descubre 1 vulnerabilidad
+o se explota 1 vulnerabilidad de cualquier forma.
 Nota: Un jugador que ha descubierto todas las vulnerabilidades de su oponente no puede obtener accesos a su información. En su lugar,
 ese efecto no se lleva a cabo.
 
@@ -359,7 +367,7 @@ Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad descubierta.
 (lenta, permanente-trabajador)(Coste: 1 de Técnico, 4 de dinero)
 
 Cartas de trabajador: 
-Carta 48:
+
 Empresario jefe: Cuando el empresario jefe entre al campo, despide un trabajador de tu oponente.
 Al comienzo de tu turno, activa un efecto de entrada al campo de una de tus otras cartas.
 (lenta, permanente-trabajador)(Coste: 5 de dinero, 1 de gestión)
@@ -367,7 +375,7 @@ Al comienzo de tu turno, activa un efecto de entrada al campo de una de tus otra
 Pase Admin: Obtienes 1 acceso a la información de tu oponente. Durante el resto del turno, no se puede
 acceder a tu información y las cartas que te hagan objetivo directamente a ti no tienen efecto.
 Solo puedes llevar 1 copia en tu colección
-(rápida, efecto)(Coste: 1 de dinero, 1 de código, 1 de datos)
+(rápida, efecto)(Coste: 1 de    , 1 de código, 1 de gestión)
 
 Trabajador todoterreno: Al comienzo de tu fase de robo, puedes gastar 1 recurso de cualquier tipo para robar una carta adicional. 
 (lenta, permanente-trabajador)(Coste: 3 de dinero)
@@ -382,6 +390,8 @@ convertido igual a la carta que activó esta trampa.
 Tester: Al entrar al campo, Consigue 1 acceso a la información de tu oponente. Siempre que tu oponente juegue una carta, tu oponente
 elige 1: Te muestra indefinidamente 1 carta de su mano que no te esté mostrando. Realizas 1 acceso a su información
 (lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
+
+Carta 53:
 
 Diseñador Web: Mira las primeras 5 cartas de tu colección y separalas en 2 montones. Tu oponente elige 1 montón y lo descartas.
 Pon el otro montón en tu mano
@@ -460,7 +470,7 @@ Cartas de datos:
 
 Metadatos: Trampa: Activala cuando el oponente juegue una carta. Regresa a tu mano una de tus cartas de la pila o del campo. 
 En su mismo lugar coloca una carta de tu mano solo que esta se transforma en un link vacío de coste 0 permanente que tiene 
-"al final del turno, me elimino"
+"al final del turno, me destruyo"
 (lenta, permanente)(Coste: 4 de gestión)
 
 Desviación estandar: Si te han sobrado hasta 2 recursos este turno, almacenalos para tu siguiente turno como recursos adicionales
@@ -777,7 +787,7 @@ con efectos de elige 1 en su lugar hacen todos los efectos
 
 Empleados piratas:(torrent): Hay más de 2 trabajadores en juego. Recompensa: Baraja una ficha "virus" y una ficha
 "unicornio de troya" en el mazo de tu oponente.
-Error lógico Out of bounds: Uno de los jugadores ha robado más de 1 carta en su turno. Recompensa: Roba 2 cartas
+Error lógico Out of bounds: Uno de los jugadores ha robado más de 1 carta en su último turno. Recompensa: Roba 2 cartas
 
 Empleados de AI: Juega 1 carta de datos, código hardware o ataque. Recompensa: Elige 1 permanente de tu oponente y lo
 destruye. Al final de tu próximo turno, ese permanente vuelve al juego.

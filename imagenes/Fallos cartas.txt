@@ -11,6 +11,9 @@ Deberás sustituir el símbolo de información por el símbolo de la daga, ya qu
 Argumento nulo:
 En la carta falta establecer el tipo "Rápido, permanente" en la parte central inferior.
 
+Empresario jefe:
+Al ser una carta de trabajador, el marco va de color amarillo.
+
 Tema de los bordes:
 
 Poner el borde según el tipo principal de carta (lo indica el símbolo izquierdo inferior, el derecho es el secundario):
