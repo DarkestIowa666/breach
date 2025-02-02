@@ -90,7 +90,7 @@ Recursos: Sirven para jugar el resto de cartas, como tal los recursos no forma p
 con cartas que se van descubriendo, fichitas, o lo que se desee. 
 Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
 Hardware: Cambia las reglas del juego a tu favor. Acumulalos para multiplicar sus efectos. Se juega con el recurso "técnico"
-Trabajador: Otorga bonificaciones cada turno que pueden ser decisivas a largo plazo. Se juega con el recurso "dinero"
+Economía: Otorga bonificaciones cada turno que pueden ser decisivas a largo plazo. Se juega con el recurso "dinero"
 Datos: Te otorgan ventaja de recursos. Se juega con el recurso "gestión"
 Protección: Protege tus cartas y vulnerabilidades y remueve accesos a tu información. Se juega con el recurso "Seguridad"
 Ataque: Te permite conseguir accesos a la información fácilmente, explotar las vulnerabilidades del enemigo o atacar
@@ -146,11 +146,29 @@ esperando para resolverse solo puede resolverse si el objetivo sigue siendo vál
 Si algo te hace perder X cantidad de algo, para que el objetivo se considere válido deberás tener al menos 1 y siempre deberás 
 elegir entre objetivos válidos.
 
+Aclaración sobre el sistema de prioridades:
+Durante cada turnos ambos jugadores pueden jugar cartas (solo el jugador activo puedes
+jugar cartas lentas o efectos lentos)
+Cuando un jugador juega 1 carta, al momento de que se resuelva deberá esperar que el otro
+jugador indique su acción para volver a jugar. 
+Si hay varias cosas en pila por resolverse, el primer jugador que decide si responder
+a una carta o efecto de la pila es el jugador que no controla dicho efecto. 
+Posterior a su acción le toca decidir al jugador que la controlaba, y esto se repite
+tantas veces sea necesario. 
+Cuando el jugador activo declara "final del turno", el jugador no-activo tiene una 
+oportunidad para jugar cartas mientras que el jugador activo solo puede jugar algo
+si el jugador no activo ha jugado algo al final del turno. Además, durante ese momento
+el jugador activo pierde el derecho a jugar cartas lentas.
+Las cartas instantáneas son una excepción ya que devuelven la prioridad al momento de 
+resolverse.
+
 Interacciones:
 Si fueses a robar 1 carta con la mano llena, en ese caso esa carta va a las cartas eliminadas.
 Si esa carta fuese una carta de las que se revelan al oponente y pasas a robar otra, este
 efecto se aplica igualmente. 
 
+Si un permanente tiene un efecto que se resolverá más adelante y abandona el campo y vuelve a entrar,
+del modo que sea, el efecto que tenía deja de tenerlo.
 
 Palabras clave de la lista de cartas:
 
@@ -391,9 +409,7 @@ Tester: Al entrar al campo, Consigue 1 acceso a la información de tu oponente. 
 elige 1: Te muestra indefinidamente 1 carta de su mano que no te esté mostrando. Realizas 1 acceso a su información
 (lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
 
-Carta 53:
-
-Diseñador Web: Mira las primeras 5 cartas de tu colección y separalas en 2 montones. Tu oponente elige 1 montón y lo descartas.
+Diseñador Web: Mira las primeras 4 cartas de tu colección y separalas en 2 montones. Tu oponente elige 1 montón y lo descartas.
 Pon el otro montón en tu mano
 (rápida, efecto)(Coste: 4 de dinero, 1 de gestión)
 
@@ -401,7 +417,7 @@ Nueva Startup: La nueva Startup solo puede ser colocada en la fila trasera. Siem
 la información de tu oponente, pon 1 contador sobre la nueva Startup, hasta un máximo de 3. 
 Al comienzo de tu turno, obtienes 1 recurso adicional por contador de un tipo específico solo para ese turno. 
 Puede superar los límites.
-(lenta, permanente)(Coste: 4 de dinero, 1 de gestión)
+(lenta, permanente)(Coste: 5 de dinero)
 
 Outsourcing: Busca un trabajador en tu colección y ponlo directamente en el campo. 
 Al final de tu próximo turno, el trabajador es despedido.
@@ -419,26 +435,27 @@ Después si tiene 3 o más retira todos los contadores y obtienes 1 acceso a la 
 
 Mecánico: 1 vez en cada uno de tus turnos, puedes pagar 4 de dinero, si lo haces, pon una de tus cartas de hardware eliminada 
 en el campo bajo el control de su propietario
-(lenta, permanente-trabajador)(Coste: 3 de dinero, 3 de hardware)
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 3 de técnico)
 
 Robotista: Cuando el Robotista entra en juego, crea un "Robot" (ficha de permanente) con la habilidad: "Al comienzo de tu turno, 
-obtén 1 acceso a la información de tu oponente". Depués paga 3 de dinero o el Robot es sacrificado. 
+obtén 1 acceso a la información de tu oponente". Al final de tu turno paga 3 de dinero o el Robot es sacrificado. 
 Al comienzo de tu turno, si no controlas un robot puedes pagar 4 de dinero para crear un robot.
-(lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de hardware)
+(lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de técnico)
 
 Analista de seguridad: Cuando el Analista de seguridad entra en juego, mira las 3 primeras cartas de tu mazo. 
 Puedes revelar una carta de defensa o datos entre ellas y añadirla a tu mano.
 Tus cartas de trabajador, defensa y datos cuestan 1 recurso menos del tipo que quieras, pero no menos de 1 por tipo.
 (lenta, permanente-trabaajador)(CCoste: 4 de dinero y 2 de defensa)
 
-Especialista en respuestas a incidentes: Cuando una vulnerabilidad sea explotada, elige 1: 
-Elige una vulnerabilidad descubierta y cubrela. Roba 2 cartas y obtienes 3 recursos este turno de cualquier tipo, superando límites.
+Especialista en respuestas a incidentes: Cuando una de tus vulnerabilidades sea explotada, elige 1: 
+Elige una vulnerabilidad descubierta y cubrela. Roba 2 cartas y obtienes 3 recursos este turno de cualquier tipo.
 (rápida, permanente-trabajador)(Coste: 2 de dinero, 4 de defensa)
 
 Hacker de sombrero verde: Al final de tu turno, si has obtenido al menos 2 acceso a la información de tu oponente este turno, puedes 
 pagar 3 de hacking para robar 1 carta. Si la carta robada es de ataque obtienes 1 acceso a la información.
 (lenta, permanente-trabajador)(Coste: 1 de dinero, 2 de hacking)
 
+Carta 64:
 Bug: Coloca el bug en una casilla de tu oponente.Durante su turno, él puede pagar 3 recursos de cualquier tipo para
 deshacerse de él
 (rápida, permanente)(Coste: 0 de dinero, 0 de hacking)
@@ -457,13 +474,13 @@ Senior. Las cartas anexadas van a tus cartas eliminadas.
 Arquitecto de datos: Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. 
 Puedes reorganizarlas en cualquier orden. Al comienzo de tu turno, puedes mirar la primera carta de tu mazo y ponerla 
 en tus cartas eliminadas.
-(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de datos)
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de gestion)
 
 Estadista
 (lenta, permanente-trabajador)
-Coste: 2 de dinero, 2 de datos
+Coste: 2 de dinero, 2 de gestion
 Cuando el Estadista entra en juego, roba hasta igualar el número de cartas de tu oponente.
-Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 2 de datos para robar una carta.
+Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 2 de gestion para robar una carta.
 
 
 Cartas de datos:
@@ -798,3 +815,13 @@ Tampoco pueden descubrirse o explotarse vulnerabilidades.
 
 Suministro de cadena inseguro: Has jugado 1 carta cuyo efecto hace objetivo a una carta en juego o su efecto se dirige
 a un jugador. Recompensa: Tu oponente se salta su próxima fase de robo y todos sus efectos de "al comienzo de mi turno".
+
+
+
+Aproximadamente entre 160 y 170 cartas en total.
+Actualmente: 63 cartas hechas imagen
+Objetivos:
+15 de febrero: 120 cartas creadas en imagen
+22 de febrero: Todas las cartas hechas imagen
+1 de marzo: Todas las cartas puestas con marcos y bonitas
+4 de marzo: Impresas varias barajas para probar
