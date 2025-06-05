@@ -165,10 +165,12 @@ resolverse.
 Interacciones:
 Si fueses a robar 1 carta con la mano llena, en ese caso esa carta va a las cartas eliminadas.
 Si esa carta fuese una carta de las que se revelan al oponente y pasas a robar otra, este
-efecto se aplica igualmente. 
+efecto se aplica igualmente y lo expuesto aquí se aplica a esa siguiente carta robada. 
 
 Si un permanente tiene un efecto que se resolverá más adelante y abandona el campo y vuelve a entrar,
-del modo que sea, el efecto que tenía deja de tenerlo.
+del modo que sea, el efecto que tenía pendiente de resolución en su lugar se resetea (el efecto se dispara
+cuando se va a resolver, no cuando se establece un temporizador, por lo que simplemente ni llega a ver la pila
+ni este es cancelado).
 
 Palabras clave de la lista de cartas:
 
@@ -200,6 +202,12 @@ Destruir: Removerlo del juego casi completamente. No será devuelto a la baraja.
 Despedir: Palabra clave usada para eliminar trabajadores
 
 Jubilar: Palabra clave usada para destruir trabajadores
+
+Transformar: Una carta transformada realiza los efectos de la carta en la que se transforma hasta que
+su transformación finaliza (de tener un fin). Cuando una carta transformada abandona el campo, lo hace como
+la carta que era sin ninguna de sus transformaciones. (Idealmente en físico los jugadores podrían colocar lo 
+que deseen encima de una carta transformada para representar la transformación y recuperar la carta original a
+su cementerio, mano, etc cuando esta sea movida)
 
 Lista de cartas:
 
@@ -409,7 +417,7 @@ Tester: Al entrar al campo, Consigue 1 acceso a la información de tu oponente. 
 elige 1: Te muestra indefinidamente 1 carta de su mano que no te esté mostrando. Realizas 1 acceso a su información
 (lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
 
-Diseñador Web: Mira las primeras 4 cartas de tu colección y separalas en 2 montones. Tu oponente elige 1 montón y lo descartas.
+Diseño Web: Mira las primeras 4 cartas de tu colección y separalas en 2 montones. Tu oponente elige 1 montón y lo descartas.
 Pon el otro montón en tu mano
 (rápida, efecto)(Coste: 4 de dinero, 1 de gestión)
 
@@ -423,8 +431,8 @@ Outsourcing: Busca un trabajador en tu colección y ponlo directamente en el cam
 Al final de tu próximo turno, el trabajador es despedido.
 (lenta, efecto)(Coste: 3 de dinero)
 
-Trabajador de mantenimiento de código: Cuando entre al campo, baraja tu mano en tu mazo y roba 3 cartas.
-Si un permanente que controlas fuese a ser eliminado o destruido, puedes sacrificar el trabajador de mantenimiento de código y
+Mantenedor de código: Cuando entre al campo, baraja tu mano en tu mazo y roba 3 cartas.
+Si un permanente que controlas fuese a ser eliminado o destruido, puedes sacrificar el mantenedor de código y
 ese permanente es indestructible hasta el final del turno.
 (lenta, permanente)(Coste: 2 de dinero, 3 de código)
 
@@ -455,8 +463,7 @@ Hacker de sombrero verde: Al final de tu turno, si has obtenido al menos 2 acces
 pagar 3 de hacking para robar 1 carta. Si la carta robada es de ataque obtienes 1 acceso a la información.
 (lenta, permanente-trabajador)(Coste: 1 de dinero, 2 de hacking)
 
-Carta 64:
-Bug: Coloca el bug en una casilla de tu oponente.Durante su turno, él puede pagar 3 recursos de cualquier tipo para
+Bug: Coloca el bug en una casilla de tu oponente. Durante su turno, él puede pagar 3 recursos de cualquier tipo para
 deshacerse de él
 (rápida, permanente)(Coste: 0 de dinero, 0 de hacking)
 
@@ -466,12 +473,13 @@ otra carta de código de tus cartas eliminadas.
 (lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de código)
 
 Niño superdotado: Una vez en tus turnos, puedes descartar una carta de código anexandola al niño superdotado. 
-Puedes jugar una de las cartas anexadas a él pagando 2 de código menos (pero no menos de 1) y descartando al niño superdotado
-Si el Niño superdotado tiene 3 cartas descartadas, puedes descartar una carta más para transformarlo en Programador
-Senior. Las cartas anexadas van a tus cartas eliminadas.
+Puedes jugar las cartas anexadas a él como si estuvieran en tu mano excepto que cuestan 1 menos de cualquier tipo pero 
+no menos de 1.
+Cuando el niño superdotado tenga 4 cartas anexadas a él, transformarlo en Programador
+Senior. Las cartas anexadas van a tus cartas eliminadas. 
 (lenta, permanente-trabajador)(Coste: 2 de dinero, 2 de código)
 
-Arquitecto de datos: Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. 
+Arquitecta de datos: Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. 
 Puedes reorganizarlas en cualquier orden. Al comienzo de tu turno, puedes mirar la primera carta de tu mazo y ponerla 
 en tus cartas eliminadas.
 (lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de gestion)
@@ -485,6 +493,7 @@ Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 2
 
 Cartas de datos:
 
+Carta 69:
 Metadatos: Trampa: Activala cuando el oponente juegue una carta. Regresa a tu mano una de tus cartas de la pila o del campo. 
 En su mismo lugar coloca una carta de tu mano solo que esta se transforma en un link vacío de coste 0 permanente que tiene 
 "al final del turno, me destruyo"
@@ -819,9 +828,9 @@ a un jugador. Recompensa: Tu oponente se salta su próxima fase de robo y todos 
 
 
 Aproximadamente entre 160 y 170 cartas en total.
-Actualmente: 63 cartas hechas imagen
+Actualmente: 65 cartas hechas imagen
 Objetivos:
-15 de febrero: 120 cartas creadas en imagen
-22 de febrero: Todas las cartas hechas imagen
-1 de marzo: Todas las cartas puestas con marcos y bonitas
-4 de marzo: Impresas varias barajas para probar
+XX,XX: 120 cartas creadas en imagen
+XX,XX de febrero: Todas las cartas hechas imagen
+XX,XX de marzo: Todas las cartas puestas con marcos y bonitas
+XX,XX de marzo: Impresas varias barajas para probar
