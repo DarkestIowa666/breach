@@ -1,0 +1,827 @@
+Breach: Sabotea el Servidor de tu rival.
+
+Reglas generales:
+
+Objetivo:
+Los jugadores tienen como objetivo descubrir 4 de las 7 vulnerabilidades de su oponente en el modo rápido o todas en el modo normal. 
+Cada turno solo pueden explotar 1 vulnerabilidad o descubrir 1 vulnerabilidad
+Para descubrir una vulnerabilidad necesitan 3 accesos o más a la información del oponente (removiendolos todos en el proceso). 
+Ganarán al explotar la última vulnerabilidad. Para explotar una vulnerabilidad esta deberá estar descubierta 
+anteriormente y se habrá de cumplir una determinada condición al final de tu turno. 
+Al explotarla, te recompensará según lo difícil que haya sido explotarla.
+Cuando son explotadas, se eliminan del campo.
+
+Preparación:
+Al comienzo, los jugadores separan del mazo las cartas de energía en un montón bocabajo al lado derecho 
+que pueden mirar cuando quieran y disponen a su elección todas las vulnerabilidades bocabajo una al lado de la otra.
+Al comienzo de la partida los jugadores deben saludarse como prefieran.
+Saludo recomendado: Levantarán la mano separando sus dedos indice y corazón por un lado y el anular y el meñique por otro. 
+Después se baraja la colección. 
+Se roban 3 cartas. Los jugadores pueden poner cualquier cantidad de cartas en el fondo de su mazo de la forma que deseen y
+coger tantas cartas como quieran de nuevo por cada carta colocada en el fondo.
+
+Decidir quien sale:
+Se mira el coste convertido de la primera carta del mazo de cada oponente y se pone en la
+parte inferior. Decide quien sale quien tiene el menor de los costes convertidos.
+En caso de empate esto se repite hasta otras 2 veces. Si sigue habiendo empate, el jugador
+con la menor edad es quien decide. En caso de que vuelve a haber empate o no existe 
+información de la edad, se hace un cara o cruz, pares o nones, o cualquier otro método
+de azar. Si se juega al mejor de 3, las siguientes partidas las deciden quienes perdieron
+en la partida anterior.
+El jugador que va segundo siempre añade al comienzo de su primer turno una carta llamada
+finiquito. Esta carta es una carta de coste 0 de dinero, instantánea efecto, de tipo trabajador
+cuya habilidad es: "Obtienes 1 recurso de cualquier tipo hasta el final del turno. Esta
+carta se destruye al ser jugada".
+
+Empieza el juego.
+Creación de baraja:
+Los recursos se deben elegir y distribuir en el momento que se crea una baraja:
+Para cada tipo, se pueden elegir hasta una cantidad de 7, siendo el máximo 15 en total. 
+De esa manera, para x baraja el máximo que podría conseguir de manera normal un jugador podría ser:
+6 de código, 7 de Gestión, 2 de dinero. 
+Este sería el máximo que pueden conseguir subiendo su cantidad de recursos al comienzo de cada turno, durante la fase
+de reposición. (pueden conseguir más recursos con efectos de cartas)
+
+Ejemplo: Un jugador escoge para su baraja 6 recursos de código, 7 de gestión y 2 de dinero. En los dos primeros turnos
+se sube 1 punto a código y gestión y al comienzo de su tercer turno sube 1 punto a dinero. La cantidad máxima de recursos
+que podrá gastar para jugar sus cartas en el tercer turno será de 2, 2 y 1 para los diferentes tipos, haciendo un máximo
+total de 5. El máximo total de 15 y de todos los tipos (6,7 y 2) se alcanza en el turno 13.
+(Los recursos se recuperan al comienzo de cada turno)
+
+La colección cuenta con 23 cartas. Puedes tener 2 cartas iguales como máximo en tu colección.
+Además, se deben elegir 15 recursos y 7 vulnerabilidades. Esto hace un total de 45 cartas personalizables y elegibles antes
+de comenzar la partida, 45 componentes.
+
+Durante el juego:
+El tamaño máximo de mano son 7 cartas.
+Al comienzo de cada turno, los jugadores roban 1 carta
+Siempre que un jugador se quede sin cartas en su baraja, colocará las cartas eliminadas en la colección, barajandolas
+de nuevo. Si un jugador no puede hacer esto pierde automáticamente.
+
+Fases del turno:
+
+Fase de Reconocimiento: Que se divide siguiendo el orden en:
+Descartar cartas si superas el límite máximo de mano.
+Fase de reposición: Restauras los recursos y sumas 1 (o 2 más en los dos primeros turnos) a tu máximo con el límite
+establecido durante la creación de la baraja.
+Fase de Efectos del comienzo de turno (primero los tuyos en el orden que decidas, después
+tu oponente hace lo propio en el orden que él decida)
+Fase de robo
+
+Fase de escaneo:  
+Se juegan los servicios y componentes (cartas). El jugador que está en su turno tiene prioridad
+
+Obtención de acceso: Que se divide siguiendo el orden en:
+Fase de Efectos del final del turno
+Fase de hackeo En esta fase puedes hacer 1 de las siguientes acciones:
+Restar 3 accesos o más a la información de tu oponente para descubrir 1 vulnerabilidad
+Explotar 1 vulnerabilidad si cumples con las condiciones para hacerlo 
+Si una vulnerabilidad al menos ya estaba descubierta y no puedes explotarla. Puedes poner 1 contador de tiempo sobre ti. 
+Siempre que obtengas accesos a la información del oponente, descubras una nueva vulnerabilidad o explotes una vulnerabilidad elimina
+todos los contadores de tiempo. Si fuese a añadir el 4º contador de tiempo, en su lugar los remueve todos y explota 1 vulnerabilidad
+sin obtener su recompensa
+Estos contadores se remueven si se realiza 1 acceso a la información, se descubre 1 vulnerabilidad
+o se explota 1 vulnerabilidad de cualquier forma.
+Nota: Un jugador que ha descubierto todas las vulnerabilidades de su oponente no puede obtener accesos a su información. En su lugar,
+ese efecto no se lleva a cabo.
+
+Tipos de cartas: 
+Recursos: Sirven para jugar el resto de cartas, como tal los recursos no forma parte de la colección. Su cuenta se puede llevar
+con cartas que se van descubriendo, fichitas, o lo que se desee. 
+Código: Controla la ejecución de cartas. Se juega con el recurso "Desarrollo"
+Hardware: Cambia las reglas del juego a tu favor. Acumulalos para multiplicar sus efectos. Se juega con el recurso "técnico"
+Economía: Otorga bonificaciones cada turno que pueden ser decisivas a largo plazo. Se juega con el recurso "dinero"
+Datos: Te otorgan ventaja de recursos. Se juega con el recurso "gestión"
+Protección: Protege tus cartas y vulnerabilidades y remueve accesos a tu información. Se juega con el recurso "Seguridad"
+Ataque: Te permite conseguir accesos a la información fácilmente, explotar las vulnerabilidades del enemigo o atacar
+sus cartas. Se juega con el recurso "Hacking"
+Vulnerabilidad: Representa las brechas de seguridad en tu servidor. Comienzas con 7 (o 4 en el modo rápido)bocabajo y el rival 
+puede levantarlas si obtiene 3 o más accesos a información. Si explota todas tus brechas pierdes.
+Para explotar brechas deberá activar condiciones específicas.
+Tampoco forman parte de la colección.
+
+En el tablero hay 16 casillas, 4 en la fila trasera y 4 en la fila delantera. (aunque se pueden ampliar con cartas)
+y lo mismo para el oponente.
+Una carta que sea de tipo trabajador o de tipo trampa, independientemente de sus otros tipos, solo puede colocarse 
+en la fila trasera. 
+Las vulnerabilidades se ubicarán a un lado del tablero principal. También existe una zona donde irá la colección, las
+cartas eliminadas y las destruidas (baraja, descartes y exilio respectivamente)
+Respecto a los trabajadores, un jugador no puede controlar 2 trabajadores con el mismo nombre. Si un trabajador fuera
+a entrar al campo y ya existe uno con nombre idéntico bajo el control del mismo jugador, entonces dicho jugador elige si
+el nuevo permanente reemplaza la carta ya existente en el campo o se anula.
+
+Las cartas pueden ser de varios tipos:
+Permanente/Efecto: Si pasa al campo o se elimina tras resolverse.
+Trampa: Se ubica bocabajo, generalmente también será permanente y debe colocarse en la fila trasera.
+Trabajador: Representa a una persona y debe colocarse en la fila trasera. Normalmente permanente.
+Lenta, rápida o instantánea. Representa la velocidad con que pueden usarse:
+Lenta: Se juega solo durante tu turno y siempre que no haya nada en la pila o por resolverse y no se haya jugado otra carta.
+Rápida: Se puede jugar durante tu turno o al final del turno del oponente cuando este ha declarado que no hará 
+nada más. Además se puede jugar después de que el oponente haya jugado 1 o más cartas a la pila y declare no seguir 
+jugando nada más en ese momento o de que alguna de tus cartas esté por resolverse. Si una carta del oponente está por resolverse y
+él declara querer resolverla, también puedes jugar una carta rápida como respuesta.
+Instantánea: Se puede jugar de la misma manera que las cartas rápidas, solo que su resolución es inmediata y no admite respuestas
+del oponente. Además, después de jugar una carta instantánea puedes seguir haciendo más cosas antes de ceder la prioridad.
+
+Regla de la Excepción de tiempo por vulnerabilidad. 
+Durante la fase de hacking, si no has descubierto una vulnerabilidad ni explotado ninguna ni añadido accesos a la información de
+tu oponente y tenías al menos una vulnerabilidad descubierta al comienzo de tu turno, puedes poner 1 contador de tiempo sobre ti. 
+Siempre que se descubren o explotan vulnerabilidades o se acceda a la información del oponente se remueven 
+estos contadores. Si tienes 3 contadores de tiempo y fueses a poner 1 más, en su lugar remuevelos todos y explota 1 vulnerabilidad 
+descubierta. Una vulnerabilidad explotada de esta forma no concede recompensa a quien la explota. Esta regla permite avanzar
+el juego en caso de tenerlo difícil para activar las condiciones de las vulnerabilidades.
+
+Regla de la Excepción por sobrecarga de acceso: 
+No puedes acceder a la información de tu oponente si sus 7 vulnerabilidades han sido descubiertas o explotadas. En ese
+caso cualquier efecto que diga que accedes a la información del oponente simplemente no se lleva a cabo (pero no es anulado,
+simplemente se sustituye por no hacer nada)
+
+Regla de los objetivos válidos: Para que una carta pueda jugarse o un efecto pueda resolverse el objetivo debe ser válido.
+Una carta que anula otra carta solo puede jugarse si la carta a anular no es inmune a eso en ese momento. Una carta que
+retira acceso a tu información no puede jugarse a menos que el jugador tenga accesos a su información en ese momento. 
+Una carta con varias partes puede jugarse si al menos una tiene objetivos válidos. Una carta con elige 1 puede jugarse 
+eligiendo solo las partes que sean válidas. Si otra carta te permite elegir varias opciones puedes seguir jugandola eligiendo
+solo las opciones válidas y siempre que al menos 1 sea válida. Algo que ya haya sido jugado o disparado y esté como efecto
+esperando para resolverse solo puede resolverse si el objetivo sigue siendo válido, de lo contrario se anula. 
+Si algo te hace perder X cantidad de algo, para que el objetivo se considere válido deberás tener al menos 1 y siempre deberás 
+elegir entre objetivos válidos.
+
+Aclaración sobre el sistema de prioridades:
+Durante cada turnos ambos jugadores pueden jugar cartas (solo el jugador activo puedes
+jugar cartas lentas o efectos lentos)
+Cuando un jugador juega 1 carta, al momento de que se resuelva deberá esperar que el otro
+jugador indique su acción para volver a jugar. 
+Si hay varias cosas en pila por resolverse, el primer jugador que decide si responder
+a una carta o efecto de la pila es el jugador que no controla dicho efecto. 
+Posterior a su acción le toca decidir al jugador que la controlaba, y esto se repite
+tantas veces sea necesario. 
+Cuando el jugador activo declara "final del turno", el jugador no-activo tiene una 
+oportunidad para jugar cartas mientras que el jugador activo solo puede jugar algo
+si el jugador no activo ha jugado algo al final del turno. Además, durante ese momento
+el jugador activo pierde el derecho a jugar cartas lentas.
+Las cartas instantáneas son una excepción ya que devuelven la prioridad al momento de 
+resolverse.
+
+Interacciones:
+Si fueses a robar 1 carta con la mano llena, en ese caso esa carta va a las cartas eliminadas.
+Si esa carta fuese una carta de las que se revelan al oponente y pasas a robar otra, este
+efecto se aplica igualmente. 
+
+Si un permanente tiene un efecto que se resolverá más adelante y abandona el campo y vuelve a entrar,
+del modo que sea, el efecto que tenía deja de tenerlo.
+
+Palabras clave de la lista de cartas:
+
+Recuperar un recurso: Lo repone siempre que se haya gastado
+
+Obtener un recurso: Lo obtiene, pudiendo superar el límite máximo
+
+anular: Una carta que aún no se ha resuelto puede ser anulada. Al momento de su resolución, en lugar de resolverse va
+a las cartas eliminadas.
+
+/*Invertir efectos: Los efectos se reemplazan por su opuesto que son: Conseguir acceso a la información-
+retirar acceso a la información. Robar cartas-Descartas cartas. Descubrir una vulnerabilidad-Cubrir una vulnerabilidad
+Tomar El control - Otorgar el control. Destruir o eliminar - Hacerlo inmune a uno o ambos efectos hasta el final del turno (si algo
+lo hace inmune a cualquiera de ellos, entonces lo elimina). Meter 1 carta en una baraja - Meterla en la otra. 
+Anular 1 carta - La vuelve inmune a ser anulada 1 vez hasta el final del turno. Aumentar el tamaño máximo de mano a 15 - reducirlo a 3. 
+Aumentar o Reducir algo en X - Al revés en la misma cantidad. 
+Recuperar o conseguir recursos - perderlos. Otorgar - quitar
+Evitar perder - perder directamente. Las condiciones de las cartas NO se invierten
+(si algo forma parte del coste adicional de la carta, no se invierte. Las cartas que dicen que algo puede o no hacerse, 
+permanecen iguales) MECÁNICA DESECHADA*/
+
+Elige 1: Es una carta o efecto con varias opciones de las cuales debes elegir uno. (no es lo mismo que una carta
+que te hace elegir un objetivo)
+
+Eliminar: Ponerlo en la pila de descartes
+
+Destruir: Removerlo del juego casi completamente. No será devuelto a la baraja.
+
+Despedir: Palabra clave usada para eliminar trabajadores
+
+Jubilar: Palabra clave usada para destruir trabajadores
+
+Lista de cartas:
+
+Cartas de Código:
+
+Cambio de condiciones: Una vez por turno, si un efecto del enemigo fuera a hacerte descartar una carta o
+más, en su lugar no descartas ninguna carta. 
+(Lenta, permanente)(Coste: 3 de Desarrollo) (imgref: if-else)
+
+paso por referencia: Elige una carta de la pila y añade a tu mano una copia suya.
+(Rápida, efecto)(Coste: 4 de Desarrollo)(imgref: símbolo de paso por referencia)
+
+Bucle: Elige una carta de la pila que sea de tipo código o datos y juega una copia con los mismos objetivos.
+Si la carta original es alterada, duplicada o removida por una carta que no se llame "Bucle", la copia
+se altera de la misma forma.
+(Rápida, efecto)(Coste: 2 de Desarrollo) (imgref: buclefor)
+
+Declarar tipo: Elige un tipo de carta. Hasta el final de tu turno, puedes jugar una carta de ese tipo 
+sin pagar ninguno de sus costes. Si lo haces, el rival obtiene 2 accesos a tu información.
+(Lenta, efecto)(Coste: 1 de Desarrollo) (imgref: String gratis = 'free')
+
+Argumento nulo: Elige una carta de la pila. Mientras esta carta esté en juego cualquier carta jugada con el
+mismo nombre es anulada al momento de resolverse.
+(rápida, efecto)(Coste: 3 de desarrollo) (imgref: Pasar null por argumento)
+
+QuerySelector: Selecciona una carta del oponente en la pila de un tipo que no sea protección o ataque y elige 1. 
+La Anula. Añade una copia a tu mano.
+(rápida, efecto)(Coste: 5 de desarrollo y 2 de cualquier tipo) (imgref: QuerySelector)
+
+Polimorfismo: Cada vez que se juegue una carta de elige 1, en su lugar elige 2. 
+(lenta, permanente)(Coste: 5 de desarrollo) (imgref: clases y POO)
+
+Excepción: Selecciona cualquier efecto o carta que esté por resolverse en este momento. Se resuelve cuando esta carta deje
+el campo. Excepción tiene 10 contadores de tiempo. Al comienzo del turno de tu oponente, él quita 1 contador
+de tiemmpo por cada trabajador que tenga en juego o 1. Si Excepción se queda sin contadores, deja el campo. 
+(instantáneo, permanente)(Coste: 4 de desarrollo) (imgref: trycatch)
+
+Herencia: Trampa: Activala después de que tu oponente juegue 1 carta con elige 1. Juega una copia de esa carta
+eligiendo cualquier otra opción. 
+(Lenta, permanente)(Coste: 4 de desarrollo) (imgref: herencia de la poo)
+
+Comentario: Elige 1: Hacer objetivo a carta de código, de datos, de ataque o de protección. La Anula.
+(rápida, efecto)(Coste: 3 de desarrollo) (imgref: simbolo de comentario)
+
+Controlador: Al comienzo de cada turno. Elige 1: Elige un permanenete. Lo destruye hasta el comienzo de tu próximo turno.
+Elige una carta de tu oponente: la descarta. Roba 1 carta. Paga 4 recursos, remueve 1 acceso a tu información. 
+Paga 4 recursos, realiza 1 acceso a la información de tu oponente.
+(lenta, permanente)(Coste: 3 de desarrollo, 3 de gestion) (imgref: controlador laravel)
+
+Interfaz gráfica: Elige 1. remueve 2 acceso a tu información. Realiza 2 acceso a la información de tu oponente.
+Roba 2 cartas.
+(instantánea, efecto)(Coste: 3 de desarrollo, 2 de gestion, 1 de hacking) (imgref: netbeans interfaz)
+
+Apagón: Tu oponente no puede jugar más de 1 carta en su próximo turno y obtienes 1 acceso a su información
+(instantánea, efecto)(Coste: 5 de desarrollo, 3 de hacking) (imgref: farolas apagadas chisporroteando)
+
+Formateo rápido: Destruye todos los permanentes. Crea en la mano de tu oponente 1 carta llamada "copia de 
+seguridad" que cuesta 4 de cualquier tipo, lenta de efecto que permite devolver todos los permanentes destruidos con
+formateo rápido al juego.
+Los jugadores deciden donde reubicarlos. Si esta carta abandona la mano del jugador, los permanentes destruidos van 
+a los descartes de sus propietarios
+(lenta, efecto)(Coste: 2 de desarrollo, 2 de hacking)(imgref:  un formateo en windows)
+
+Virtual Machine: Cada vez que juegues una carta, roba 1 carta y concede a tu oponente 1 acceso a tu 
+información. Si tenías 3 accesos a tu información o más al momento de resolver este efecto o no se pueden poner accesos sobre ti,
+en su lugar no robas y tu oponente descubre una vulnerabilidad descubierta o explota una vulnerabilidad.
+Al comienzo de tu turno, puedes destruir esta carta
+(lenta, permanente)(Coste: 3 de desarrollo, 2 de técnico) (imgref: algun sisstema de linux supermodificado)
+
+Lenguaje ensamblador: Trampa: Cuando fueses a perder la partida, puedes activar esta carta. El efecto o vulnerabilidad
+causantes de hacerte perder no se activan o explotan y, en su lugar, no puedes perder el juego hasta 
+el comienzo de dentro de dos turnos (contando el tuyo y el del oponente).
+(lenta, efecto)(Coste: 4 de desarrollo / 2 de desarrollo y 2 de técnico) (imgref: codigo ensamblador)
+
+Reemplazar por IA: Despide un trabajador. Si es aliado, durante tu próximo turno tienes 2 recursos adicionales de cualquier tipo y
+si tienes más de 2 trabajadores puedes colocar esta carta de nuevo en tu mano. 
+(lenta, efecto)(Coste: 3 de desarrollo, 2 de dinero) (imgref: prompt de código estúpido a la ia)
+
+Programador Junior: Una vez por turno cuando una carta de código sea jugada, puedes decidir ponerla bajo el programador Junior
+en lugar de en las cartas eliminadas, reemplazando cualquiera que hubiese. 
+Al comienzo de cada uno de tus turnos, puedes jugar una copia
+pagando sus costes y otorgando a tu oponente 1 acceso a tu información.
+(lenta, permanente-trabajador)(Coste: 3 de desarrollo, 4 de dinero) (imgref: meme del perro sabiendo en plan programmer)
+
+Pruebas unitarias: Tu oponente no puede realizar más de 1 acceso a tu información simultáneamente.
+(lenta, permanente)(Coste: 4 de desarrollo, 1 de seguridad) (imgref: las instrucciones del champú)
+
+Experto en criptografía: Tu oponente necesita 1 acceso adicional a tu información para explotar una vulnerabilidad. 
+Al entrar en juego puedes destruir un permanente de tipo datos o hardware que controle tu oponente hasta que el Experto
+en criptografía deje el campo.
+(lenta, permanente-trabajador)(Coste: 4 de desarrollo, 2 de dinero, 1 de hacking)
+
+Cartas de Hardware:
+
+Enrutador: 1 vez en cada uno de tus turnos puedes gastar 5 recursos de Técnico, si lo haces, 
+elige un efecto o una carta de la pila. Cambia sus objetivos.
+(rápida, permanente)(Coste: 3 de Técnico)
+
+Regla de Cortafuegos: Elige 1. Elige una carta de ataque o defensa. La Anula, si la carta es un permanente puedes anular un
+efecto suyo que esté por resolverse.
+(rápida, efecto)(Coste: 3 de Técnico)
+
+Cable de red: Elige una carta en pila o el campo. Siempre que tu oponente juegue esa carta o active un
+efecto del permanente escogido, consigue 1 acceso a su información. Si tienes un enrutador en juego, en su lugar consigue 2
+accesos a su información. Como coste adicional para jugar esta carta, descarta otra carta
+(rápida, permanente)(Coste: 4 de Técnico, sobrecarga: 4 de cualquier tipo)
+
+Servidor proxy: Anéxalo a un permanente. El permanente no puede ser objetivo de cartas ni de efectos. Si tienes otras 3
+cartas de hardware en juego o más, cuando el servidor proxy sea eliminado, en su lugar devuelvelo a tu mano y concede
+1 acceso a tu información. 
+(rápida, permanente)(Coste: 5 de Técnico)
+
+Teclado: Al entrar, Obtiene 1 acceso a la información de tu oponente. Si con ello descubres una vulnerabilidad, la explotas 
+directamente. Siempre que descubras una vulnerabilidad, la explotas directamente si no has explotado una directamente de esta 
+manera este turno.
+(rápida, permanente)(Coste: 5 de Técnico)
+
+RAM: Elige 1. Al comienzo del turno, obtienes 1 recurso de Técnico. Aumenta el tamaño máximo de tu 
+mano a 16. Además, Si tienes al menos otras 3 cartas de hardware, cuando entre al campo, roba 2 cartas. 
+(lenta, permanente)(Coste: 3 de Técnico)
+
+Unidad de estado sólido: Transforma una carta de tu mano que sea lenta y de tipo permanente en una carta instantánea y de tipo 
+efecto. Cuando se resuelva, los efectos que tenga el permanente al entrar se resuelven incluso si la carta fuese anulada. 
+Además, Los efectos que la carta tiene que ocurren mientras la carta esté en juego, permanecerán
+durante el resto de la partida en su lugar. Juega mostrando esa carta de tu mano. Ambas cartas son destruidas al ser jugadas. 
+(lenta, efecto)(Coste: 2 de Técnico)
+
+Switch: Al comienzo de cada turno, obtienes 1 recursos de cualquier tipo.
+Si tienes un enrutador en juego en su lugar son 2 adicionales. 
+(lenta, permanente)(Coste: 3 de Técnico)
+
+Escáner: Se transforma en una copia de otra de tus cartas en mano o pila. 
+Si controles 3 o más cartas de hardware se transforma en otra carta en mano o pila en su lugar. 
+Si aquella en la que se trasnforma está en alguna mano, esa persona juega mostrandola.
+(rápida, polivalente)(Coste: 5 de Técnico)
+
+Profesor Quique: Al comienzo de cada uno de tus turnos, agrega una etiqueta HTML semántica de tu elección a tu mano. 
+Las etiquetas HTML semánticas son destruidas tras ser jugadas o al finalizar tu turno. Son instantáneos de efecto y cuestan 2
+de cualquier tipo
+(Lenta, permanente-trabajador)(Coste: 5 de Técnico, 2 de dinero)
+Etiquetas HTML: 
+<article>: recupera 3 recursos de cualquier tipo este turno
+<aside>: Pon 1 de tus permanentes en tu mano
+<main>: La próxima carta que juegues no puede ser anulada. Tu oponente obtiene 1 acceso a tu información
+<header>: Un permanente activa sus efectos de al entrar al campo
+<footer>: Acaba tu turno y roba 2 cartas. Solo puedes jugarlo si no has jugado otra carta.
+
+GPU: Destruye otro permanente que controles de tipo hardware para obtener 2 acceso a la información de tu oponente. 
+(lenta, efecto)(Coste: 3 de Técnico, 2 de hacking)
+
+Ratón: Elige 1. Elimina un permanente, Anula 1 carta, Tu oponente descarta 1 carta, Destruye 1 carta eliminada de tu oponente y 
+esta carta.
+(rápida, efecto)(Coste: 1 de Técnico, 2 de hacking)
+
+Token de seguridad: Roba 3 cartas. Si una carta es de protección, puedes mostrarla y jugarla sin pagar sus recursos. 
+(rápida, efecto)(Coste: 3 de Técnico, 3 de seguridad)
+
+
+HSM (módulo de seguridad): Impide que una vulnerabilidad sea explotada directamente. Además, siempre que una vulnerabilidad sea explotada 
+el rival no obtiene la recompensa correspondiente a su explotación. 
+(lenta, permanente)(Coste: 4 de Técnico, 3 de seguridad)
+
+Disco duro: Al jugarla, descarta una carta de tu mano si no tienes otras 3 cartas de hardware en juego. 
+Elige una de tus cartas eliminadas y devuelvela a tu mano. Puedes pagar 3
+para devolver a tu mano la misma carta de entre tus cartas eliminadas.
+(lenta, permanente)(Coste: 1 de Técnico, 1 de gestión)
+
+CPU: Al comienzo de tu turno obtienes 1 recurso de técnico.
+(lenta, permanente)(Coste: 3 de Técnico, 1 de gestión)
+
+Lenguaje Bash: Elimina todos los permanentes de tu oponente. Él Roba 1 Carta por cada 2 permanentes destruidos. 
+(lenta, efecto)(Coste: 4 de Técnico, 3 de desarrollo, 3 de gestión)
+
+Compilación: obtienes 1 acceso a la información de tu oponente por cada carta de código o hardware que controles.
+(rápida, efecto)(Coste: 3 de Técnico, 2 de desarrollo)
+
+Técnico medio: Al comienzo de tu turno, puedes elegir robar 1 carta para conceder a tu oponente 1 acceso a tu información. 
+(lenta, permanente-trabajador)(Coste: 1 de Técnico, 2 de dinero)
+
+Vendedor promedio: Al entrar, crea en el campo de tu oponente 1 trasto que le hace robar 1 carta al comienzo de cada
+uno de sus turnos. Al final de sus turnos, si dicho oponente tiene más de 6 cartas, elige 1:
+Descubre 1 vulnerabilidad. Explota 1 vulnerabilidad descubierta.
+(lenta, permanente-trabajador)(Coste: 1 de Técnico, 4 de dinero)
+
+Cartas de trabajador: 
+
+Empresario jefe: Cuando el empresario jefe entre al campo, despide un trabajador de tu oponente.
+Al comienzo de tu turno, activa un efecto de entrada al campo de una de tus otras cartas.
+(lenta, permanente-trabajador)(Coste: 5 de dinero, 1 de gestión)
+
+Pase Admin: Obtienes 1 acceso a la información de tu oponente. Durante el resto del turno, no se puede
+acceder a tu información y las cartas que te hagan objetivo directamente a ti no tienen efecto.
+Solo puedes llevar 1 copia en tu colección
+(rápida, efecto)(Coste: 1 de    , 1 de código, 1 de gestión)
+
+Trabajador todoterreno: Al comienzo de tu fase de robo, puedes gastar 1 recurso de cualquier tipo para robar una carta adicional. 
+(lenta, permanente-trabajador)(Coste: 3 de dinero)
+
+Javi 10 o 0: Trampa: Activa OBLIGATORIAMENTE esta trampa cuando el oponente lance una carta si tú al menos has jugado 1 carta
+después de esta. Si la última carta jugada por ti tiene un coste convertido igual o menor que la que activó esta trampa,
+anulas la carta.
+Mientras Javi siga en juego, Javi examina todas las cartas que lance tu oponente y anulará cualquiera que tenga un coste 
+convertido igual a la carta que activó esta trampa.
+(lenta, permanente-trabajador)(Coste: 5 de dinero, 2 de código)
+
+Tester: Al entrar al campo, Consigue 1 acceso a la información de tu oponente. Siempre que tu oponente juegue una carta, tu oponente
+elige 1: Te muestra indefinidamente 1 carta de su mano que no te esté mostrando. Realizas 1 acceso a su información
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
+
+Diseñador Web: Mira las primeras 4 cartas de tu colección y separalas en 2 montones. Tu oponente elige 1 montón y lo descartas.
+Pon el otro montón en tu mano
+(rápida, efecto)(Coste: 4 de dinero, 1 de gestión)
+
+Nueva Startup: La nueva Startup solo puede ser colocada en la fila trasera. Siempre que obtengas 1 acceso a
+la información de tu oponente, pon 1 contador sobre la nueva Startup, hasta un máximo de 3. 
+Al comienzo de tu turno, obtienes 1 recurso adicional por contador de un tipo específico solo para ese turno. 
+Puede superar los límites.
+(lenta, permanente)(Coste: 5 de dinero)
+
+Outsourcing: Busca un trabajador en tu colección y ponlo directamente en el campo. 
+Al final de tu próximo turno, el trabajador es despedido.
+(lenta, efecto)(Coste: 3 de dinero)
+
+Trabajador de mantenimiento de código: Cuando entre al campo, baraja tu mano en tu mazo y roba 3 cartas.
+Si un permanente que controlas fuese a ser eliminado o destruido, puedes sacrificar el trabajador de mantenimiento de código y
+ese permanente es indestructible hasta el final del turno.
+(lenta, permanente)(Coste: 2 de dinero, 3 de código)
+
+infiltrado: Anexa esta carta a un permanente de trabajador de tu oponente. Mientras esta carta siga en juego, 
+Al principio de cada turno puedes colocar 1 contador de información sobre el permanente anexado. 
+Después si tiene 3 o más retira todos los contadores y obtienes 1 acceso a la información de tu oponente
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de hacking)
+
+Mecánico: 1 vez en cada uno de tus turnos, puedes pagar 4 de dinero, si lo haces, pon una de tus cartas de hardware eliminada 
+en el campo bajo el control de su propietario
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 3 de técnico)
+
+Robotista: Cuando el Robotista entra en juego, crea un "Robot" (ficha de permanente) con la habilidad: "Al comienzo de tu turno, 
+obtén 1 acceso a la información de tu oponente". Al final de tu turno paga 3 de dinero o el Robot es sacrificado. 
+Al comienzo de tu turno, si no controlas un robot puedes pagar 4 de dinero para crear un robot.
+(lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de técnico)
+
+Analista de seguridad: Cuando el Analista de seguridad entra en juego, mira las 3 primeras cartas de tu mazo. 
+Puedes revelar una carta de defensa o datos entre ellas y añadirla a tu mano.
+Tus cartas de trabajador, defensa y datos cuestan 1 recurso menos del tipo que quieras, pero no menos de 1 por tipo.
+(lenta, permanente-trabaajador)(CCoste: 4 de dinero y 2 de defensa)
+
+Especialista en respuestas a incidentes: Cuando una de tus vulnerabilidades sea explotada, elige 1: 
+Elige una vulnerabilidad descubierta y cubrela. Roba 2 cartas y obtienes 3 recursos este turno de cualquier tipo.
+(rápida, permanente-trabajador)(Coste: 2 de dinero, 4 de defensa)
+
+Hacker de sombrero verde: Al final de tu turno, si has obtenido al menos 2 acceso a la información de tu oponente este turno, puedes 
+pagar 3 de hacking para robar 1 carta. Si la carta robada es de ataque obtienes 1 acceso a la información.
+(lenta, permanente-trabajador)(Coste: 1 de dinero, 2 de hacking)
+
+Carta 64:
+Bug: Coloca el bug en una casilla de tu oponente.Durante su turno, él puede pagar 3 recursos de cualquier tipo para
+deshacerse de él
+(rápida, permanente)(Coste: 0 de dinero, 0 de hacking)
+
+Programador Senior: Cuando el Programador Senior entra en el campo, puedes buscar en tu mazo una carta de código 
+y añadirla a tu mano. Luego, baraja tu mazo. Una vez en tus turnos, puedes descartar una carta de código para jugar 
+otra carta de código de tus cartas eliminadas.
+(lenta, permanente-trabajador)(Coste: 4 de dinero, 3 de código)
+
+Niño superdotado: Una vez en tus turnos, puedes descartar una carta de código anexandola al niño superdotado. 
+Puedes jugar una de las cartas anexadas a él pagando 2 de código menos (pero no menos de 1) y descartando al niño superdotado
+Si el Niño superdotado tiene 3 cartas descartadas, puedes descartar una carta más para transformarlo en Programador
+Senior. Las cartas anexadas van a tus cartas eliminadas.
+(lenta, permanente-trabajador)(Coste: 2 de dinero, 2 de código)
+
+Arquitecto de datos: Cuando el Arquitecto de datos entra en juego, mira las 5 primeras cartas de tu mazo. 
+Puedes reorganizarlas en cualquier orden. Al comienzo de tu turno, puedes mirar la primera carta de tu mazo y ponerla 
+en tus cartas eliminadas.
+(lenta, permanente-trabajador)(Coste: 3 de dinero, 1 de gestion)
+
+Estadista
+(lenta, permanente-trabajador)
+Coste: 2 de dinero, 2 de gestion
+Cuando el Estadista entra en juego, roba hasta igualar el número de cartas de tu oponente.
+Al final de tu turno, si has jugado al menos 3 cartas este turno, puedes pagar 2 de gestion para robar una carta.
+
+
+Cartas de datos:
+
+Metadatos: Trampa: Activala cuando el oponente juegue una carta. Regresa a tu mano una de tus cartas de la pila o del campo. 
+En su mismo lugar coloca una carta de tu mano solo que esta se transforma en un link vacío de coste 0 permanente que tiene 
+"al final del turno, me destruyo"
+(lenta, permanente)(Coste: 4 de gestión)
+
+Desviación estandar: Si te han sobrado hasta 2 recursos este turno, almacenalos para tu siguiente turno como recursos adicionales
+para dicho turno (puedes romper límites).
+(lenta, permanente)(Coste: 3 de gestión)
+
+Delete FROM: Mira la mano de tu oponente y le haces descartar una carta
+(rápida, efecto)(Coste: 2 de gestión)
+
+Machine Learning: Elige 1 carta de tu oponente que esté en la pila. Añade una copia a tu baraja y destruye el Machine learning
+(instantánea, efecto)(Coste: 3 de gestión)
+
+Análisis completo: Trampa: Activala si al final del turno de tu oponente, este ha jugado 3 o más cartas o ninguna carta. 
+Descubre una de sus vulnerabilidades directamente.
+(lenta, permanente)(Coste: 4 de gestión)
+
+Big Data: Cuando big data entre al campo, roba 1 carta y obtiene 1 acceso a la información de tu oponente
+(lenta, permanente)(Coste: 4 de gestión)
+
+Deep learning: Explota una vulnerabilidad descubierta de tu oponente. Si has jugado Machine learning esta partida, en su lugar 
+explota cualquier vulnerabilidad. En cualquier caso destruye esta carta.
+(rápida, efecto)(Coste: 5 de gestión y 1 de hacking)
+
+Warehousing: Roba 1 carta de la mano de tu oponente que se añade a tus cartas eliminadas tras ser jugada.
+Durante el resto de la partida las cartas de tu oponente pueden ser jugadas pagando el coste convertido con cualquier
+tipo de recursos excepto que valen 1 más (no acumulativo).
+(lenta, permanente)(Coste: 3 de gestión)
+
+Data mining: Tu oponente juega mostrandote sus cartas trampa. Además, si controlas 3 o más cartas de tipo
+datos, tu oponente también juega mostrandote una carta de su mano. (Eligida por ti)
+(rápida, efecto)(Coste: 1 de gestión)
+
+Cloud Computing: Elige 1 al comienzo de cada uno de tus turnos. Devuelve 1 permanente que controlas a tu mano, Roba 1 carta
+de la mano de tu oponente, pon una carta destruida en tus cartas eliminadas. 
+(lenta, permanente)(Coste: 4 de gestión, 1 de Hardware, 2 de código, 1 de cualquier tipo)
+
+Fuga de datos: Obtiene 1 acceso a la información de tu oponente por cada 2 cartas que tenga en su mano redondeando
+hacia abajo y hasta un máximo de 3.
+(lenta, efecto)(Coste: 2 de gestión, 4 de hacking)
+
+Encriptación: Obtiene 1 acceso a la información de tu oponente. Si una vulnerabilidad ya ha sido explotada este turno, tu oponente
+no puede jugar más de 1 carta en su próximo turno. 
+(instantánea, efecto)(Coste: 4 de gestión, 3 de hacking, 1 de código)
+
+Auditoría: Trampa: Activa esta carta cuando tu oponente juegue una carta de efecto rápida o instantánea. La anula. 
+(lenta, permanente)(Coste: 4 de gestión / 2 de gestión y 2 de defensa)
+
+Contraseña fuerte: Elige 1. Devuelve un permanente que controles a tu mano o anula una carta trampa que se ha activado este turno
+Puedes pagar solo 2 de gestión para devolver un permanente que controles a tu mano, pero concede a tu oponente 1 acceso a tu 
+información si controla 3 o más permanentes.
+(rápida, efecto)(Coste: 2 de gestión y 2 de defensa)
+
+Modular: Destruye 1 permanente de tipo código o datos
+(lenta, efecto)(Coste: 3 de gestión, 2 de código)
+
+Objeto: Al momento de resolverse, se transforma en una carta de tipo código o datos que sea tuya y esté en campo o en pila.
+(lenta, polivalente)(Coste: 3 de gestión, 3 de código)
+
+Tarjeta gráfica: Aumenta la capacidad en tu campo en 2 por cada fila. 
+(lenta, permanente)(Coste: 2 de gestión, 2 de hardware)
+
+franCisco, experto en redes: Mientras controles a franCisco nadie puede hacer objetivo al resto de permanentes
+del tablero. franCisco tiene 3 contadores de arquitectura. En cada turno, puedes gastar 1 en cualquier momento para elige 1:
+Robar 1 carta, realizar 1 acceso a la información de tu oponente, otorgar a una carta en pila inmunidad, tu oponente realiza 
+2 accesos a tu información. Cuando franCisco deje el campo o se quede sin contadores de arquitectura es destruido. 
+(lenta, permanente-trabajdor)(Coste: 2 de gestión, 2 de hardware, 2 de dinero)
+
+Ingeniero de datos: Puedes elegir 1 adicional de tus cartas con elige 1. Al comienzo de cada tuno de tus turnos, 
+puedes regresar un permanente que controles a tu mano.
+(rápida, permanente-trbajador)(Coste: 2 de gestión, 3 de dinero)
+
+Disminuir la productividad: Despide a un trabajador y obtiene 1 acceso a la información de tu oponente
+(rápida, efecto)(Coste: 3 de gestión, 1 de dinero)
+
+Cartas de ataque:
+
+Unicornio de troya: Crea una ficha Unicornio de troya. Barajala en el mazo de tu oponente 
+Esta ficha es una carta que al ser robada, debe ser mostrada y puesta en las cartas eliminadas. Cuando esto
+suceda, obtienes 1 acceso a la información de tu oponente y él roba otra carta
+(lenta, efecto)(Coste: 1 de hacking)
+
+Gusano: Por cada carta en la colección de tu oponente que no haya empezado inicialmente en él, crea una copia y añadela a su mazo.
+Después tu oponente decide si poner todas sus cartas eliminadas en su mazo. En cualquier caso lo baraja.
+(lenta, efecto)(Coste: 5 de hacking)
+
+Ransomware: Puedes pagar su coste de sobrecarga tantas veces como quieras. Por cada vez sobrecargado, elige una carta más y 
+realiza 1 acceso a su información.
+Tú oponente muestra su mano y eliges una carta de ahí. Destruye esa carta mientras Ransomware esté en juego.
+Al comienzo de cada turno, tu oponente puede gastar recursos para poner esa misma cantidad de contadores de rescate sobre 
+Ransomware. En cualquier momento que Ransomware tenga una cantidad de contadores de rescate igual al coste convertido total de las 
+cartas destruidas, Ransomware es destruido. Mientras tu oponente no tenga cartas de defensa en juego, Ransomware no puede ser 
+objetivo de sus cartas.
+(lenta, permanente)(Coste: 3 de hacking, sobrecarga: 3)
+
+Ingeniería social: Al comienzo de tu turno, tu oponente te muestra la carta con el mayor coste convertido que tenga entre sus
+cartas y juega mostrandotela indefinidamente. Si tu oponente no te había revelado esa carta antes, realizas 1 acceso a su
+información.
+(lenta, permanente)(Coste: 4 de hacking)
+
+Phishing: Obtienes 1 acceso a la información de tu oponente. Si controlas una carta llamada ingeniería social, en su lugar
+obtienes 2 accesos a la información de tu oponente.
+(lenta, efecto)(Coste: 3 de hacking)
+
+Virus: Crea una ficha Virus. Barajala en el mazo de tu oponente 
+Esta ficha es una carta que al ser robada, debe ser mostrada y puesta en las cartas eliminadas. Cuando esto
+suceda, La próxima carta de tu oponente cuesta 1 recurso de cualquier tipo extra y él roba otra carta
+Este efecto puede acumularse hasta un máximo de 5 veces.
+(lenta, efecto)(Coste: 1 de hacking)
+
+Ciberdelincuente: Cada vez que tu oponente robe 1 carta que deba mostrar, roba 1 carta y recupera 3 recursos de cualquier tipo 
+Tu tamaño máximo de mano es de 15 cartas.
+En cualquier momento, puedes pagar 12 recursos de cualquier tipo para realizar 1 acceso a la información de tu oponente. 
+(lenta, permanente-trabajador)(Coste: 5 de hacking)
+
+Denegación de servicio: La próxima carta o efecto que se resuelva de tu oponente en este turno, se anula. 
+Si juegas esta carta como una carta rápida, tu oponente obtiene 2 accesos a tu información.
+(lenta-rápida, efecto)(Coste: 4 de hacking)
+
+Día 0: Hasta el final de este turno, tu oponente no puede remover accesos a su información ni cubrir vulnerabilidades 
+descubiertas. Tampoco puede evitar de ninguna manera que sus vulnerabilidades sean explotadas. Él obtiene 1 acceso
+a tu información.
+(instantánea, efecto)(Coste: 2 de hacking)
+
+Inyección SQL: Descubre una vulnerabilidad del oponente. Al comienzo de la fase de robo de tu próximo turno, si controlas
+3 o más cartas de hardware, roba la carta del mazo de tu oponente en su lugar. Juegas mostrando esa carta de tu mano y puedes 
+lanzarla pagando su coste con cualquier tipo de recurso. Después va a tu montón de cartas eliminadas
+(lenta, efecto)(Coste: 5 de hacking y 5 de datos)
+
+Robo de identidad: Durante el próximo turno de su oponente, tú juegas en su lugar. No puedes jugar tus propias cartas ese turno. 
+Mientras tengas recursos que puedas gastar, debes gastarlos. Esta carta es destruida después de ser
+jugada. Solo puedes llevar 1 en tu colección inicial.
+(lenta, efecto)(Coste: 4 de hacking, 4 de datos, 1 de desarrollo, 1 de seguridad, 1 de defensa)
+
+Exploit (hacking/desarrollo): Obtiene 1 acceso a la información de tu oponente. Si has jugado "Día 0" o "Inyección SQL" 
+este turno, al comienzo de tu próximo turno vuelve a obtener 1 acceso a la información de tu oponente.
+(lenta, efecto)(Coste: 3 de hacking, 3 de desarrollo)
+
+Ingeniería inversa: Anula 1 carta. Elige 1. Transforma la carta anulada en una ficha Unicornio de troya o ficha Virus. 
+Obtiene 1 acceso a la información de tu oponente. Pon esa carta en la parte superior de su colección.
+(rápida, efecto)(Coste: 4 de hacking, 4 de desarrollo)
+
+Rootkit: Juega esta carta sobre un espacio del oponente. Mientras la controle, las cartas que tienen efecto sobre ti directamente
+no tienen efecto. Al comienzo del turno de tu oponente, él puede gastar todos sus recursos para destruir esta carta.
+(lenta, permanente)(Coste: 3 de hacking, 3 de defensa)
+
+El tiburón de los datos: Mira la primera carta del mazo del enemigo. Cuando la robe, él juega mostrandola. Cuando la juegue,
+si es una carta permanente, copias su efecto de "al entrar al campo" y lo juegas. Si es una carta de efecto, mira la primera
+carta del mazo de tu oponente y cuando la robe, juega mostrandola. 
+(instantánea, efecto)(Coste: 2 de hacking y 2 defensa)
+
+Firmware: Anexa esta carta a un permanente. Te haces con su control (muevelo a una de tus casillas)
+La carta permanece bajo tu control mientras tenga anexada "firmware".
+(lenta, permanente)(Coste: 4 de hacking, 4 de hardware)
+
+Protocolo UART: Mueve 1 carta del enemigo a otra ubicación. (Cualquier carta que haga objetivo a esa carta es anulada)
+(rápida, efecto)(Coste: 4 de hacking, 1 de hardware)
+
+Insider: Al comienzo de cada dos turnos de tu oponente, desde el próximo, él elige 1. 
+Sacrifica un permanente, descarta 1 carta, concede a tu oponente 1 acceso a tu información. 
+(lenta, permanente-trabajador) (Coste: 5 de hacking, 4 de trabajador)(hacking/trabajador)
+
+Extorsión: Anexa esta carta a una carta de tipo trabajador. Mientras esta carta está anexada a ese
+trabajador, él pierde todas sus habilidades y efectos. (hacking/trabajador)
+(lenta, permanente-trabajador)(Coste: 4 de hacking, 3 de trabajador)
+
+Cartas de defensa:
+
+Equipo de Respuesta a Incidentes: Siempre que una de tus vulnerabilidades sea explotada, roba 2 cartas.
+(lenta, permanente)(Coste: 4 de defensa)
+
+Antivirus: Mira tu mazo y elige 1 carta. Si la carta es una ficha que no empezó en tu baraja inicialmente la destruye, 
+en caso contrario la elimina. 
+(lenta, efecto)(Coste: 2 de defensa)
+
+VPN (Red Privada Virtual): Puedes jugar tus cartas rápidas de efecto en cualquier momento como trampas pagando 4 de cualquier
+tipo de recurso. Puedes activarlas en cualquier momento pagando su coste y siempre 
+que la carta tenga objetivos válidos. Siempre que actives 1 carta trampa jugada bajo el
+efecto de esta carta, si tienes más de 1 acceso a tu información, retira 1.
+(lenta, permanente)(Coste: 5 de defensa, 1 de hardware)
+
+Autenticación de Dos Factores: Tus cartas no pueden ser reveladas, controladas ni descartadas por efectos enemigos a menos
+que tu oponente pague 2 recursos de cualquier tipo cada vez que él produzca esos efectos.
+(lenta, permanente)(Coste: 5 de defensa)
+
+Sistema de Detección de Intrusiones: Elimina Todas las cartas trampa del enemigo. Él roba 1 carta por cada carta eliminada.
+(lenta, efecto)(Coste: 5 de defensa)
+
+Parche: Cuando una vulnerabilidad fuera a ser explotada este turno, en su lugar no es explotada. Cualquier contador de tiempo o 
+acceso a la información que pudiese ser gastado para explotar la vulnerabilidad no explotada es recuperado. 
+(rápida, efecto)(Coste: 2 de defensa)
+
+Centro de Operaciones de Seguridad (SOC): Juega esta carta solo en la fila trasera. Una vez en cada turno, la primera vez que
+una carta de tipo ataque cuyo coste total sea 5 o menos sea jugada, la anulas. 
+(lenta, permanente)(Coste: 4 de defensa)
+
+Pentesting: 
+Plan de Recuperación de Desastres: Elige una vulnerabilidad explotada y ponla de nuevo en el campo bajo tu control bocabajo. 
+Tu oponente obtiene 1 acceso a tu información. El plan de recuperación de Desastres es destruido
+(lenta, efecto)(Coste: 5 de defensa, 1 de desarrollo, 1 de hardware, 1 de datos, 1 de trabajador)
+
+Datos clasificados: Tu oponente necesita 4 accesos a tu información para descubrir 1 vulnerabilidad. Solo puedes jugar
+esta carta en la fila trasera.
+(lenta, permanente)(Coste: 4 de defensa, 1 de datos)
+
+Formación en ciberseguridad: Tus permanentes de tipo trabajador no pueden ser hechos objetivos hasta el final del turno.
+(rápida, efecto)(Coste: 4 de defensa)
+
+Huella digital (hash): Al jugar la huella digital, juega otra carta con ella. Si la otra carta es un efecto, este no puede
+ser anulado. Si la otra carta es un permanente, huella digital entra anexado a ese permanente y el permanente no puede ser
+eliminado, destruido o controlado mientras tenga anexado la huella digital. 
+
+Prácticas de Codificación Segura: Anula 1 carta que haga objetivo a una carta de código. Si la carta ha sido anulada, 
+roba 1 carta
+(rápida, efefcto)(Coste: 3 de defensa, 2 de desarrollo)
+
+Fuzzing: baraja en el mazo de tu oponente una ficha de melocotón que tiene: "Al robarlo, muestralo y ponlo automáticamente en la 
+zona de cartas eliminadas. Tu oponente, como efecto rápido, puede retirar 1 acceso a su información a menos que pagues 1 recurso 
+de cualquier tipo. Si varios Fuzzing seguidos son robados en un turno, la cantidad de recursos que debes pagar se acumula, hastas 5.".
+(lenta, permanente)(Coste: 1 de defensa, 1 de desarrollo)
+
+Prevención de Pérdida de Datos (DLP): Hasta el final de tu turno tus cartas no pueden ser destruidas, anuladas o descartadas. 
+Destruye la prevención de pérdida de Datos.
+(instantánea, efecto)(Coste: 3 de defensa, 2 de datos)
+
+Gestión de Identidad y Acceso (IAM): Cuando tu oponente fuera a realizar 1 o varios accesos a tu información este turno, en su lugar
+no realiza ninguno. Durante el resto del turno, él no puede realizar accesos a tu información. 
+(rápida, efecto)(Coste: 3 de defensa, 2 de datos)
+
+Medidas de Seguridad Física: Elige 1 permanente que no sea de tipo trabajador. Hasta el final del turno, no puede ser hecho
+objetivo.
+(rápida, efecto)(Coste: 2 de defensa, 2 de hardware)
+
+Copia de Seguridad de Datos: Al jugar esta carta, destruye 2 de tus archivos donde quiera que estén y crea una ficha en tu mazo que 
+se llame "recuperar la copia" que cuesta 1 de defensa y 1 de hardware. Al jugar recuperar la copia, pon las cartas destruidas
+con copia de seguridad de datos en donde sea que estaban. Solo puedes llevar 1 copia de seguridad de datos en tu colección inicial. 
+Esta carta es destruida
+(rápida, efecto)(Coste: 5 de defensa, 2 de hardware, 2 de datos) 
+
+Cumplimiento de Políticas de Seguridad: Siempre que tu oponente juegue una carta, se anula a menos que él pague 1 recurso 
+adicional de cualquier tipo. 
+(lenta, permanente)(Coste: 3 de defensa, 3 de dinero)
+
+Experto en ciberseguridad: Siempre que el experto en ciberseguridad entre al campo, retira 1 acceso a tu información. Si se 
+ha retirado 1 acceso a tu información de esta manera, obtienes 1 acceso a la información de tu oponente. 
+Siempre que tu oponente descubra o explote una de tus vulnerabilidades, roba 1 carta.
+(lenta, permanente-trabajador)(Coste: 2 de defensa, 4 de dinero)
+
+
+Evaluación de Riesgos: Elige 1. Mira la mano de tu oponente. Eliges 1 carta y la descarta. Elige 1 permanente de tu oponente y
+devuelveselo a su mano.
+(lenta, efecto)(Coste: 2 de defensa, 2 de ataque)
+
+Seguro Cibernético: Siempre que obtengas 1 acceso a la información de tu oponente o más o retires 1 acceso a tu información o más
+recuperas 1 recurso de cualquier tipo.
+(lenta, permanente)(Coste: 2 de defensa, 2 de ataque)
+
+
+Brechas: 
+
+Haz algo en tus turnos para explotar la de tu oponente al final de tu turno. Te darán una recompensa
+
+Contraseña débil: Juega al menos 1 carta que no sea de hardware o ataque. y no juegues
+ninguna carta que sea de hardware o ataque Recompensa: Obten 1 acceso a la información de tu oponente
+
+Cookies: Juega exactamente 2 cartas. Recompensa: Roba 1 carta
+
+Vulnerable a XSS: Juega 1 carta de código, ataque, trabajador o datos. Recompensa: Roba 1 carta y recupera 4 recursos
+a tu elección. 
+
+Configuración incorrecta: 
+Exposición de datos sensibles: Tu oponente ha jugado 2 cartas o más en su último turno. Recompensa: obtén 1 acceso a la
+información de tu oponente.
+
+Falta de monitoreo: Juega exactamente 3 cartas. Recompensa: Destruye un permanente de tu oponente que cueste 3 o menos. 
+
+Validación insuficiente: Juega exactamente 2 cartas. Recompensa: Tu oponente descarta 1 carta.
+
+Hardware obsoleto: Juega exactamente 1 permanente y cualquier cantidad de cartas de efecto. Recompensa: Sacrifica el 
+permanente jugado y roba 2 cartas. Muestralas y pon 1 permanente de entre ellas en el campo. 
+
+Firmware desactualizado: Has jugado 1 carta de hardware o código o lo hizo tu oponente durante su último turno. Recompensa:
+Roba 1 carta y obtienes 1 acceso a la información de tu oponente
+
+HTTP: Juega al menos 1 carta. Recompensa: Recupera 1 recurso de cualquier tipo
+
+Permisos excesivos: Juega exactamente 2 cartas de efecto. Recompensa: Obtén 1 acceso a la información de tu oponente
+Falta de segmentación: Juega exactamente 1 permanente y 1 carta de efecto. Recompensa: Retira 1 acceso a tu información
+
+Medidas de seguridad desactivadas: Juega 1 carta que hace objetivo a una carta de tu oponente durante tu turno o el turno
+anterior de tu oponente. Recompensa: Pon esa carta en tu mano de entre las cartas eliminadas.
+
+Desbordamiento del búfer: No juegues ninguna carta. Recompensa: Robas 1 cartas y tu oponente descarta 1 carta al azar.
+La carta descartada va a la zona de cartas eliminadas bocabajo.
+
+Falta de cifrado: Cuando descubran esta vulnerabilidad, debes decir un número entre el 4 y el 10. La condición para que tu oponente
+explote esta vulnerabilidad es que gaste una cantidad de recursos igual a la cantidad que has elegido en un turno.
+Recompensa: Roba 2 cartas y obtén 1 acceso a la información de tu oponente.
+
+Falta de formación en ciberseguridad: Al comienzo de tu turno, puedes mostrar tu mano. Al final de tu turno, si
+tu oponente ha visto tu mano y no había ninguna carta de ataque o de defensa, explotas la vulnerabilidad.
+Recompensa: Tu oponente descarta 1 carta de su elección
+
+Vulnerabilidad desconocida: Al descubrir esta vulnerabilidad, la coloca bocabajo y la barajas con el resto de tus
+vulnerabilidades bocabajo si es la primera vez que se descubre. En caso contrario, se explota directamente.
+Recompensa: Roba 2 cartas y retiras todos los accesos a tu información
+
+Puerta trasera: Juega exactamente 3 cartas que no tengan tipos en común. (Código, hardware, etc...)
+Recompensa: Obtienes de manera permanente: Al comienzo de tu turno realiza 1 acceso a la información de tu oponente si él
+tiene menos cartas que tú, de lo contrario, Roba 1 carta. Explotar otra vulnerabilidad desactiva este efecto.
+
+API Vulnerable: juega 1 carta de coste 8 o más. 
+Recompensa: Obtienes de manera permanente: Al comienzo del turno de cada jugador, su primera carta
+con efectos de elige 1 en su lugar hacen todos los efectos
+
+Empleados piratas:(torrent): Hay más de 2 trabajadores en juego. Recompensa: Baraja una ficha "virus" y una ficha
+"unicornio de troya" en el mazo de tu oponente.
+Error lógico Out of bounds: Uno de los jugadores ha robado más de 1 carta en su último turno. Recompensa: Roba 2 cartas
+
+Empleados de AI: Juega 1 carta de datos, código hardware o ataque. Recompensa: Elige 1 permanente de tu oponente y lo
+destruye. Al final de tu próximo turno, ese permanente vuelve al juego.
+
+Componentes de terceros hackeados: Haz hecho que tu oponente descarte, pierda el control de un permanente o una de
+sus cartas sea anulada. Recompensa: Hasta el final de tu próximo turno. Ningún acceso a la información puede realizarse.
+Tampoco pueden descubrirse o explotarse vulnerabilidades.
+
+Suministro de cadena inseguro: Has jugado 1 carta cuyo efecto hace objetivo a una carta en juego o su efecto se dirige
+a un jugador. Recompensa: Tu oponente se salta su próxima fase de robo y todos sus efectos de "al comienzo de mi turno".
+
+
+
+Aproximadamente entre 160 y 170 cartas en total.
+Actualmente: 63 cartas hechas imagen
+Objetivos:
+15 de febrero: 120 cartas creadas en imagen
+22 de febrero: Todas las cartas hechas imagen
+1 de marzo: Todas las cartas puestas con marcos y bonitas
+4 de marzo: Impresas varias barajas para probar
